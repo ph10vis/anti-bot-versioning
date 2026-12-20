@@ -12,7 +12,7 @@
         "recaptcha"
       ],
       "recaptcha_types": [
-        "unknown"
+        "v3-configured"
       ],
       "loader_domains": [],
       "hl": [],
@@ -33,7 +33,7 @@
     "recaptcha"
   ],
   "recaptcha_types": [
-    "unknown"
+    "v3-configured"
   ],
   "loader_domains": [],
   "hl": [],

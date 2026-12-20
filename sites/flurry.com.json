@@ -50,6 +50,10 @@
           "size": "normal"
         }
       ]
+    },
+    {
+      "url": "https://dev.flurry.com/",
+      "error": "Page.goto: net::ERR_CERT_DATE_INVALID at https://dev.flurry.com/"
     }
   ],
   "providers": [

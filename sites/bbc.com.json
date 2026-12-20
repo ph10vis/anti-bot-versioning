@@ -7,7 +7,7 @@
       "url": "https://bbc.com/",
       "final_url": "https://www.bbc.com/",
       "http_status": 200,
-      "login_link": "https://session.bbc.com/session?action=register&userOrigin=BBCS_BBC&ptrt=https%3A%2F%2Fwww.bbc.com%2F",
+      "login_link": "https://session.bbc.com/session?userOrigin=BBCS_BBC&ptrt=https%3A%2F%2Fwww.bbc.com%2F",
       "providers": [],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -23,10 +23,10 @@
       "anchors": []
     },
     {
-      "url": "https://session.bbc.com/session?action=register&userOrigin=BBCS_BBC&ptrt=https%3A%2F%2Fwww.bbc.com%2F",
-      "final_url": "https://account.bbc.com/auth/identifier/signin?realm=%2F&clientId=Account&action=register&ptrt=https%3A%2F%2Fwww.bbc.com%2F&userOrigin=BBCS_BBC&purpose=free&mvtUserId=51d2253e-81ad-47c6-8910-d2922eaf7285&isCasso=false&redirectUri=https%3A%2F%2Fsession.bbc.com%2Fsession%2Fcallback%3Frealm%3D%2F&service=IdRegisterService&nonce=fpOaqGTN-PKMOm2sx13nYvs3hzo_VjymnX-w",
+      "url": "https://session.bbc.com/session?userOrigin=BBCS_BBC&ptrt=https%3A%2F%2Fwww.bbc.com%2F",
+      "final_url": "https://account.bbc.com/auth/identifier/signin?realm=%2F&clientId=Account&ptrt=https%3A%2F%2Fwww.bbc.com%2F&userOrigin=BBCS_BBC&purpose=free&mvtUserId=ef88447d-5182-452e-a6f8-059d990b9b16&isCasso=false&action=sign-in&redirectUri=https%3A%2F%2Fsession.bbc.com%2Fsession%2Fcallback%3Frealm%3D%2F&service=IdSignInService&nonce=UQGSsZqk-YrydSXI81Cc8YP3s8Lu8A2-CYiU",
       "http_status": 200,
-      "login_link": "https://session.bbc.co.uk/session/social/consent?action=register&clientId=Account&context=international&identityProvider=google&isCasso=false&journeyGroupType=sign-in&mvtUserId=51d2253e-81ad-47c6-8910-d2922eaf7285&nonce=fpOaqGTN-PKMOm2sx13nYvs3hzo_VjymnX-w&ptrt=https%3A%2F%2Fwww.bbc.com%2F&purpose=free&realm=%2F&redirectUri=https%3A%2F%2Fsession.bbc.com%2Fsession%2Fcallback%3Frealm%3D%2F&sequenceId=0c5a6ed1-1d63-4e00-b4f3-dc3904409036&service=IdRegisterService&switchTld=1&userOrigin=BBCS_BBC",
+      "login_link": "https://session.bbc.co.uk/session/social/consent?action=sign-in&clientId=Account&context=international&identityProvider=google&isCasso=false&journeyGroupType=sign-in&mvtUserId=ef88447d-5182-452e-a6f8-059d990b9b16&nonce=UQGSsZqk-YrydSXI81Cc8YP3s8Lu8A2-CYiU&ptrt=https%3A%2F%2Fwww.bbc.com%2F&purpose=free&realm=%2F&redirectUri=https%3A%2F%2Fsession.bbc.com%2Fsession%2Fcallback%3Frealm%3D%2F&sequenceId=0a56b69f-8f5b-46c4-88d0-3edb10a2b176&service=IdSignInService&switchTld=1&userOrigin=BBCS_BBC",
       "providers": [
         "aws-waf-captcha"
       ],

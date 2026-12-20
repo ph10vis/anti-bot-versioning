@@ -12,7 +12,7 @@
         "recaptcha"
       ],
       "recaptcha_types": [
-        "unknown"
+        "key-only"
       ],
       "loader_domains": [],
       "hl": [],
@@ -27,19 +27,39 @@
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
+    },
+    {
+      "url": "https://www.behance.net/login?tracking_source=footer_static_search_projects",
+      "final_url": "https://www.behance.net/login?tracking_source=footer_static_search_projects",
+      "http_status": 403,
+      "login_link": null,
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [
     "recaptcha"
   ],
   "recaptcha_types": [
-    "unknown"
+    "key-only"
   ],
   "loader_domains": [],
   "hl": [],
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
+    "en",
     "en-us"
   ],
   "sitekeys": [

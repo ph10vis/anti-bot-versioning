@@ -7,7 +7,7 @@
       "url": "https://claude.ai/",
       "final_url": "https://claude.ai/login",
       "http_status": 200,
-      "login_link": "https://claude.ai/login",
+      "login_link": "https://platform.claude.com/",
       "providers": [
         "cloudflare-botmgmt",
         "hcaptcha"

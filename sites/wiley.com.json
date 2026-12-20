@@ -5,7 +5,7 @@
   "pages": [
     {
       "url": "https://wiley.com/",
-      "final_url": "https://www.wiley.com/en-ie",
+      "final_url": "https://www.wiley.com/en-us",
       "http_status": 200,
       "login_link": null,
       "providers": [
@@ -17,7 +17,7 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en-ie"
+        "en-us"
       ],
       "sitekeys": [],
       "turnstile_sitekeys": [],
@@ -34,7 +34,7 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en-ie"
+    "en-us"
   ],
   "sitekeys": [],
   "turnstile_sitekeys": []

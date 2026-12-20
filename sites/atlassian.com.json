@@ -7,7 +7,7 @@
       "url": "https://atlassian.com/",
       "final_url": "https://www.atlassian.com/",
       "http_status": 200,
-      "login_link": "https://id.atlassian.com/login?continue=https%3A%2F%2Fwww.atlassian.com%2Fgateway%2Fapi%2Fstart%2Fauthredirect%3Fcontinue%3Dhttps%3A%2F%2Fwww.atlassian.com%2F&application=wac--ic",
+      "login_link": "https://event.atlassian.com/flow/atlassian/team27/web/page/home?utm_medium=event-web-referral&utm_source=cross-promo&utm_context=701qb000019i5i6yak&utm_campaign=K:event%7CH:in-person%7CN:team_27%7CP:agnostic%7CO:event-marketing%7CF:pre-event%7CC:event-home&utm_content=enhanced_banner&event_code=Team27",
       "providers": [
         "recaptcha"
       ],
@@ -50,6 +50,25 @@
           "size": "invisible"
         }
       ]
+    },
+    {
+      "url": "https://event.atlassian.com/flow/atlassian/team27/web/page/home?utm_medium=event-web-referral&utm_source=cross-promo&utm_context=701qb000019i5i6yak&utm_campaign=K:event%7CH:in-person%7CN:team_27%7CP:agnostic%7CO:event-marketing%7CF:pre-event%7CC:event-home&utm_content=enhanced_banner&event_code=Team27",
+      "final_url": "https://event.atlassian.com/flow/atlassian/team27/web/page/home?utm_medium=event-web-referral&utm_source=cross-promo&utm_context=701qb000019i5i6yak&utm_campaign=K:event%7CH:in-person%7CN:team_27%7CP:agnostic%7CO:event-marketing%7CF:pre-event%7CC:event-home&utm_content=enhanced_banner&event_code=Team27",
+      "http_status": 200,
+      "login_link": "https://event.atlassian.com/flow/atlassian/team27/web/page/register-now?utm_medium=event-web-referral&utm_source=cross-promo&utm_context=701qb000019i5i6yak&utm_campaign=K:event%7CH:in-person%7CN:team_27%7CP:agnostic%7CO:event-marketing%7CF:pre-event%7CC:event-home&utm_content=enhanced_banner&event_code=Team27",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [

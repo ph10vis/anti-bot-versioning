@@ -12,7 +12,7 @@
         "recaptcha"
       ],
       "recaptcha_types": [
-        "unknown"
+        "key-only"
       ],
       "loader_domains": [],
       "hl": [],
@@ -28,13 +28,32 @@
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
+    },
+    {
+      "url": "https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=http://support.google.com/google-ads/answer/11182074&ec=GAZAdQ",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=http://support.google.com/google-ads/answer/11182074&ec=GAZAdQ&hl=en&passive=true&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S2133414925:1797807326980230",
+      "http_status": 200,
+      "login_link": null,
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [
     "recaptcha"
   ],
   "recaptcha_types": [
-    "unknown"
+    "key-only"
   ],
   "loader_domains": [],
   "hl": [],

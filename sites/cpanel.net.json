@@ -23,10 +23,34 @@
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
+    },
+    {
+      "url": "https://store.cpanel.net/clientarea.php",
+      "final_url": "https://login.webpros.com/auth/login?flow=37c6c109-4e98-4513-ab0f-399d051ef9dd",
+      "http_status": 200,
+      "login_link": "https://login.webpros.com/self-service/registration/browser?return_to=https%3A%2F%2Flogin.webpros.com%2Fauth%2Fpost-login%3Flogin_challenge%3DVq8KJLukShsY_9T64cWjXYJQsGLtDofLmLRHrU9rE9Nl218F_0eFab9Y-sGgbfIBTDAXI2VyWQV9K2z90ziscRXicaF6ZXhtrmozl9y5YX2X3JpJvbwWrs8D_1hzCOrkJl0cDTegqwWEVmPLBDOciHtA8DQMzu2GapmSBy4DWgHDBZlIcEKAkELWHU0ThPRSCemJtNKvMG97Sqze_0XjcQoJOqKp-eTaWfoJ1XXxaB23nCr5AShV-uaohHUElmjB2nGzA2xHAhEbEsjg3usbXijm84k_Io3Incq1oglYdVDhHDVt755OZ7nED_tIRJRQhC54sRVr3B29_s4nttqdCxRmn40zKVxgWMwolV5n7hE3o9l5xywrjcrrVy6fHTRs55G_4DrYVexXPZ065l3nYXwvX6CIDVx2D-VE6fUM1ijxoEC_aFpkK83S_LUSGmEhcDDJY7es5QxuQ6KOkOg86c_2X507pOWJRpD4oq3Nqlho90C-WZIDsZ35e32n_r6QCb80BmiMNwCqFyG4liaPWZ5sXbqlAb8ib1Y8REF2QVDEPizTm2O9TNMNPqxuHwZ1VsDU-UMQo19mclRv2Kw7WNUq_HMfNdP2ekFsM9OMN9f0Ab7UN0NmukZqey_wqMpiL7mw2HehD9GuFbwMuSXjPiUt9tu1A2hpX3vmSUe77KPg0E9YmVyKCecHCLUQ3BSo1ja9AFxkdFjsh7Z-mVojA0iUfUunqRWlD8BeH6sU-poRy8nD0v869TqD7iXMQkVdoV6-WOBbXfMxd-d0fYl7i_m3do9tUCTAkeIoZkNNiqDGMWuGcQcqBqjIxWz0cwmKOve6MV9eQmPQhny0D5qN633qV00YH5gc4kNvi1bO5lI7fk0017wuwp_v7NhmnvxLdnZIN5fSY4Wh2XApgP8XATveEqQDC_KkApM0zDgAau07kXhXOSOUFftU8_HodPx2O5OlMY7qwGjP8rhnnghxFcgv0kwKr8csIbpg6r41DTY1zKVtLto9FQTuT5I-AO8Tei7Tdo57R3we-USMaJ1G-0mGKrFgouh1HWamVh_aCLOJ9zEAa9BY6TZ41n_3b1qPDtjgWbSYALcv7Ff2hxKLk8Agl0R5Fbn24nbJHS1Zs1Ar43Su2cIXZEX7xVPAGiTIX22azv0TeX3Ytek1dhZ_imZs5odHcRTWxTXvA7EXpQx7NIN8hK0PZGafSNM4dXX8XvUBLhcKFAQt1GywIG6Vfi2xPCZlgu4mSCqGRF_WYFEBgG5A-M_F_Lnn92SgJxd87ZhDvPJ3MSlIknCucUdc5lxjO7SEIgUtdA%253D%253D%26client_id%3DcRlVBEHN2zAAbtfyVpKzVC1MdXTP2MKS%26branding%3Dcpanel%26redirect_uri%3Dhttps%253A%252F%252Fid.cpanel.net%252F%253Fopenidconnectcallback%253D1",
+      "providers": [
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAFiLiAohaauI3IXi"
+      ],
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-botmgmt"
+    "cloudflare-botmgmt",
+    "turnstile"
   ],
   "recaptcha_types": [],
   "loader_domains": [],
@@ -34,8 +58,11 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
+    "en",
     "en-us"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": []
+  "turnstile_sitekeys": [
+    "0x4AAAAAAFiLiAohaauI3IXi"
+  ]
 }

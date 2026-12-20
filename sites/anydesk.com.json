@@ -5,11 +5,11 @@
   "pages": [
     {
       "url": "https://anydesk.com/",
-      "final_url": "https://anydesk.com/en",
-      "http_status": 200,
+      "final_url": "https://anydesk.com/",
+      "http_status": 403,
       "login_link": null,
       "providers": [
-        "cloudflare-botmgmt",
+        "cloudflare-challenge",
         "turnstile"
       ],
       "recaptcha_types": [],
@@ -18,18 +18,18 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en"
+        "en-us"
       ],
       "sitekeys": [],
       "turnstile_sitekeys": [
-        "0x4AAAAAAB9a0bMwSvW3uqTc"
+        "0x4AAAAAAADnPIDROrmt1Wwj"
       ],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-botmgmt",
+    "cloudflare-challenge",
     "turnstile"
   ],
   "recaptcha_types": [],
@@ -38,10 +38,10 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en"
+    "en-us"
   ],
   "sitekeys": [],
   "turnstile_sitekeys": [
-    "0x4AAAAAAB9a0bMwSvW3uqTc"
+    "0x4AAAAAAADnPIDROrmt1Wwj"
   ]
 }

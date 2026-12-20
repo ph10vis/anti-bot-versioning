@@ -25,9 +25,34 @@
       ],
       "loaders": [],
       "anchors": []
+    },
+    {
+      "url": "https://tinyurl.com/app/register",
+      "final_url": "https://tinyurl.com/app/register",
+      "http_status": 403,
+      "login_link": null,
+      "providers": [
+        "cloudflare-challenge",
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAADnPIDROrmt1Wwj"
+      ],
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [
+    "cloudflare-challenge",
     "turnstile"
   ],
   "recaptcha_types": [],
@@ -36,10 +61,12 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en"
+    "en",
+    "en-us"
   ],
   "sitekeys": [],
   "turnstile_sitekeys": [
+    "0x4AAAAAAADnPIDROrmt1Wwj",
     "0x4AAAAAAAWaftO6M9nMBXRA"
   ]
 }

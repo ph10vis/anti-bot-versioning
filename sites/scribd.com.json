@@ -24,12 +24,10 @@
     },
     {
       "url": "https://www.scribd.com/oauth/signup",
-      "final_url": "https://auth.scribd.com/u/signup?state=hKFo2SBGSXdUaTVsajdVR0kyU1lRX2UtbHBlVzdON0VtSUJCc6Fur3VuaXZlcnNhbC1sb2dpbqN0aWTZIF84R2hINldqbnpNbDY5aG1rMXhnQVFMYmV0WGd5ZjNUo2NpZNkgZ3ljN3lyZnpzdkpmaXd5bHNlYXU4Y3g5dVZhb2FOU1A&ui_locales=en",
+      "final_url": "https://www.scribd.com/oauth/signup",
       "http_status": 200,
-      "login_link": "https://auth.scribd.com/u/login?state=hKFo2SBGSXdUaTVsajdVR0kyU1lRX2UtbHBlVzdON0VtSUJCc6Fur3VuaXZlcnNhbC1sb2dpbqN0aWTZIF84R2hINldqbnpNbDY5aG1rMXhnQVFMYmV0WGd5ZjNUo2NpZNkgZ3ljN3lyZnpzdkpmaXd5bHNlYXU4Y3g5dVZhb2FOU1A&ui_locales=en",
-      "providers": [
-        "turnstile"
-      ],
+      "login_link": null,
+      "providers": [],
       "recaptcha_types": [],
       "loader_domains": [],
       "hl": [],
@@ -39,16 +37,12 @@
         "en"
       ],
       "sitekeys": [],
-      "turnstile_sitekeys": [
-        "0x4AAAAAACwSuI5jPtwnNwc5"
-      ],
+      "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
     }
   ],
-  "providers": [
-    "turnstile"
-  ],
+  "providers": [],
   "recaptcha_types": [],
   "loader_domains": [],
   "hl": [],
@@ -59,7 +53,5 @@
     "en-us"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": [
-    "0x4AAAAAACwSuI5jPtwnNwc5"
-  ]
+  "turnstile_sitekeys": []
 }

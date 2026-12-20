@@ -27,12 +27,8 @@
       "final_url": "https://web.whatsapp.com/",
       "http_status": 200,
       "login_link": null,
-      "providers": [
-        "recaptcha"
-      ],
-      "recaptcha_types": [
-        "unknown"
-      ],
+      "providers": [],
+      "recaptcha_types": [],
       "loader_domains": [],
       "hl": [],
       "bundle_langs": [],
@@ -40,20 +36,14 @@
       "page_lang": [
         "en"
       ],
-      "sitekeys": [
-        "6LtBx1AvY1p_RowRihS8D_Cp5mjgiY5OCidKhYVq"
-      ],
+      "sitekeys": [],
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
     }
   ],
-  "providers": [
-    "recaptcha"
-  ],
-  "recaptcha_types": [
-    "unknown"
-  ],
+  "providers": [],
+  "recaptcha_types": [],
   "loader_domains": [],
   "hl": [],
   "bundle_langs": [],
@@ -61,8 +51,6 @@
   "page_lang": [
     "en"
   ],
-  "sitekeys": [
-    "6LtBx1AvY1p_RowRihS8D_Cp5mjgiY5OCidKhYVq"
-  ],
+  "sitekeys": [],
   "turnstile_sitekeys": []
 }

@@ -7,7 +7,7 @@
       "url": "https://ieee.org/",
       "final_url": "https://www.ieee.org/",
       "http_status": 202,
-      "login_link": "https://www.ieee.org/profile/public/createwebaccount/showCreateAccount.html?url=https%3A%2F%2Fwww.ieee.org%2F&ShowMGAMarkeatbilityOptIn=true",
+      "login_link": null,
       "providers": [
         "aws-waf-captcha"
       ],

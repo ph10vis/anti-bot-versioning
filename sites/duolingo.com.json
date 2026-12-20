@@ -50,6 +50,54 @@
           "size": "invisible"
         }
       ]
+    },
+    {
+      "url": "https://www.duolingo.com/register",
+      "final_url": "https://www.duolingo.com/register",
+      "http_status": 200,
+      "login_link": null,
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "recaptcha.net"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LcLOdsjAAAAAFfwGusLLnnn492SOGhsCh-uEAvI"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "recaptcha.net",
+          "kind": "enterprise",
+          "render": "6LcLOdsjAAAAAFfwGusLLnnn492SOGhsCh-uEAvI",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6LcLOdsjAAAAAFfwGusLLnnn492SOGhsCh-uEAvI",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
     }
   ],
   "providers": [

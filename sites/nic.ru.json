@@ -12,7 +12,7 @@
         "recaptcha"
       ],
       "recaptcha_types": [
-        "unknown"
+        "key-only"
       ],
       "loader_domains": [],
       "hl": [],
@@ -27,13 +27,30 @@
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
+    },
+    {
+      "url": "https://www.nic.ru/auth/login/",
+      "final_url": "https://www.nic.ru/auth-v2/login/methods/password?bo=%2Fauth-v2%2Foauth%2Fae%3Faccess_type%3Donline%26client_id%3Dauth_login%26prompt%3Dlogin%26redirect_uri%3Dhttps%253A%252F%252Fwww.nic.ru%252Fauth%252Flogin%252F%26response_type%3Dcode%26scope%3Dopenid",
+      "http_status": 200,
+      "login_link": "https://www.nic.ru/auth/login/",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [
     "recaptcha"
   ],
   "recaptcha_types": [
-    "unknown"
+    "key-only"
   ],
   "loader_domains": [],
   "hl": [],

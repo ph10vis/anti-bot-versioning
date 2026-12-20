@@ -26,12 +26,12 @@
       "url": "https://app.datadoghq.com/",
       "final_url": "https://app.datadoghq.com/account/login?next=%2F",
       "http_status": 200,
-      "login_link": "https://app.datadoghq.eu/signup",
+      "login_link": "https://app.datadoghq.com/signup",
       "providers": [
         "recaptcha"
       ],
       "recaptcha_types": [
-        "unknown"
+        "key-only"
       ],
       "loader_domains": [],
       "hl": [],
@@ -50,7 +50,7 @@
     "recaptcha"
   ],
   "recaptcha_types": [
-    "unknown"
+    "key-only"
   ],
   "loader_domains": [],
   "hl": [],

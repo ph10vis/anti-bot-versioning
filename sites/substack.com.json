@@ -13,7 +13,33 @@
         "recaptcha"
       ],
       "recaptcha_types": [
-        "unknown"
+        "key-only"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LeI15YsAAAAAPXyDcvuVqipba_jEFQCjz1PFQoz"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://substack.com/onboarding?flow=creator_signup",
+      "final_url": "https://substack.com/onboarding?flow=creator_signup",
+      "http_status": 200,
+      "login_link": "https://substack.com/account/login",
+      "providers": [
+        "cloudflare-botmgmt",
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "key-only"
       ],
       "loader_domains": [],
       "hl": [],
@@ -35,7 +61,7 @@
     "recaptcha"
   ],
   "recaptcha_types": [
-    "unknown"
+    "key-only"
   ],
   "loader_domains": [],
   "hl": [],

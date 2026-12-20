@@ -5,26 +5,7 @@
   "pages": [
     {
       "url": "https://tandfonline.com/",
-      "final_url": "https://www.tandfonline.com/",
-      "http_status": 200,
-      "login_link": "https://www.tandfonline.com/action/showLogin?uri=%2F",
-      "providers": [],
-      "recaptcha_types": [],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
-      "page_lang": [
-        "en"
-      ],
-      "sitekeys": [],
-      "turnstile_sitekeys": [],
-      "loaders": [],
-      "anchors": []
-    },
-    {
-      "url": "https://www.tandfonline.com/action/showLogin?uri=%2F",
-      "final_url": "https://www.tandfonline.com/action/showLogin?uri=%2F",
+      "final_url": "https://tandfonline.com/",
       "http_status": 403,
       "login_link": null,
       "providers": [
@@ -57,7 +38,6 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en",
     "en-us"
   ],
   "sitekeys": [],

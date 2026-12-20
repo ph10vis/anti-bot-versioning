@@ -50,6 +50,54 @@
           "size": "invisible"
         }
       ]
+    },
+    {
+      "url": "https://www.pinterest.com/login/",
+      "final_url": "https://www.pinterest.com/login/",
+      "http_status": 200,
+      "login_link": null,
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "recaptcha.net"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6Ldx7ZkUAAAAAF3SZ05DRL2Kdh911tCa3qFP0-0r"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "recaptcha.net",
+          "kind": "enterprise",
+          "render": "6Ldx7ZkUAAAAAF3SZ05DRL2Kdh911tCa3qFP0-0r",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6Ldx7ZkUAAAAAF3SZ05DRL2Kdh911tCa3qFP0-0r",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
     }
   ],
   "providers": [

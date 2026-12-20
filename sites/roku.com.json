@@ -25,78 +25,42 @@
     {
       "url": "https://my.roku.com/signup",
       "final_url": "https://my.roku.com/signup",
-      "http_status": 200,
-      "login_link": "https://my.roku.com/signin",
+      "http_status": 403,
+      "login_link": null,
       "providers": [
-        "recaptcha"
+        "cloudflare-challenge",
+        "turnstile"
       ],
-      "recaptcha_types": [
-        "enterprise-score"
-      ],
-      "loader_domains": [
-        "google.com"
-      ],
-      "hl": [
-        "en"
-      ],
-      "bundle_langs": [
-        "en"
-      ],
-      "releases": [
-        "HzvUlBBhftrPtgXS-eyBM8Au"
-      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
       "page_lang": [
-        "en"
+        "en-us"
       ],
-      "sitekeys": [
-        "6LeMbwsUAAAAALtuMFhC8nSLW0CTj7bBOciC8oZx",
-        "6LeUE6gnAAAAAGZuYAv9dwaqM1VlCPtguAacDvS1"
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAAAjq6WYeRDKmebM"
       ],
-      "turnstile_sitekeys": [],
-      "loaders": [
-        {
-          "domain": "google.com",
-          "kind": "enterprise",
-          "render": "6LeUE6gnAAAAAGZuYAv9dwaqM1VlCPtguAacDvS1",
-          "hl": null
-        }
-      ],
-      "anchors": [
-        {
-          "api": "enterprise",
-          "sitekey": "6LeUE6gnAAAAAGZuYAv9dwaqM1VlCPtguAacDvS1",
-          "hl": "en",
-          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
-          "size": "invisible"
-        }
-      ]
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [
-    "recaptcha"
+    "cloudflare-challenge",
+    "turnstile"
   ],
-  "recaptcha_types": [
-    "enterprise-score"
-  ],
-  "loader_domains": [
-    "google.com"
-  ],
-  "hl": [
-    "en"
-  ],
-  "bundle_langs": [
-    "en"
-  ],
-  "releases": [
-    "HzvUlBBhftrPtgXS-eyBM8Au"
-  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
   "page_lang": [
-    "en",
     "en-us"
   ],
-  "sitekeys": [
-    "6LeMbwsUAAAAALtuMFhC8nSLW0CTj7bBOciC8oZx",
-    "6LeUE6gnAAAAAGZuYAv9dwaqM1VlCPtguAacDvS1"
-  ],
-  "turnstile_sitekeys": []
+  "sitekeys": [],
+  "turnstile_sitekeys": [
+    "0x4AAAAAAAAjq6WYeRDKmebM"
+  ]
 }

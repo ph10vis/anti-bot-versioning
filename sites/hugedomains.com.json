@@ -51,6 +51,55 @@
           "size": "invisible"
         }
       ]
+    },
+    {
+      "url": "https://www.hugedomains.com/payment-plan-login.cfm",
+      "final_url": "https://www.hugedomains.com/payment-plan-login.cfm",
+      "http_status": 200,
+      "login_link": "https://www.hugedomains.com/payment-plan-login.cfm",
+      "providers": [
+        "cloudflare-botmgmt",
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LdRB9UiAAAAABaf3jRLyU_gwaGIp-3OvR51myRx"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "enterprise",
+          "render": "6LdRB9UiAAAAABaf3jRLyU_gwaGIp-3OvR51myRx",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6LdRB9UiAAAAABaf3jRLyU_gwaGIp-3OvR51myRx",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
     }
   ],
   "providers": [

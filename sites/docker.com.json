@@ -50,6 +50,25 @@
           "size": "invisible"
         }
       ]
+    },
+    {
+      "url": "https://app.docker.com/login",
+      "final_url": "https://login.docker.com/u/login/identifier?state=hKFo2SBHVlZkbGF3cEhna0tTNEZsdWJUS3R2bXg2UmkyQmpteKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIFhpdGlVMXhIN3Q0S0JTZHprZFZHNWoxVHljY2xjM0Fxo2NpZNkgRmkyQ0VleDZtMzhkS1lxdnZaWVljSms5SUN0cGc3ZzQ",
+      "http_status": 200,
+      "login_link": "https://app.docker.com/sso/login",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [
@@ -71,6 +90,7 @@
     "HzvUlBBhftrPtgXS-eyBM8Au"
   ],
   "page_lang": [
+    "en",
     "en-us"
   ],
   "sitekeys": [

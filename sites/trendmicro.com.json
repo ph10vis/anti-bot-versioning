@@ -5,7 +5,7 @@
   "pages": [
     {
       "url": "https://trendmicro.com/",
-      "final_url": "https://www.trendmicro.com/en_gb/business.html",
+      "final_url": "https://www.trendmicro.com/en_us/business.html",
       "http_status": 200,
       "login_link": "https://signin.v1.trendmicro.com/",
       "providers": [],
@@ -15,7 +15,7 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en-gb"
+        "en-us"
       ],
       "sitekeys": [],
       "turnstile_sitekeys": [],
@@ -91,7 +91,7 @@
   ],
   "page_lang": [
     "en",
-    "en-gb"
+    "en-us"
   ],
   "sitekeys": [
     "6LcknsskAAAAAEcXB7V495WGAh8wPQ7LApjUyPEy"

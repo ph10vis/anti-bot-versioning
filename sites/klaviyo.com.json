@@ -51,10 +51,34 @@
           "size": "invisible"
         }
       ]
+    },
+    {
+      "url": "https://www.klaviyo.com/login",
+      "final_url": "https://www.klaviyo.com/login",
+      "http_status": 200,
+      "login_link": null,
+      "providers": [
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAABo_Rx4B3hQ1wZV7"
+      ],
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [
-    "recaptcha"
+    "recaptcha",
+    "turnstile"
   ],
   "recaptcha_types": [
     "v3"
@@ -78,5 +102,7 @@
   "sitekeys": [
     "6Lc-vxErAAAAAKq79hQ2CEfaUCBld0hVMtRboXtB"
   ],
-  "turnstile_sitekeys": []
+  "turnstile_sitekeys": [
+    "0x4AAAAAABo_Rx4B3hQ1wZV7"
+  ]
 }

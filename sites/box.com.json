@@ -23,19 +23,50 @@
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
+    },
+    {
+      "url": "https://account.box.com/signup/developer",
+      "final_url": "https://account.box.com/signup/developer",
+      "http_status": 200,
+      "login_link": "https://account.box.com/login",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "key-only"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [
+        "6LdJ4jcUAAAAAAVcyRZOwt8Aweifxs9Q8zWte_eT"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-botmgmt"
+    "cloudflare-botmgmt",
+    "recaptcha"
   ],
-  "recaptcha_types": [],
+  "recaptcha_types": [
+    "key-only"
+  ],
   "loader_domains": [],
   "hl": [],
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en"
+    "en",
+    "en-us"
   ],
-  "sitekeys": [],
+  "sitekeys": [
+    "6LdJ4jcUAAAAAAVcyRZOwt8Aweifxs9Q8zWte_eT"
+  ],
   "turnstile_sitekeys": []
 }

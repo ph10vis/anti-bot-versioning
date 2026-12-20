@@ -13,7 +13,34 @@
         "recaptcha"
       ],
       "recaptcha_types": [
-        "unknown"
+        "v2-configured"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [
+        "6Lc5iUgsAAAAAPaIcXMjQlar-GK4WzJosBbXBYEg",
+        "6LdHl0gsAAAAAKXDSMH6DhMI8WvGWknEdYOiRmki"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.businessinsider.com/vc-insider-openai-secondary-shares-skydive-anthropic-ipo",
+      "final_url": "https://www.businessinsider.com/vc-insider-openai-secondary-shares-skydive-anthropic-ipo",
+      "http_status": 200,
+      "login_link": "https://www.businessinsider.com/vc-insider-openai-secondary-shares-skydive-anthropic-ipo",
+      "providers": [
+        "cloudflare-botmgmt",
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "v2-configured"
       ],
       "loader_domains": [],
       "hl": [],
@@ -36,7 +63,7 @@
     "recaptcha"
   ],
   "recaptcha_types": [
-    "unknown"
+    "v2-configured"
   ],
   "loader_domains": [],
   "hl": [],

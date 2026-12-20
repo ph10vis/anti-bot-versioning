@@ -23,6 +23,27 @@
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
+    },
+    {
+      "url": "https://www.hcaptcha.com/pricing",
+      "final_url": "https://www.hcaptcha.com/pricing",
+      "http_status": 200,
+      "login_link": "https://www.hcaptcha.com/pricing",
+      "providers": [
+        "hcaptcha"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [

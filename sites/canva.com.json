@@ -6,52 +6,42 @@
     {
       "url": "https://canva.com/",
       "final_url": "https://www.canva.com/",
-      "http_status": 200,
-      "login_link": "https://www.canva.com/signup/",
+      "http_status": 403,
+      "login_link": null,
       "providers": [
-        "cloudflare-botmgmt",
-        "recaptcha"
+        "cloudflare-challenge",
+        "turnstile"
       ],
-      "recaptcha_types": [
-        "unknown"
-      ],
+      "recaptcha_types": [],
       "loader_domains": [],
       "hl": [],
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en"
+        "en-us"
       ],
-      "sitekeys": [
-        "6LcHW9UZAAAAALttQz5oDW1vKH51s-8_gDOs-r4n",
-        "6LcUC1UrAAAAAAe0KkS8Q6dXNa54krxFy0MEo3-v",
-        "6LdwLRYUAAAAAMk_P7lj7011KE3cLI9aUSn36OXu",
-        "6LeG_LcUAAAAADalWY1QvULFpvJOMIJytSE1BxZv"
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAADnPIDROrmt1Wwj"
       ],
-      "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-botmgmt",
-    "recaptcha"
+    "cloudflare-challenge",
+    "turnstile"
   ],
-  "recaptcha_types": [
-    "unknown"
-  ],
+  "recaptcha_types": [],
   "loader_domains": [],
   "hl": [],
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en"
+    "en-us"
   ],
-  "sitekeys": [
-    "6LcHW9UZAAAAALttQz5oDW1vKH51s-8_gDOs-r4n",
-    "6LcUC1UrAAAAAAe0KkS8Q6dXNa54krxFy0MEo3-v",
-    "6LdwLRYUAAAAAMk_P7lj7011KE3cLI9aUSn36OXu",
-    "6LeG_LcUAAAAADalWY1QvULFpvJOMIJytSE1BxZv"
-  ],
-  "turnstile_sitekeys": []
+  "sitekeys": [],
+  "turnstile_sitekeys": [
+    "0x4AAAAAAADnPIDROrmt1Wwj"
+  ]
 }

@@ -31,7 +31,8 @@
         "recaptcha"
       ],
       "recaptcha_types": [
-        "unknown"
+        "v2-configured",
+        "v3-configured"
       ],
       "loader_domains": [],
       "hl": [],
@@ -53,7 +54,8 @@
     "recaptcha"
   ],
   "recaptcha_types": [
-    "unknown"
+    "v2-configured",
+    "v3-configured"
   ],
   "loader_domains": [],
   "hl": [],

@@ -6,10 +6,11 @@
     {
       "url": "https://fandom.com/",
       "final_url": "https://www.fandom.com/",
-      "http_status": 200,
-      "login_link": "https://auth.fandom.com/signin?source=mw&redirect=https%3A%2F%2Fwww.fandom.com&metadata=header-signin-button",
+      "http_status": 403,
+      "login_link": null,
       "providers": [
-        "cloudflare-botmgmt"
+        "cloudflare-challenge",
+        "turnstile"
       ],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -17,16 +18,19 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en"
+        "en-us"
       ],
       "sitekeys": [],
-      "turnstile_sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAADnPIDROrmt1Wwj"
+      ],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-botmgmt"
+    "cloudflare-challenge",
+    "turnstile"
   ],
   "recaptcha_types": [],
   "loader_domains": [],
@@ -34,8 +38,10 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en"
+    "en-us"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": []
+  "turnstile_sitekeys": [
+    "0x4AAAAAAADnPIDROrmt1Wwj"
+  ]
 }

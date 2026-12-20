@@ -5,7 +5,31 @@
   "pages": [
     {
       "url": "https://indeed.com/",
-      "final_url": "https://indeed.com/",
+      "final_url": "https://www.indeed.com/account/login?branding=login-required&from=bot-detection-anonymous-0de3d61f&continue=https%3A%2F%2Findeed.com%2F&rayid=a6d23d40aff93741-PDX",
+      "http_status": 401,
+      "login_link": "https://secure.indeed.com/account/login?hl=en&continue=https%3A%2F%2Fwww.indeed.com",
+      "providers": [
+        "cloudflare-challenge",
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAAAjq6WYeRDKmebM"
+      ],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://secure.indeed.com/account/login?hl=en&continue=https%3A%2F%2Fwww.indeed.com",
+      "final_url": "https://secure.indeed.com/auth?hl=en&continue=https%3A%2F%2Fwww.indeed.com",
       "http_status": 403,
       "login_link": "https://secure.indeed.com/account/login?hl=en&continue=https%3A%2F%2Fwww.indeed.com",
       "providers": [
@@ -22,7 +46,7 @@
       ],
       "sitekeys": [],
       "turnstile_sitekeys": [
-        "0x4AAAAAAADnPIDROrmt1Wwj"
+        "0x4AAAAAAAAjq6WYeRDKmebM"
       ],
       "loaders": [],
       "anchors": []
@@ -42,6 +66,6 @@
   ],
   "sitekeys": [],
   "turnstile_sitekeys": [
-    "0x4AAAAAAADnPIDROrmt1Wwj"
+    "0x4AAAAAAAAjq6WYeRDKmebM"
   ]
 }

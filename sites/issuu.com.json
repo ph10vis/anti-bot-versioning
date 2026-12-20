@@ -50,6 +50,54 @@
           "size": "invisible"
         }
       ]
+    },
+    {
+      "url": "https://issuu.com/signin",
+      "final_url": "https://issuu.com/signin",
+      "http_status": 200,
+      "login_link": "https://issuu.com/sso-signin",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LcSNV8rAAAAAAVOhgT-bhEYFg8D3V1imoxGiOIz"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "enterprise",
+          "render": "6LcSNV8rAAAAAAVOhgT-bhEYFg8D3V1imoxGiOIz",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6LcSNV8rAAAAAAVOhgT-bhEYFg8D3V1imoxGiOIz",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
     }
   ],
   "providers": [

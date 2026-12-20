@@ -5,14 +5,14 @@
   "pages": [
     {
       "url": "https://dailymotion.com/",
-      "final_url": "https://www.dailymotion.com/",
+      "final_url": "https://www.dailymotion.com/us",
       "http_status": 200,
       "login_link": null,
       "providers": [
         "recaptcha"
       ],
       "recaptcha_types": [
-        "unknown"
+        "key-only"
       ],
       "loader_domains": [],
       "hl": [],
@@ -33,7 +33,7 @@
     "recaptcha"
   ],
   "recaptcha_types": [
-    "unknown"
+    "key-only"
   ],
   "loader_domains": [],
   "hl": [],

@@ -7,7 +7,55 @@
       "url": "https://spotify.com/",
       "final_url": "https://open.spotify.com/",
       "http_status": 200,
-      "login_link": null,
+      "login_link": "https://accounts.spotify.com/",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LfCVLAUAAAAALFwwRnnCJ12DalriUGbj8FW_J39"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "enterprise",
+          "render": "6LfCVLAUAAAAALFwwRnnCJ12DalriUGbj8FW_J39",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6LfCVLAUAAAAALFwwRnnCJ12DalriUGbj8FW_J39",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
+    },
+    {
+      "url": "https://accounts.spotify.com/",
+      "final_url": "https://accounts.spotify.com/en/login",
+      "http_status": 200,
+      "login_link": "https://accounts.spotify.com/en/login/google?flow_ctx=ffa75407-0a07-4921-8bac-e12519c6369c%3A1797828879",
       "providers": [
         "recaptcha"
       ],

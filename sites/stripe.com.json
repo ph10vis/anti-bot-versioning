@@ -5,7 +5,7 @@
   "pages": [
     {
       "url": "https://stripe.com/",
-      "final_url": "https://stripe.com/en-sk",
+      "final_url": "https://stripe.com/",
       "http_status": 200,
       "login_link": "https://dashboard.stripe.com/login",
       "providers": [],
@@ -15,7 +15,7 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en-sk"
+        "en-us"
       ],
       "sitekeys": [],
       "turnstile_sitekeys": [],
@@ -53,7 +53,6 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en-sk",
     "en-us"
   ],
   "sitekeys": [],

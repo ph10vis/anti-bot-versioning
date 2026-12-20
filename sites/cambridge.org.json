@@ -6,10 +6,11 @@
     {
       "url": "https://cambridge.org/",
       "final_url": "https://www.cambridge.org/",
-      "http_status": 200,
-      "login_link": "https://www.cambridge.org/signin?referrer=/",
+      "http_status": 403,
+      "login_link": null,
       "providers": [
-        "cloudflare-botmgmt"
+        "cloudflare-challenge",
+        "turnstile"
       ],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -17,16 +18,19 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en"
+        "en-us"
       ],
       "sitekeys": [],
-      "turnstile_sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAADnPIDROrmt1Wwj"
+      ],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-botmgmt"
+    "cloudflare-challenge",
+    "turnstile"
   ],
   "recaptcha_types": [],
   "loader_domains": [],
@@ -34,8 +38,10 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en"
+    "en-us"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": []
+  "turnstile_sitekeys": [
+    "0x4AAAAAAADnPIDROrmt1Wwj"
+  ]
 }

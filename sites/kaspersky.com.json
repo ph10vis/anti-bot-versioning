@@ -5,14 +5,14 @@
   "pages": [
     {
       "url": "https://kaspersky.com/",
-      "final_url": "https://www.kaspersky.com/",
+      "final_url": "https://usa.kaspersky.com/",
       "http_status": 200,
       "login_link": "https://companyaccount.kaspersky.com/account/login",
       "providers": [
         "recaptcha"
       ],
       "recaptcha_types": [
-        "unknown"
+        "key-only"
       ],
       "loader_domains": [],
       "hl": [],
@@ -27,13 +27,32 @@
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
+    },
+    {
+      "url": "https://companyaccount.kaspersky.com/account/login",
+      "final_url": "https://companyaccount.kaspersky.com/account/login",
+      "http_status": 200,
+      "login_link": "https://support.kaspersky.com/corporate/faq-for-business-products?cid=ca&utm_source=companyaccount.kaspersky.com&utm_medium=referral&utm_campaign=company_account&utm_content=en#I-can-not-log-in-to-Kaspersky-CompanyAccount",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [
     "recaptcha"
   ],
   "recaptcha_types": [
-    "unknown"
+    "key-only"
   ],
   "loader_domains": [],
   "hl": [],
