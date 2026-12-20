@@ -71,6 +71,7 @@ jobs:
             msg="snapshot: $(date -u +%F)"
           fi
           git commit -q -m "$msg" -m "$SUMMARY"
+          git pull -q --rebase origin main   # main may have moved while this run was working
           git push
           echo "committed=true" >> "$GITHUB_OUTPUT"
 
