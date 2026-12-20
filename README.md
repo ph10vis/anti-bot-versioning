@@ -1,38 +1,80 @@
-# captcha-watch
+# anti-bot-versioning
 
-Git-scraping tracker for CAPTCHA providers. A GitHub Action records client
-releases hourly (reCAPTCHA, Turnstile, Android SDK) and surveys daily how a list of services uses
-them. Every change is a commit, so git history is the archive.
-## Releases (`scripts/fetch.py`, hourly)
-Each entry in `config.json > loaders` has a `provider`:
+Tracks CAPTCHA/anti-bot client releases (reCAPTCHA, Cloudflare Turnstile, the reCAPTCHA Android SDK) hourly and surveys which top sites use which provider daily. Every change is a commit; this page is generated from the data by `scripts/report.py`.
 
-| provider | targets | version from |
+## Current versions
+
+| product | version | released | first seen here |
+|---|---|---|---|
+| reCAPTCHA (web) | `HzvUlBBhftrPtgXS-eyBM8Au` | 2026-12-10 | 2026-12-18 |
+| reCAPTCHA Enterprise | `HzvUlBBhftrPtgXS-eyBM8Au` | 2026-12-10 | 2026-12-18 |
+| reCAPTCHA Android SDK | `18.9.4` | 2026-11-03 | 2026-12-18 |
+| Cloudflare Turnstile | `17ee31ac63b7` | 2026-12-16 | 2026-12-18 |
+
+Latest Turnstile changelog entry: [Turnstile - Turnstile in China](https://developers.cloudflare.com/changelog/post/2026-12-02-turnstile-in-china/) (2026-12-02)
+
+## Release cadence
+
+- **reCAPTCHA**: 366 versions since 2019-09; in the last 12 months a new one every **7 days** (median).
+- **Turnstile**: 127 versions since 2022-12; in the last 12 months a new one every **10 days** (median).
+
+| year | reCAPTCHA | Turnstile |
 |---|---|---|
-| `recaptcha` | `api`, `enterprise`, `recaptcha-net`, `recaptcha-net-enterprise` | release ID in the loader; web-worker stub cross-checked |
-| `turnstile` | `turnstile` | `api.js` 302 `Location: /turnstile/v0/g/<build>/api.js` (no body download) |
-| `maven` | `recaptcha-android` | `<release>` in the Android SDK's maven-metadata.xml |
-| `rss` | `turnstile-changelog` | newest entry of Cloudflare's Turnstile changelog feed |
+| 2019 | 10 | 0 |
+| 2020 | 49 | 0 |
+| 2021 | 51 | 0 |
+| 2022 | 44 | 2 |
+| 2023 | 54 | 25 |
+| 2024 | 41 | 33 |
+| 2025 | 58 | 33 |
+| 2026 | 59 | 34 |
 
-- `releases.json`: every version ever seen, per provider: `first_seen`, `last_seen` (date),
-  `build_date` (reCAPTCHA: the bundle's `Last-Modified`; Maven: `lastUpdated`; RSS: `pubDate`),
-  `seen_via` (which loaders, `site-survey`, `wayback`). Two IDs live at once = staged rollout.
-- A version never seen before → commit, `CHANGELOG.md` entry; reCAPTCHA/Turnstile also get a git
-  tag + GitHub Release. Flipping back to a known ID updates `state.json` but is not a release.
-- Heavy parts run only on a new version: `bundles/`, `pretty/` (readable diffs), `strings/<lang>.txt`.
-- Older IDs (`seen_via: wayback`, `archived_first` / `archived_last`) were seeded once from the
-  Wayback Machine's capture index.
+Latest reCAPTCHA releases:
 
-## Site survey (`scripts/sites.py`, daily)
-Sites = `config.json > sites` (hand-picked) + `toplist.json`: the top 100 Tranco sites on which a
-CAPTCHA/bot provider was detected (rebuilt monthly, when missing, or on a manual run). Pages load in
-headless Chromium (plus the login page they link); detection reads the network requests: reCAPTCHA
-type (`v2-checkbox`, `v2-invisible`, `v3`, `enterprise-*`; `*-configured` / `key-only` when the key is
-in the page config but reCAPTCHA loads only on a later action, e.g. YouTube's `RECAPTCHA_V3_SITEKEY`), sitekeys, `hl`, the release actually
-loaded, and other providers (Turnstile, hCaptcha, Arkose, Cloudflare challenge, AWS WAF, …).
-Outputs: `sites/<name>.json`, `data/observations.csv` (row per site per day), `SITES.md`.
-CAPTCHAs shown only on submit or to suspicious traffic are not seen: counts are a lower bound.
+| release | date | seen via |
+|---|---|---|
+| `tbQJ9eKDPgXn3mt5uira3Ok9` | 2026-12-14 | wayback |
+| `HzvUlBBhftrPtgXS-eyBM8Au` | 2026-12-10 | api, enterprise, recaptcha-net, recaptcha-net-enterprise, site-survey, wayback |
+| `iIMlVqyIGPIhVKfa-y7tyNNN` | 2026-12-02 | wayback |
+| `DqDoLJqJmjhqr0vRwNZ2MCHA` | 2026-11-19 | wayback |
+| `4i3aN5wAweL7i3ADI7BSX4B-` | 2026-11-13 | wayback |
 
-## Usage
-    uv sync && uv run playwright install chromium
-    uv run scripts/fetch.py
-    uv run scripts/sites.py [--refresh-toplist [N]]
+## Who uses what
+
+Survey of 104 sites on 2026-12-20 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **93** show a provider, **27** use more than one.
+
+| provider | sites | share |
+|---|---|---|
+| recaptcha | 49 | 47% |
+| turnstile | 31 | 30% |
+| cloudflare-challenge | 20 | 19% |
+| cloudflare-botmgmt | 16 | 15% |
+| hcaptcha | 3 | 3% |
+| aws-waf-captcha | 2 | 2% |
+
+reCAPTCHA integration:
+
+| type | sites |
+|---|---|
+| enterprise-score | 18 |
+| key-only | 11 |
+| v3 | 8 |
+| v2-invisible | 5 |
+| v2-configured | 4 |
+| v2-checkbox | 3 |
+| v3-configured | 3 |
+| v2-unknown | 2 |
+| enterprise-configured | 2 |
+| enterprise-invisible | 1 |
+| enterprise-unknown | 1 |
+
+`*-configured` / `key-only`: the key is in the page config but reCAPTCHA loads only on a later action (e.g. YouTube's `RECAPTCHA_V3_SITEKEY`).
+
+Seen from a GitHub Actions runner (datacenter IP): Cloudflare challenges and Turnstile appear more often than for a home connection. Comparisons over time are like for like.
+
+## More
+
+- [SITES.md](SITES.md): every surveyed site with its providers, types, language and release
+- [CHANGELOG.md](CHANGELOG.md): versions as they were detected
+- [releases.json](releases.json): every version ever seen, with dates (history from the Wayback Machine)
+- [docs/how-it-works.md](docs/how-it-works.md): what is fetched, how, and where it is stored
