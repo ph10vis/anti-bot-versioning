@@ -1,0 +1,41 @@
+{
+  "name": "amazon.co.jp",
+  "source": "toplist",
+  "rank": 502,
+  "pages": [
+    {
+      "url": "https://amazon.co.jp/",
+      "final_url": "https://www.amazon.co.jp/",
+      "http_status": 202,
+      "login_link": "https://www.amazon.co.jp/-/en/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.co.jp%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=jpflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
+      "providers": [
+        "aws-waf-captcha"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "aws-waf-captcha"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en-us"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": []
+}

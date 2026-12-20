@@ -1,0 +1,62 @@
+{
+  "name": "slideshare.net",
+  "source": "toplist",
+  "rank": 601,
+  "pages": [
+    {
+      "url": "https://slideshare.net/",
+      "final_url": "https://www.slideshare.net/",
+      "http_status": 200,
+      "login_link": "https://www.slideshare.net/login?from_source=%2F",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.slideshare.net/login?from_source=%2F",
+      "final_url": "https://www.slideshare.net/login?from_source=%2F",
+      "http_status": 200,
+      "login_link": "https://www.slideshare.net/login?from_source=%2F#",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "unknown"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [],
+      "sitekeys": [
+        "6Ldsj4YcAAAAAPAmN_0aw9gDzAgP7iFKTutJteKB"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "unknown"
+  ],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [],
+  "sitekeys": [
+    "6Ldsj4YcAAAAAPAmN_0aw9gDzAgP7iFKTutJteKB"
+  ],
+  "turnstile_sitekeys": []
+}

@@ -1,0 +1,49 @@
+{
+  "name": "kaspersky.com",
+  "source": "toplist",
+  "rank": 210,
+  "pages": [
+    {
+      "url": "https://kaspersky.com/",
+      "final_url": "https://www.kaspersky.com/",
+      "http_status": 200,
+      "login_link": "https://companyaccount.kaspersky.com/account/login",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "unknown"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LfOI18sAAAAAOEk7hFX0JsVPkPI-ceXxeuGKpdK"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "unknown"
+  ],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6LfOI18sAAAAAOEk7hFX0JsVPkPI-ceXxeuGKpdK"
+  ],
+  "turnstile_sitekeys": []
+}

@@ -1,0 +1,80 @@
+{
+  "name": "netflix.com",
+  "source": "toplist",
+  "rank": 39,
+  "pages": [
+    {
+      "url": "https://netflix.com/",
+      "final_url": "https://www.netflix.com/sk/",
+      "http_status": 200,
+      "login_link": "https://www.netflix.com/sk/login",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LdqW_EqAAAAAO87Fb_kcZfNzs0IqJRcKiJDYpUv"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "enterprise",
+          "render": "6LdqW_EqAAAAAO87Fb_kcZfNzs0IqJRcKiJDYpUv",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6LdqW_EqAAAAAO87Fb_kcZfNzs0IqJRcKiJDYpUv",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "enterprise-score"
+  ],
+  "loader_domains": [
+    "google.com"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6LdqW_EqAAAAAO87Fb_kcZfNzs0IqJRcKiJDYpUv"
+  ],
+  "turnstile_sitekeys": []
+}

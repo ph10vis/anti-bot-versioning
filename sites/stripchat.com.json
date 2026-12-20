@@ -1,0 +1,64 @@
+{
+  "name": "stripchat.com",
+  "source": "toplist",
+  "rank": 705,
+  "pages": [
+    {
+      "url": "https://stripchat.com/",
+      "final_url": "https://stripchat.com/",
+      "http_status": 200,
+      "login_link": "https://stripchat.com/signup",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://stripchat.com/signup",
+      "final_url": "https://stripchat.com/signup/user",
+      "http_status": 200,
+      "login_link": "https://stripchat.com/signup/studio",
+      "providers": [
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAB6R6HlZxrEthqD-"
+      ],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "turnstile"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": [
+    "0x4AAAAAAB6R6HlZxrEthqD-"
+  ]
+}

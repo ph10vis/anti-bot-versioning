@@ -1,0 +1,51 @@
+{
+  "name": "substack.com",
+  "source": "toplist",
+  "rank": 429,
+  "pages": [
+    {
+      "url": "https://substack.com/",
+      "final_url": "https://substack.com/",
+      "http_status": 200,
+      "login_link": "https://substack.com/onboarding?flow=creator_signup",
+      "providers": [
+        "cloudflare-botmgmt",
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "unknown"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LeI15YsAAAAAPXyDcvuVqipba_jEFQCjz1PFQoz"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "cloudflare-botmgmt",
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "unknown"
+  ],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6LeI15YsAAAAAPXyDcvuVqipba_jEFQCjz1PFQoz"
+  ],
+  "turnstile_sitekeys": []
+}

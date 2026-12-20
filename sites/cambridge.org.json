@@ -1,0 +1,41 @@
+{
+  "name": "cambridge.org",
+  "source": "toplist",
+  "rank": 682,
+  "pages": [
+    {
+      "url": "https://cambridge.org/",
+      "final_url": "https://www.cambridge.org/",
+      "http_status": 200,
+      "login_link": "https://www.cambridge.org/signin?referrer=/",
+      "providers": [
+        "cloudflare-botmgmt"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "cloudflare-botmgmt"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": []
+}

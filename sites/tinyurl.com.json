@@ -1,0 +1,45 @@
+{
+  "name": "tinyurl.com",
+  "source": "toplist",
+  "rank": 315,
+  "pages": [
+    {
+      "url": "https://tinyurl.com/",
+      "final_url": "https://tinyurl.com/",
+      "http_status": 200,
+      "login_link": "https://tinyurl.com/app/register",
+      "providers": [
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAAWaftO6M9nMBXRA"
+      ],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "turnstile"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": [
+    "0x4AAAAAAAWaftO6M9nMBXRA"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "speedtest.net",
+  "source": "toplist",
+  "rank": 476,
+  "pages": [
+    {
+      "url": "https://speedtest.net/",
+      "final_url": "https://www.speedtest.net/",
+      "http_status": 200,
+      "login_link": "https://www.speedtest.net/login",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "unknown"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LdPPe4SAAAAAKTUAgnOXnmcuwebVPkwD_0fQxAI"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "unknown"
+  ],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6LdPPe4SAAAAAKTUAgnOXnmcuwebVPkwD_0fQxAI"
+  ],
+  "turnstile_sitekeys": []
+}

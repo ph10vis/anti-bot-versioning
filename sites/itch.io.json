@@ -1,0 +1,67 @@
+{
+  "name": "itch.io",
+  "source": "toplist",
+  "rank": 699,
+  "pages": [
+    {
+      "url": "https://itch.io/",
+      "final_url": "https://itch.io/",
+      "http_status": 200,
+      "login_link": "https://itch.io/login",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://itch.io/login",
+      "final_url": "https://itch.io/login",
+      "http_status": 403,
+      "login_link": null,
+      "providers": [
+        "cloudflare-challenge",
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAADnPIDROrmt1Wwj"
+      ],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "cloudflare-challenge",
+    "turnstile"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en",
+    "en-us"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": [
+    "0x4AAAAAAADnPIDROrmt1Wwj"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "deepl.com",
+  "source": "toplist",
+  "rank": 685,
+  "pages": [
+    {
+      "url": "https://deepl.com/",
+      "final_url": "https://www.deepl.com/en",
+      "http_status": 200,
+      "login_link": "https://www.deepl.com/en/signup?cta=checkout&is_api=true&productId=api-developer",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.deepl.com/en/signup?cta=checkout&is_api=true&productId=api-developer",
+      "final_url": "https://www.deepl.com/en/signup?cta=checkout&is_api=true&productId=api-developer",
+      "http_status": 200,
+      "login_link": "https://w.deepl.com/signin/oidc_login?redirect_uri=https%3A%2F%2Fwww.deepl.com&prompt=select_account",
+      "providers": [
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAAJueC240_GAtlJS"
+      ],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "turnstile"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": [
+    "0x4AAAAAAAJueC240_GAtlJS"
+  ]
+}

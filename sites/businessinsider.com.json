@@ -1,0 +1,53 @@
+{
+  "name": "businessinsider.com",
+  "source": "toplist",
+  "rank": 499,
+  "pages": [
+    {
+      "url": "https://businessinsider.com/",
+      "final_url": "https://www.businessinsider.com/",
+      "http_status": 200,
+      "login_link": "https://www.businessinsider.com/vc-insider-openai-secondary-shares-skydive-anthropic-ipo",
+      "providers": [
+        "cloudflare-botmgmt",
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "unknown"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [
+        "6Lc5iUgsAAAAAPaIcXMjQlar-GK4WzJosBbXBYEg",
+        "6LdHl0gsAAAAAKXDSMH6DhMI8WvGWknEdYOiRmki"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "cloudflare-botmgmt",
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "unknown"
+  ],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en-us"
+  ],
+  "sitekeys": [
+    "6Lc5iUgsAAAAAPaIcXMjQlar-GK4WzJosBbXBYEg",
+    "6LdHl0gsAAAAAKXDSMH6DhMI8WvGWknEdYOiRmki"
+  ],
+  "turnstile_sitekeys": []
+}

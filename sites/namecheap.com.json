@@ -1,0 +1,87 @@
+{
+  "name": "namecheap.com",
+  "source": "toplist",
+  "rank": 247,
+  "pages": [
+    {
+      "url": "https://namecheap.com/",
+      "final_url": "https://www.namecheap.com/",
+      "http_status": 200,
+      "login_link": "https://www.namecheap.com/myaccount/signup/",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.namecheap.com/myaccount/signup/",
+      "final_url": "https://www.namecheap.com/myaccount/signup/",
+      "http_status": 200,
+      "login_link": "https://www.namecheap.com/myaccount/signup/",
+      "providers": [
+        "cloudflare-botmgmt",
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "v2-unknown"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [],
+      "sitekeys": [
+        "6LeEbv4nAAAAAMNSifziQbbbNk0aeFQ0_NFcVRXL"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "api",
+          "render": "explicit",
+          "hl": null
+        }
+      ],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "cloudflare-botmgmt",
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "v2-unknown"
+  ],
+  "loader_domains": [
+    "google.com"
+  ],
+  "hl": [],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6LeEbv4nAAAAAMNSifziQbbbNk0aeFQ0_NFcVRXL"
+  ],
+  "turnstile_sitekeys": []
+}

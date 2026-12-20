@@ -1,0 +1,68 @@
+{
+  "name": "whatsapp.com",
+  "source": "toplist",
+  "rank": 45,
+  "pages": [
+    {
+      "url": "https://whatsapp.net/",
+      "final_url": "https://www.whatsapp.com/",
+      "http_status": 200,
+      "login_link": "https://web.whatsapp.com/",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://web.whatsapp.com/",
+      "final_url": "https://web.whatsapp.com/",
+      "http_status": 200,
+      "login_link": null,
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "unknown"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LtBx1AvY1p_RowRihS8D_Cp5mjgiY5OCidKhYVq"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "unknown"
+  ],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6LtBx1AvY1p_RowRihS8D_Cp5mjgiY5OCidKhYVq"
+  ],
+  "turnstile_sitekeys": []
+}

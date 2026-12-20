@@ -1,0 +1,80 @@
+{
+  "name": "time.com",
+  "source": "toplist",
+  "rank": 612,
+  "pages": [
+    {
+      "url": "https://time.com/",
+      "final_url": "https://time.com/",
+      "http_status": 200,
+      "login_link": null,
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LeRFYwsAAAAAKWh_7LgTKJe13srl-Zw0P0KsECT"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "enterprise",
+          "render": "6LeRFYwsAAAAAKWh_7LgTKJe13srl-Zw0P0KsECT",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6LeRFYwsAAAAAKWh_7LgTKJe13srl-Zw0P0KsECT",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "enterprise-score"
+  ],
+  "loader_domains": [
+    "google.com"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6LeRFYwsAAAAAKWh_7LgTKJe13srl-Zw0P0KsECT"
+  ],
+  "turnstile_sitekeys": []
+}

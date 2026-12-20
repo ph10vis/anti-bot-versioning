@@ -1,0 +1,41 @@
+{
+  "name": "box.com",
+  "source": "toplist",
+  "rank": 632,
+  "pages": [
+    {
+      "url": "https://box.com/",
+      "final_url": "https://www.box.com/",
+      "http_status": 200,
+      "login_link": "https://account.box.com/signup/developer",
+      "providers": [
+        "cloudflare-botmgmt"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "cloudflare-botmgmt"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": []
+}

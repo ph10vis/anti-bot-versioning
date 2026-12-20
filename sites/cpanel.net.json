@@ -1,0 +1,41 @@
+{
+  "name": "cpanel.net",
+  "source": "toplist",
+  "rank": 267,
+  "pages": [
+    {
+      "url": "https://cpanel.net/",
+      "final_url": "https://www.cpanel.net/",
+      "http_status": 200,
+      "login_link": "https://store.cpanel.net/clientarea.php",
+      "providers": [
+        "cloudflare-botmgmt"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "cloudflare-botmgmt"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en-us"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": []
+}

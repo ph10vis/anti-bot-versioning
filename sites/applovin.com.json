@@ -1,0 +1,99 @@
+{
+  "name": "applovin.com",
+  "source": "toplist",
+  "rank": 249,
+  "pages": [
+    {
+      "url": "https://applovin.com/",
+      "final_url": "https://applovin.com/en",
+      "http_status": 200,
+      "login_link": "https://ads.applovin.com/auth/signup",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://ads.applovin.com/auth/signup",
+      "final_url": "https://ads.applovin.com/auth/signup",
+      "http_status": 200,
+      "login_link": "https://dash.applovin.com/signup",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-invisible"
+      ],
+      "loader_domains": [
+        "recaptcha.net"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6Lea31krAAAAANMeYQBZqsrwS0LhJ-Xt129KYRcS"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "recaptcha.net",
+          "kind": "enterprise",
+          "render": "explicit",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6Lea31krAAAAANMeYQBZqsrwS0LhJ-Xt129KYRcS",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "enterprise-invisible"
+  ],
+  "loader_domains": [
+    "recaptcha.net"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6Lea31krAAAAANMeYQBZqsrwS0LhJ-Xt129KYRcS"
+  ],
+  "turnstile_sitekeys": []
+}

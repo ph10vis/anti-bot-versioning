@@ -1,0 +1,41 @@
+{
+  "name": "zoom.com",
+  "source": "toplist",
+  "rank": 57,
+  "pages": [
+    {
+      "url": "https://zoom.us/",
+      "final_url": "https://www.zoom.com/",
+      "http_status": 200,
+      "login_link": "https://zoom.us/signin",
+      "providers": [
+        "cloudflare-botmgmt"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "cloudflare-botmgmt"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": []
+}

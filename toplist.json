@@ -1,0 +1,507 @@
+{
+  "tranco_list_id": "N4J7W",
+  "tranco_created": "2026-12-17T22:00:02.263478",
+  "ranks_scanned": 772,
+  "sites": [
+    {
+      "name": "cloudflare.com",
+      "url": "https://cloudflare.com/",
+      "rank": 2
+    },
+    {
+      "name": "youtube.com",
+      "url": "https://youtube.com/",
+      "rank": 8
+    },
+    {
+      "name": "linkedin.com",
+      "url": "https://linkedin.com/",
+      "rank": 17
+    },
+    {
+      "name": "amazon.com",
+      "url": "https://amazon.com/",
+      "rank": 28
+    },
+    {
+      "name": "netflix.com",
+      "url": "https://netflix.com/",
+      "rank": 39
+    },
+    {
+      "name": "whatsapp.com",
+      "url": "https://whatsapp.net/",
+      "rank": 45
+    },
+    {
+      "name": "pinterest.com",
+      "url": "https://pinterest.com/",
+      "rank": 54
+    },
+    {
+      "name": "cloudflare.net",
+      "url": "https://cloudflare.net/",
+      "rank": 55
+    },
+    {
+      "name": "zoom.com",
+      "url": "https://zoom.us/",
+      "rank": 57
+    },
+    {
+      "name": "spotify.com",
+      "url": "https://spotify.com/",
+      "rank": 78
+    },
+    {
+      "name": "chatgpt.com",
+      "url": "https://chatgpt.com/",
+      "rank": 106
+    },
+    {
+      "name": "t-online.de",
+      "url": "https://t-online.de/",
+      "rank": 125
+    },
+    {
+      "name": "duckdns.org",
+      "url": "https://duckdns.org/",
+      "rank": 138
+    },
+    {
+      "name": "nic.ru",
+      "url": "https://nic.ru/",
+      "rank": 155
+    },
+    {
+      "name": "discord.com",
+      "url": "https://discord.gg/",
+      "rank": 173
+    },
+    {
+      "name": "hcaptcha.com",
+      "url": "https://hcaptcha.com/",
+      "rank": 175
+    },
+    {
+      "name": "snapchat.com",
+      "url": "https://snapchat.com/",
+      "rank": 181
+    },
+    {
+      "name": "flickr.com",
+      "url": "https://flickr.com/",
+      "rank": 188
+    },
+    {
+      "name": "theguardian.com",
+      "url": "https://theguardian.com/",
+      "rank": 200
+    },
+    {
+      "name": "medium.com",
+      "url": "https://medium.com/",
+      "rank": 209
+    },
+    {
+      "name": "kaspersky.com",
+      "url": "https://kaspersky.com/",
+      "rank": 210
+    },
+    {
+      "name": "roku.com",
+      "url": "https://roku.com/",
+      "rank": 216
+    },
+    {
+      "name": "bbc.com",
+      "url": "https://bbc.com/",
+      "rank": 221
+    },
+    {
+      "name": "sciencedirect.com",
+      "url": "https://sciencedirect.com/",
+      "rank": 222
+    },
+    {
+      "name": "nist.gov",
+      "url": "https://nist.gov/",
+      "rank": 225
+    },
+    {
+      "name": "stripe.com",
+      "url": "https://stripe.com/",
+      "rank": 228
+    },
+    {
+      "name": "google.com",
+      "url": "https://adtrafficquality.google/",
+      "rank": 242
+    },
+    {
+      "name": "amplitude.com",
+      "url": "https://amplitude.com/",
+      "rank": 244
+    },
+    {
+      "name": "namecheap.com",
+      "url": "https://namecheap.com/",
+      "rank": 247
+    },
+    {
+      "name": "applovin.com",
+      "url": "https://applovin.com/",
+      "rank": 249
+    },
+    {
+      "name": "researchgate.net",
+      "url": "https://researchgate.net/",
+      "rank": 251
+    },
+    {
+      "name": "appsflyer.com",
+      "url": "https://onelink.me/",
+      "rank": 261
+    },
+    {
+      "name": "cpanel.net",
+      "url": "https://cpanel.net/",
+      "rank": 267
+    },
+    {
+      "name": "canva.com",
+      "url": "https://canva.com/",
+      "rank": 271
+    },
+    {
+      "name": "datadoghq.com",
+      "url": "https://datadoghq.com/",
+      "rank": 283
+    },
+    {
+      "name": "tinyurl.com",
+      "url": "https://tinyurl.com/",
+      "rank": 315
+    },
+    {
+      "name": "wiley.com",
+      "url": "https://wiley.com/",
+      "rank": 318
+    },
+    {
+      "name": "espn.com",
+      "url": "https://espn.com/",
+      "rank": 342
+    },
+    {
+      "name": "claude.ai",
+      "url": "https://claude.ai/",
+      "rank": 367
+    },
+    {
+      "name": "amazon.de",
+      "url": "https://amazon.de/",
+      "rank": 388
+    },
+    {
+      "name": "issuu.com",
+      "url": "https://issuu.com/",
+      "rank": 412
+    },
+    {
+      "name": "gitlab.com",
+      "url": "https://gitlab.com/",
+      "rank": 417
+    },
+    {
+      "name": "substack.com",
+      "url": "https://substack.com/",
+      "rank": 429
+    },
+    {
+      "name": "expireddomains.com",
+      "url": "https://expireddomains.com/",
+      "rank": 438
+    },
+    {
+      "name": "cnbc.com",
+      "url": "https://cnbc.com/",
+      "rank": 439
+    },
+    {
+      "name": "indeed.com",
+      "url": "https://indeed.com/",
+      "rank": 441
+    },
+    {
+      "name": "duolingo.com",
+      "url": "https://duolingo.com/",
+      "rank": 448
+    },
+    {
+      "name": "taboola.com",
+      "url": "https://taboola.com/",
+      "rank": 456
+    },
+    {
+      "name": "dailymotion.com",
+      "url": "https://dailymotion.com/",
+      "rank": 460
+    },
+    {
+      "name": "trendmicro.com",
+      "url": "https://trendmicro.com/",
+      "rank": 464
+    },
+    {
+      "name": "cursor.com",
+      "url": "https://cursor.sh/",
+      "rank": 468
+    },
+    {
+      "name": "speedtest.net",
+      "url": "https://speedtest.net/",
+      "rank": 476
+    },
+    {
+      "name": "pixabay.com",
+      "url": "https://pixabay.com/",
+      "rank": 481
+    },
+    {
+      "name": "ietf.org",
+      "url": "https://ietf.org/",
+      "rank": 484
+    },
+    {
+      "name": "scribd.com",
+      "url": "https://scribd.com/",
+      "rank": 493
+    },
+    {
+      "name": "businessinsider.com",
+      "url": "https://businessinsider.com/",
+      "rank": 499
+    },
+    {
+      "name": "amazon.co.jp",
+      "url": "https://amazon.co.jp/",
+      "rank": 502
+    },
+    {
+      "name": "npr.org",
+      "url": "https://npr.org/",
+      "rank": 506
+    },
+    {
+      "name": "klaviyo.com",
+      "url": "https://klaviyo.com/",
+      "rank": 508
+    },
+    {
+      "name": "docker.com",
+      "url": "https://docker.com/",
+      "rank": 512
+    },
+    {
+      "name": "eventbrite.com",
+      "url": "https://eventbrite.com/",
+      "rank": 518
+    },
+    {
+      "name": "dropcatch.com",
+      "url": "https://dropcatch.com/",
+      "rank": 532
+    },
+    {
+      "name": "netangels.ru",
+      "url": "https://netangels.ru/",
+      "rank": 542
+    },
+    {
+      "name": "atlassian.com",
+      "url": "https://atlassian.com/",
+      "rank": 549
+    },
+    {
+      "name": "oup.com",
+      "url": "https://oup.com/",
+      "rank": 564
+    },
+    {
+      "name": "tandfonline.com",
+      "url": "https://tandfonline.com/",
+      "rank": 568
+    },
+    {
+      "name": "wired.com",
+      "url": "https://wired.com/",
+      "rank": 576
+    },
+    {
+      "name": "stackoverflow.com",
+      "url": "https://stackoverflow.com/",
+      "rank": 587
+    },
+    {
+      "name": "noaa.gov",
+      "url": "https://noaa.gov/",
+      "rank": 590
+    },
+    {
+      "name": "fandom.com",
+      "url": "https://fandom.com/",
+      "rank": 593
+    },
+    {
+      "name": "ft.com",
+      "url": "https://ft.com/",
+      "rank": 595
+    },
+    {
+      "name": "behance.net",
+      "url": "https://behance.net/",
+      "rank": 596
+    },
+    {
+      "name": "improvedigital.com",
+      "url": "https://360yield.com/",
+      "rank": 598
+    },
+    {
+      "name": "slideshare.net",
+      "url": "https://slideshare.net/",
+      "rank": 601
+    },
+    {
+      "name": "ieee.org",
+      "url": "https://ieee.org/",
+      "rank": 604
+    },
+    {
+      "name": "techcrunch.com",
+      "url": "https://techcrunch.com/",
+      "rank": 605
+    },
+    {
+      "name": "iso.org",
+      "url": "https://iso.org/",
+      "rank": 609
+    },
+    {
+      "name": "time.com",
+      "url": "https://time.com/",
+      "rank": 612
+    },
+    {
+      "name": "wix.com",
+      "url": "https://wix.com/",
+      "rank": 616
+    },
+    {
+      "name": "onetrust.com",
+      "url": "https://onetrust.com/",
+      "rank": 621
+    },
+    {
+      "name": "amazon.fr",
+      "url": "https://amazon.fr/",
+      "rank": 627
+    },
+    {
+      "name": "box.com",
+      "url": "https://box.com/",
+      "rank": 632
+    },
+    {
+      "name": "apnews.com",
+      "url": "https://apnews.com/",
+      "rank": 650
+    },
+    {
+      "name": "merriam-webster.com",
+      "url": "https://merriam-webster.com/",
+      "rank": 656
+    },
+    {
+      "name": "squarespace.com",
+      "url": "https://squarespace.com/",
+      "rank": 671
+    },
+    {
+      "name": "cambridge.org",
+      "url": "https://cambridge.org/",
+      "rank": 682
+    },
+    {
+      "name": "deepl.com",
+      "url": "https://deepl.com/",
+      "rank": 685
+    },
+    {
+      "name": "flurry.com",
+      "url": "https://flurry.com/",
+      "rank": 689
+    },
+    {
+      "name": "hugedomains.com",
+      "url": "https://hugedomains.com/",
+      "rank": 691
+    },
+    {
+      "name": "xhamster.com",
+      "url": "https://xhamster.com/",
+      "rank": 694
+    },
+    {
+      "name": "amazon.in",
+      "url": "https://amazon.in/",
+      "rank": 698
+    },
+    {
+      "name": "itch.io",
+      "url": "https://itch.io/",
+      "rank": 699
+    },
+    {
+      "name": "kick.com",
+      "url": "https://kick.com/",
+      "rank": 704
+    },
+    {
+      "name": "stripchat.com",
+      "url": "https://stripchat.com/",
+      "rank": 705
+    },
+    {
+      "name": "outbrain.com",
+      "url": "https://outbrain.com/",
+      "rank": 722
+    },
+    {
+      "name": "cloudinary.com",
+      "url": "https://cloudinary.com/",
+      "rank": 726
+    },
+    {
+      "name": "chess.com",
+      "url": "https://chess.com/",
+      "rank": 730
+    },
+    {
+      "name": "viber.com",
+      "url": "https://viber.com/",
+      "rank": 734
+    },
+    {
+      "name": "anydesk.com",
+      "url": "https://anydesk.com/",
+      "rank": 735
+    },
+    {
+      "name": "amazon.it",
+      "url": "https://amazon.it/",
+      "rank": 736
+    }
+  ]
+}

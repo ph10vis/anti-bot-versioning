@@ -1,0 +1,41 @@
+{
+  "name": "oup.com",
+  "source": "toplist",
+  "rank": 564,
+  "pages": [
+    {
+      "url": "https://oup.com/",
+      "final_url": "https://corp.oup.com/",
+      "http_status": 200,
+      "login_link": null,
+      "providers": [
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-gb"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "turnstile"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en-gb"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": []
+}

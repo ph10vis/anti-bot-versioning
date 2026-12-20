@@ -1,0 +1,60 @@
+{
+  "name": "chatgpt.com",
+  "source": "toplist",
+  "rank": 106,
+  "pages": [
+    {
+      "url": "https://chatgpt.com/",
+      "final_url": "https://chatgpt.com/",
+      "http_status": 200,
+      "login_link": "https://chatgpt.com/auth/login",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://chatgpt.com/auth/login",
+      "final_url": "https://chatgpt.com/auth/login",
+      "http_status": 200,
+      "login_link": null,
+      "providers": [
+        "cloudflare-botmgmt"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "cloudflare-botmgmt"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en-us"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": []
+}

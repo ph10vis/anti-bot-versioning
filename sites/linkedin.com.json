@@ -1,0 +1,80 @@
+{
+  "name": "linkedin.com",
+  "source": "toplist",
+  "rank": 17,
+  "pages": [
+    {
+      "url": "https://linkedin.com/",
+      "final_url": "https://www.linkedin.com/",
+      "http_status": 200,
+      "login_link": "https://www.linkedin.com/login?fromSignIn=true&trk=guest_homepage-basic_nav-header-signin",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LcIy_MqAAAAAMKiupFSbmzW3xjGSlIfRzNWYMjC"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "enterprise",
+          "render": "6LcIy_MqAAAAAMKiupFSbmzW3xjGSlIfRzNWYMjC",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6LcIy_MqAAAAAMKiupFSbmzW3xjGSlIfRzNWYMjC",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "enterprise-score"
+  ],
+  "loader_domains": [
+    "google.com"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6LcIy_MqAAAAAMKiupFSbmzW3xjGSlIfRzNWYMjC"
+  ],
+  "turnstile_sitekeys": []
+}

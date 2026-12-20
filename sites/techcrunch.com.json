@@ -1,0 +1,86 @@
+{
+  "name": "techcrunch.com",
+  "source": "toplist",
+  "rank": 605,
+  "pages": [
+    {
+      "url": "https://techcrunch.com/",
+      "final_url": "https://techcrunch.com/",
+      "http_status": 200,
+      "login_link": "https://techcrunch.com/events/techcrunch-disrupt/#h-join-the-disrupt-2027-waitlist",
+      "providers": [
+        "recaptcha",
+        "turnstile"
+      ],
+      "recaptcha_types": [
+        "v3"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [
+        "6LcKaMEUAAAAACNhMymsVMHg25lFfksvZZO9EMTZ"
+      ],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAB5UiAgmkGtdUBSR"
+      ],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "api",
+          "render": "6LcKaMEUAAAAACNhMymsVMHg25lFfksvZZO9EMTZ",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "api2",
+          "sitekey": "6LcKaMEUAAAAACNhMymsVMHg25lFfksvZZO9EMTZ",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
+    }
+  ],
+  "providers": [
+    "recaptcha",
+    "turnstile"
+  ],
+  "recaptcha_types": [
+    "v3"
+  ],
+  "loader_domains": [
+    "google.com"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en-us"
+  ],
+  "sitekeys": [
+    "6LcKaMEUAAAAACNhMymsVMHg25lFfksvZZO9EMTZ"
+  ],
+  "turnstile_sitekeys": [
+    "0x4AAAAAAB5UiAgmkGtdUBSR"
+  ]
+}

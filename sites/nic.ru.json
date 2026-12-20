@@ -1,0 +1,49 @@
+{
+  "name": "nic.ru",
+  "source": "toplist",
+  "rank": 155,
+  "pages": [
+    {
+      "url": "https://nic.ru/",
+      "final_url": "https://www.nic.ru/",
+      "http_status": 200,
+      "login_link": "https://www.nic.ru/auth/login/",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "unknown"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "ru"
+      ],
+      "sitekeys": [
+        "6Le1GrsUAAAAAMxyBfgVDylwHQifqAqkZ_UKLtnE"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "unknown"
+  ],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "ru"
+  ],
+  "sitekeys": [
+    "6Le1GrsUAAAAAMxyBfgVDylwHQifqAqkZ_UKLtnE"
+  ],
+  "turnstile_sitekeys": []
+}

@@ -1,0 +1,47 @@
+{
+  "name": "anydesk.com",
+  "source": "toplist",
+  "rank": 735,
+  "pages": [
+    {
+      "url": "https://anydesk.com/",
+      "final_url": "https://anydesk.com/en",
+      "http_status": 200,
+      "login_link": null,
+      "providers": [
+        "cloudflare-botmgmt",
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAB9a0bMwSvW3uqTc"
+      ],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "cloudflare-botmgmt",
+    "turnstile"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": [
+    "0x4AAAAAAB9a0bMwSvW3uqTc"
+  ]
+}

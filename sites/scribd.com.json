@@ -1,0 +1,65 @@
+{
+  "name": "scribd.com",
+  "source": "toplist",
+  "rank": 493,
+  "pages": [
+    {
+      "url": "https://scribd.com/",
+      "final_url": "https://www.scribd.com/",
+      "http_status": 200,
+      "login_link": "https://www.scribd.com/oauth/signup",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.scribd.com/oauth/signup",
+      "final_url": "https://auth.scribd.com/u/signup?state=hKFo2SBGSXdUaTVsajdVR0kyU1lRX2UtbHBlVzdON0VtSUJCc6Fur3VuaXZlcnNhbC1sb2dpbqN0aWTZIF84R2hINldqbnpNbDY5aG1rMXhnQVFMYmV0WGd5ZjNUo2NpZNkgZ3ljN3lyZnpzdkpmaXd5bHNlYXU4Y3g5dVZhb2FOU1A&ui_locales=en",
+      "http_status": 200,
+      "login_link": "https://auth.scribd.com/u/login?state=hKFo2SBGSXdUaTVsajdVR0kyU1lRX2UtbHBlVzdON0VtSUJCc6Fur3VuaXZlcnNhbC1sb2dpbqN0aWTZIF84R2hINldqbnpNbDY5aG1rMXhnQVFMYmV0WGd5ZjNUo2NpZNkgZ3ljN3lyZnpzdkpmaXd5bHNlYXU4Y3g5dVZhb2FOU1A&ui_locales=en",
+      "providers": [
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAACwSuI5jPtwnNwc5"
+      ],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "turnstile"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en",
+    "en-us"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": [
+    "0x4AAAAAACwSuI5jPtwnNwc5"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "name": "pinterest.com",
+  "source": "toplist",
+  "rank": 54,
+  "pages": [
+    {
+      "url": "https://pinterest.com/",
+      "final_url": "https://www.pinterest.com/",
+      "http_status": 200,
+      "login_link": "https://www.pinterest.com/login/",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "recaptcha.net"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6Ldx7ZkUAAAAAF3SZ05DRL2Kdh911tCa3qFP0-0r"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "recaptcha.net",
+          "kind": "enterprise",
+          "render": "6Ldx7ZkUAAAAAF3SZ05DRL2Kdh911tCa3qFP0-0r",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6Ldx7ZkUAAAAAF3SZ05DRL2Kdh911tCa3qFP0-0r",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "enterprise-score"
+  ],
+  "loader_domains": [
+    "recaptcha.net"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6Ldx7ZkUAAAAAF3SZ05DRL2Kdh911tCa3qFP0-0r"
+  ],
+  "turnstile_sitekeys": []
+}

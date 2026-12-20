@@ -1,0 +1,99 @@
+{
+  "name": "google-trends",
+  "source": "config",
+  "rank": null,
+  "pages": [
+    {
+      "url": "https://trends.google.com/trends/",
+      "final_url": "https://trends.google.com/trends/",
+      "http_status": 200,
+      "login_link": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.com/trends/&followup=https://trends.google.com/trends/&ec=GAZAgAU",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [
+        "6LfhzqgrAAAAAGN69At1CIr3hBxoEHOsTYep1qgU"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "enterprise",
+          "render": "6LfhzqgrAAAAAGN69At1CIr3hBxoEHOsTYep1qgU",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6LfhzqgrAAAAAGN69At1CIr3hBxoEHOsTYep1qgU",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
+    },
+    {
+      "url": "https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://trends.google.com/trends/&followup=https://trends.google.com/trends/&ec=GAZAgAU",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://trends.google.com/trends/&ec=GAZAgAU&followup=https://trends.google.com/trends/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S168990757:1797595294087480",
+      "http_status": 200,
+      "login_link": null,
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "enterprise-score"
+  ],
+  "loader_domains": [
+    "google.com"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en-us"
+  ],
+  "sitekeys": [
+    "6LfhzqgrAAAAAGN69At1CIr3hBxoEHOsTYep1qgU"
+  ],
+  "turnstile_sitekeys": []
+}

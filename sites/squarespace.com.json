@@ -1,0 +1,51 @@
+{
+  "name": "squarespace.com",
+  "source": "toplist",
+  "rank": 671,
+  "pages": [
+    {
+      "url": "https://squarespace.com/",
+      "final_url": "https://www.squarespace.com/",
+      "http_status": 200,
+      "login_link": "https://www.squarespace.com/auth/protected-redirect/login?location=https%3A%2F%2Faccount.squarespace.com",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "unknown"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [
+        "6LdDFQwjAAAAAPigEvvPgEVbb7QBm-TkVJdDTlAv",
+        "6LeqXdAoAAAAAKXP8xNjdHP0D4gilcGgYjEmJ_bQ"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "unknown"
+  ],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en-us"
+  ],
+  "sitekeys": [
+    "6LdDFQwjAAAAAPigEvvPgEVbb7QBm-TkVJdDTlAv",
+    "6LeqXdAoAAAAAKXP8xNjdHP0D4gilcGgYjEmJ_bQ"
+  ],
+  "turnstile_sitekeys": []
+}
