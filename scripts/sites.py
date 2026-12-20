@@ -28,6 +28,8 @@ LOADER_RE = re.compile(r"^https://(?:www\.)?(google\.com|recaptcha\.net)/recaptc
 ANCHOR_RE = re.compile(r"/recaptcha/(api2|enterprise)/anchor\?")
 BUNDLE_RE = re.compile(r"/recaptcha/releases/([A-Za-z0-9_-]+)/recaptcha__([a-z_]+)\.js")
 SITEKEY_RE = re.compile(r"\b6L[0-9A-Za-z_-]{38}\b")
+# A key assigned to a named field ("RECAPTCHA_V3_SITEKEY":"6L…", siteKey = '6L…') or a data-sitekey attribute.
+NAMED_KEY_RE = re.compile(r"""["']?([\w.-]{1,80})["']?\s*[:=]\s*["'](6L[0-9A-Za-z_-]{38})["']""")
 # Turnstile keys only from the widget iframe URL or a data-sitekey attribute: a bare "0x…"
 # pattern over the whole page also matches crypto addresses.
 TURNSTILE_KEY_RE = re.compile(
@@ -117,6 +119,18 @@ def capture(browser, ua: str, url: str) -> dict:
         ctx.close()
 
 
+def configured_type(field: str) -> str:
+    """Type of a key that sits in page config but whose widget never loaded, read from the field name."""
+    f = field.lower()
+    if "enterprise" in f:
+        return "enterprise-configured"
+    if re.search(r"v3|recaptcha3|score", f):
+        return "v3-configured"
+    if re.search(r"v2|recaptcha2|checkbox|invisible", f) or f == "data-sitekey":
+        return "v2-configured"
+    return "key-only"
+
+
 def recaptcha_type(enterprise: bool, kind: str) -> str:
     if enterprise:
         return f"enterprise-{kind}"
@@ -149,8 +163,11 @@ def analyze(page: dict) -> dict:
 
     req_text = "\n".join(reqs)
     sitekeys = sorted({a["sitekey"] for a in anchors if a["sitekey"]} | set(SITEKEY_RE.findall(html + req_text)))
-    if sitekeys and not types:
-        types.add("unknown")
+    if sitekeys and not types:  # key in the page, but reCAPTCHA never loaded (e.g. only on a later action)
+        fields = {key: field for field, key in NAMED_KEY_RE.findall(html)}
+        types |= {configured_type(fields.get(key, "")) for key in sitekeys}
+        if len(types) > 1:
+            types.discard("key-only")  # an unnamed extra key adds nothing next to a classified one
     lang = HTML_LANG_RE.search(html)
     return {
         "url": page["url"],

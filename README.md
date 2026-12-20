@@ -26,7 +26,8 @@ Each entry in `config.json > loaders` has a `provider`:
 Sites = `config.json > sites` (hand-picked) + `toplist.json`: the top 100 Tranco sites on which a
 CAPTCHA/bot provider was detected (rebuilt monthly, when missing, or on a manual run). Pages load in
 headless Chromium (plus the login page they link); detection reads the network requests: reCAPTCHA
-type (`v2-checkbox`, `v2-invisible`, `v3`, `enterprise-*`), sitekeys, `hl`, the release actually
+type (`v2-checkbox`, `v2-invisible`, `v3`, `enterprise-*`; `*-configured` / `key-only` when the key is
+in the page config but reCAPTCHA loads only on a later action, e.g. YouTube's `RECAPTCHA_V3_SITEKEY`), sitekeys, `hl`, the release actually
 loaded, and other providers (Turnstile, hCaptcha, Arkose, Cloudflare challenge, AWS WAF, …).
 Outputs: `sites/<name>.json`, `data/observations.csv` (row per site per day), `SITES.md`.
 CAPTCHAs shown only on submit or to suspicious traffic are not seen: counts are a lower bound.
