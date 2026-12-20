@@ -220,17 +220,21 @@ def survey(browser, ua: str, site: dict, quick: bool = False) -> dict:
     return result
 
 
-def run_survey(sites: Iterable[dict], quick: bool = False, stop: threading.Event | None = None,
+def run_survey(sites: Iterable[dict], timeout_s: float, quick: bool = False, stop: threading.Event | None = None,
                on_result: Callable[[dict], None] | None = None) -> dict[str, dict]:
     """Survey sites in parallel; each worker thread owns one Playwright browser for the whole run.
 
     A producer thread feeds a bounded queue from `sites` (which may be a slow, lazy generator), so
     workers never wait for a batch to finish. Setting `stop` ends the run after in-flight sites.
+    After `timeout_s` the run ends anyway: a page that never settles (e.g. an endless challenge
+    reload) cannot be interrupted from Python, so its site is recorded as timed out and the worker
+    threads are abandoned (daemon threads; main() exits hard afterwards).
     """
     workers = min(CONFIG.get("workers", 12), os.cpu_count() or 4)  # more browsers than cores = missed widgets
     work: queue.Queue[dict | None] = queue.Queue(maxsize=workers * 2)
     stop = stop or threading.Event()
     results: dict[str, dict] = {}
+    in_progress: dict[str, dict] = {}
     lock = threading.Lock()
 
     def producer() -> None:
@@ -249,11 +253,16 @@ def run_survey(sites: Iterable[dict], quick: bool = False, stop: threading.Event
             while (site := work.get()) is not None:
                 if stop.is_set():
                     continue  # drain the queue so the producer is never blocked
+                with lock:
+                    in_progress[site["name"]] = site
                 try:
                     r = survey(browser, ua, site, quick)
                 except Exception as e:  # noqa: BLE001 - one broken site must not stop this worker
                     print(f"error: {site['name']}: {e!r}", file=sys.stderr)
                     continue
+                finally:
+                    with lock:
+                        in_progress.pop(site["name"], None)
                 with lock:
                     results[r["name"]] = r
                     errs = "; ".join(p["error"] for p in r["pages"] if "error" in p)
@@ -263,11 +272,23 @@ def run_survey(sites: Iterable[dict], quick: bool = False, stop: threading.Event
                         on_result(r)
             browser.close()
 
-    threads = [threading.Thread(target=producer), *(threading.Thread(target=worker) for _ in range(workers))]
+    threads = [threading.Thread(target=producer, daemon=True),
+               *(threading.Thread(target=worker, daemon=True) for _ in range(workers))]
     for t in threads:
         t.start()
+    deadline = time.monotonic() + timeout_s
     for t in threads:
-        t.join()
+        t.join(max(0.0, deadline - time.monotonic()))
+    if any(t.is_alive() for t in threads):
+        stop.set()
+        with lock:
+            hung = list(in_progress.values())
+            print(f"error: survey timed out after {timeout_s:.0f}s; unfinished: {[s['name'] for s in hung]}",
+                  file=sys.stderr, flush=True)
+            for site in hung:  # record them, so write_outputs keeps a file and the CSV shows the gap
+                results[site["name"]] = {"name": site["name"], "source": site["source"], "rank": site.get("rank"),
+                                         "pages": [{"url": site.get("url"), "error": "timed out"}],
+                                         **{k: [] for k in LIST_FIELDS}}
     return results
 
 
@@ -309,7 +330,7 @@ def refresh_toplist(n: int) -> dict[str, dict]:
             if len(found) >= n:
                 enough.set()
 
-    run_survey(candidates(), quick=True, stop=enough, on_result=on_result)
+    run_survey(candidates(), CONFIG.get("refresh_timeout_s", 5400), quick=True, stop=enough, on_result=on_result)
     archive.close()
 
     # Sites finish out of order: keep the n best-ranked of everything found.
@@ -390,8 +411,11 @@ def main() -> int:
     for s in sites:  # config entries first, so they win over a toplist entry of the same name
         if s["name"] not in results:
             todo.setdefault(s["name"], s)
-    results |= run_survey(list(todo.values()))
+    results |= run_survey(list(todo.values()), CONFIG.get("survey_timeout_s", 1800))
     write_outputs(results)
+    if threading.active_count() > 1:  # abandoned workers stuck on a hung page: don't wait for them
+        sys.stdout.flush()
+        os._exit(0)
     return 0
 
 

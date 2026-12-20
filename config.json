@@ -72,5 +72,7 @@
     }
   ],
   "max_wait_ms": 15000,
-  "quiet_ms": 3000
+  "quiet_ms": 3000,
+  "survey_timeout_s": 1800,
+  "refresh_timeout_s": 5400
 }
