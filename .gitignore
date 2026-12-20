@@ -1,0 +1,5 @@
+__pycache__/
+notes.md
+.venv/
+*.pv
+scripts/backfill.py
