@@ -48,14 +48,18 @@ OTHER_PROVIDERS = {  # matched against request URLs only
     "cloudflare-botmgmt": re.compile(r"/cdn-cgi/challenge-platform/scripts/jsd/"),
     "aws-waf-captcha": re.compile(r"captcha-sdk\.awswaf\.com|\.token\.awswaf\.com"),
 }
+LOGIN_WORDS = r"log ?in|sign ?in|signin|login|sign ?up|signup|register|create account|iniciar sesi|connexion|anmelden|entrar|войти|ログイン|登录"
 LOGIN_JS = """() => {
-  const rx = /(log ?in|sign ?in|signin|login|sign ?up|signup|register|create account|iniciar sesi|connexion|anmelden|entrar|войти|ログイン|登录)/i;
+  const rx = /(""" + LOGIN_WORDS + """)/i;
   for (const a of document.querySelectorAll('a[href]')) {
     const t = (a.textContent || '') + ' ' + a.getAttribute('href');
     if (rx.test(t) && a.href.startsWith('http')) return a.href;
   }
   return null;
 }"""
+# Same lookup over raw HTML, for pages too busy to run LOGIN_JS.
+LINK_RE = re.compile(r"""<a\b[^>]*?\bhref\s*=\s*["']([^"'#][^"']*)["'][^>]*>(.*?)</a>""", re.IGNORECASE | re.DOTALL)
+LOGIN_RE = re.compile(LOGIN_WORDS, re.IGNORECASE)
 DOMAINS = tldextract.TLDExtract(suffix_list_urls=())  # bundled public-suffix list, no network
 TRANSIENT_NET_RE = re.compile(r"ERR_(ADDRESS_UNREACHABLE|CONNECTION_RESET|CONNECTION_CLOSED|NETWORK_CHANGED|TIMED_OUT)|Timeout")
 LIST_FIELDS = ("providers", "recaptcha_types", "loader_domains", "hl", "bundle_langs", "releases",
@@ -120,6 +124,10 @@ def capture(browser, ua: str, url: str) -> dict:
             login, html = None, ""
             with contextlib.suppress(PlaywrightError):
                 html = resp.text() if resp else ""
+            for href, text in LINK_RE.findall(html):
+                if LOGIN_RE.search(f"{text} {href}") and (link := urllib.parse.urljoin(page.url, href)).startswith("http"):
+                    login = link
+                    break
         return {"url": url, "final_url": page.url, "http_status": resp.status if resp else 0,
                 "login_link": login, "html": html, "requests": requests}
     finally:
