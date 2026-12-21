@@ -55,7 +55,7 @@
       "url": "https://accounts.spotify.com/",
       "final_url": "https://accounts.spotify.com/en/login",
       "http_status": 200,
-      "login_link": "https://accounts.spotify.com/en/login/google?flow_ctx=382d3816-f040-466b-b7a4-5ba21803db2e%3A1797887915",
+      "login_link": "https://accounts.spotify.com/en/login/google?flow_ctx=3be1a754-542c-472f-976b-6e2f7ef59562%3A1797918370",
       "providers": [
         "recaptcha"
       ],

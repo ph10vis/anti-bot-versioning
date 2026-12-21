@@ -7,7 +7,7 @@
       "url": "https://zoom.us/",
       "final_url": "https://www.zoom.com/",
       "http_status": 200,
-      "login_link": "https://zoom.us/signin?ampDeviceId=ba69846a-26bb-4b3b-aac6-802b93638680&ampSessionId=1797866314085",
+      "login_link": "https://zoom.us/signin?ampDeviceId=e0e5663c-0b54-442b-ad93-e675f9730b62&ampSessionId=undefined",
       "providers": [
         "cloudflare-botmgmt"
       ],

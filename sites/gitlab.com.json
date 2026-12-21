@@ -7,7 +7,7 @@
       "url": "https://gitlab.com/",
       "final_url": "https://about.gitlab.com/",
       "http_status": 200,
-      "login_link": "https://gitlab.com/users/sign_in/",
+      "login_link": null,
       "providers": [],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -21,45 +21,10 @@
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
-    },
-    {
-      "url": "https://gitlab.com/users/sign_in/",
-      "final_url": "https://gitlab.com/users/sign_in/",
-      "http_status": 403,
-      "login_link": null,
-      "providers": [
-        "cloudflare-challenge",
-        "recaptcha",
-        "turnstile"
-      ],
-      "recaptcha_types": [
-        "key-only"
-      ],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
-      "page_lang": [
-        "en-us"
-      ],
-      "sitekeys": [
-        "6Lve3KuKgBEvilXpm2nhPjKBlyUnoyvgrM6Pt-AA"
-      ],
-      "turnstile_sitekeys": [
-        "0x4AAAAAAADnPIDROrmt1Wwj"
-      ],
-      "loaders": [],
-      "anchors": []
     }
   ],
-  "providers": [
-    "cloudflare-challenge",
-    "recaptcha",
-    "turnstile"
-  ],
-  "recaptcha_types": [
-    "key-only"
-  ],
+  "providers": [],
+  "recaptcha_types": [],
   "loader_domains": [],
   "hl": [],
   "bundle_langs": [],
@@ -67,10 +32,6 @@
   "page_lang": [
     "en-us"
   ],
-  "sitekeys": [
-    "6Lve3KuKgBEvilXpm2nhPjKBlyUnoyvgrM6Pt-AA"
-  ],
-  "turnstile_sitekeys": [
-    "0x4AAAAAAADnPIDROrmt1Wwj"
-  ]
+  "sitekeys": [],
+  "turnstile_sitekeys": []
 }

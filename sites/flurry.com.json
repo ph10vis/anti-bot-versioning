@@ -53,7 +53,22 @@
     },
     {
       "url": "https://dev.flurry.com/",
-      "error": "Page.goto: net::ERR_CERT_DATE_INVALID at https://dev.flurry.com/"
+      "final_url": "https://www.yahooinc.com/",
+      "http_status": 200,
+      "login_link": null,
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [

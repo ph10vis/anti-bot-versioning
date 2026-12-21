@@ -6,9 +6,11 @@
     {
       "url": "https://amazon.com/",
       "final_url": "https://www.amazon.com/",
-      "http_status": 200,
+      "http_status": 202,
       "login_link": "https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
-      "providers": [],
+      "providers": [
+        "aws-waf-captcha"
+      ],
       "recaptcha_types": [],
       "loader_domains": [],
       "hl": [],
@@ -24,7 +26,7 @@
     },
     {
       "url": "https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
-      "final_url": "https://www.amazon.com/ax/claim?arb=787bbb15-e760-4ce0-b93d-8358ac928db6",
+      "final_url": "https://www.amazon.com/ax/claim?arb=f279aca4-1997-466d-b2ff-68dda0a7d9a6",
       "http_status": 200,
       "login_link": "https://www.amazon.com/gp/help/customer/display.html/ref=ap_signin_notification_condition_of_use?ie=UTF8&nodeId=508088",
       "providers": [],
@@ -42,7 +44,9 @@
       "anchors": []
     }
   ],
-  "providers": [],
+  "providers": [
+    "aws-waf-captcha"
+  ],
   "recaptcha_types": [],
   "loader_domains": [],
   "hl": [],

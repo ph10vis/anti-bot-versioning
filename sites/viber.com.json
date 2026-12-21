@@ -6,11 +6,9 @@
     {
       "url": "https://viber.com/",
       "final_url": "https://www.viber.com/en/",
-      "http_status": 202,
+      "http_status": 200,
       "login_link": null,
-      "providers": [
-        "aws-waf-captcha"
-      ],
+      "providers": [],
       "recaptcha_types": [],
       "loader_domains": [],
       "hl": [],
@@ -25,9 +23,7 @@
       "anchors": []
     }
   ],
-  "providers": [
-    "aws-waf-captcha"
-  ],
+  "providers": [],
   "recaptcha_types": [],
   "loader_domains": [],
   "hl": [],
