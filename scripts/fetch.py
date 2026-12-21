@@ -12,6 +12,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import cssbeautifier
+import diffreport
 import jsbeautifier
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -135,11 +136,17 @@ def ui_strings(data: bytes) -> set[str]:
     return out
 
 
-def fetch_bundle(target: str, version: str, errors: list[str]) -> dict:
-    """Download en bundle + css (raw and pretty) and the localized strings of every language."""
+def fetch_bundle(target: str, version: str, prev_version: str | None, errors: list[str], reports: list[str]) -> dict:
+    """Download en bundle + css (raw and pretty) and the localized strings of every language.
+
+    If the previous release's files are on disk, writes a diff report diffs/recaptcha/<prev>..<new>.md first.
+    """
     meta = {"version": version, "assets": {}, "languages": {}}
     en_strings: set[str] = set()
-    for asset in ("recaptcha__en.js", "styles__ltr.css"):
+    assets = ("recaptcha__en.js", "styles__ltr.css")
+    old = {a: p.read_bytes() for a in assets if (p := ROOT / "bundles" / target / a).exists()}
+    new: dict[str, bytes] = {}
+    for asset in assets:
         try:
             data = get(RELEASE_URL.format(version=version, asset=asset))
         except NET_ERRORS as e:
@@ -150,8 +157,15 @@ def fetch_bundle(target: str, version: str, errors: list[str]) -> dict:
         write(ROOT / "bundles" / target / asset, data)
         write(ROOT / "pretty" / target / asset, pretty)
         meta["assets"][asset] = {"sha256": sha256(data), "size": len(data)}
+        new[asset] = data
         if asset == "recaptcha__en.js":
             en_strings = ui_strings(data)
+
+    report = ROOT / "diffs" / "recaptcha" / f"{prev_version}..{version}.md"
+    if prev_version and prev_version != version and "recaptcha__en.js" in old and new and not report.exists():
+        write(report, diffreport.recaptcha_report(prev_version, version, old, new,
+                                             ui_strings(old["recaptcha__en.js"]), en_strings))
+        reports.append(str(report.relative_to(ROOT)))
 
     for lang in CONFIG["languages"]:
         try:
@@ -185,7 +199,7 @@ def main() -> int:
     # Every version ever seen, per provider. last_seen is a date so hourly polls commit at most daily.
     releases = json.loads(releases_path.read_text()) if releases_path.exists() else {}
     prev_targets, prev_bundles = state.get("targets", {}), state.get("bundles", {})
-    targets, bundles, changes, errors = {}, {}, [], []
+    targets, bundles, changes, errors, reports = {}, {}, [], [], []
     new_this_run: set[tuple[str, str]] = set()
 
     for target, cfg in CONFIG["loaders"].items():
@@ -233,7 +247,12 @@ def main() -> int:
                 try:
                     pretty = jsbeautifier.beautify(get(f"https://challenges.cloudflare.com{result['location']}")
                                                    .decode("utf-8", errors="replace"))
-                    write(ROOT / "pretty" / target / "api.js", pretty)
+                    pretty_path = ROOT / "pretty" / target / "api.js"
+                    if prev.get("version") and pretty_path.exists():
+                        report = ROOT / "diffs" / "turnstile" / f"{prev['version']}..{version}.md"
+                        write(report, diffreport.turnstile_report(prev["version"], version, pretty_path.read_text(), pretty))
+                        reports.append(str(report.relative_to(ROOT)))
+                    write(pretty_path, pretty)
                 except NET_ERRORS as e:
                     errors.append(f"{target}: pretty copy: {e}")
 
@@ -245,7 +264,7 @@ def main() -> int:
         if prev.get("version") == version and (ROOT / "bundles" / target).exists():
             bundles[target] = prev
         else:
-            bundles[target] = fetch_bundle(target, version, errors)
+            bundles[target] = fetch_bundle(target, version, prev.get("version"), errors, reports)
 
     write(state_path, json.dumps({"targets": targets, "bundles": bundles}, indent=2, sort_keys=True) + "\n")
     write(releases_path, json.dumps(releases, indent=2, sort_keys=True) + "\n")
@@ -267,6 +286,7 @@ def main() -> int:
     set_output("changed", "true" if changes else "false")
     set_output("tag", tagged[0] if len(tagged) == 1 else (f"multi-{now[:10]}" if tagged else ""))
     set_output("summary", summary)
+    set_output("reports", "\n".join(reports))  # diff reports of this run, for the GitHub Release notes
     print(summary or "no new version")
     return 1 if not targets else 0
 

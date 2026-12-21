@@ -39,6 +39,15 @@ Latest reCAPTCHA releases:
 | `DqDoLJqJmjhqr0vRwNZ2MCHA` | 2026-11-19 | wayback |
 | `4i3aN5wAweL7i3ADI7BSX4B-` | 2026-11-13 | wayback |
 
+## Latest diffs
+
+What changed between versions: UI text, CSS, class names and URLs for reCAPTCHA (its code is re-obfuscated on every build), the de-minified code for Turnstile.
+
+| provider | versions | released |
+|---|---|---|
+| [turnstile](diffs/turnstile/7d939281aea1..17ee31ac63b7.md) | `7d939281aea1` → `17ee31ac63b7` | 2026-12-16 |
+| [recaptcha](diffs/recaptcha/iIMlVqyIGPIhVKfa-y7tyNNN..HzvUlBBhftrPtgXS-eyBM8Au.md) | `iIMlVqyIGPIhVKfa-y7tyNNN` → `HzvUlBBhftrPtgXS-eyBM8Au` | 2026-12-10 |
+
 ## Who uses what
 
 Survey of 104 sites on 2026-12-21 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **94** show a provider, **21** use more than one.

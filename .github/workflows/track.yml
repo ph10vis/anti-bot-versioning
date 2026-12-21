@@ -85,25 +85,17 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.fetch.outputs.tag }}
           SUMMARY: ${{ steps.fetch.outputs.summary }}
+          REPORTS: ${{ steps.fetch.outputs.reports }}
         run: |
           tag="$TAG"
           if git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then
             tag="$tag-$(date -u +%Y%m%d)"
           fi
-          prev=$(git describe --tags --abbrev=0 HEAD~1 2>/dev/null || true)
           {
             echo "### Version changes"
             echo "$SUMMARY"
-            echo
-            if [ -n "$prev" ]; then
-              echo "### Diff stat vs \`$prev\`"
-              echo '```'
-              git diff --stat "$prev" HEAD -- bundles pretty strings loaders
-              echo '```'
-              echo
-              echo "Full diff: ${{ github.server_url }}/${{ github.repository }}/compare/$prev...$tag"
-            fi
-          } > notes.md
+            for f in $REPORTS; do echo; cat "$f"; done   # diff reports written by fetch.py
+          } | head -c 120000 > notes.md   # GitHub's release body limit is 125,000 characters
           git tag "$tag"
           git push origin "$tag"
           gh release create "$tag" --title "$tag" --notes-file notes.md

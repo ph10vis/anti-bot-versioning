@@ -58,6 +58,21 @@ def cadence_section(releases: dict) -> list[str]:
     return out
 
 
+def diffs_section(releases: dict) -> list[str]:
+    reports = []
+    for path in (ROOT / "diffs").glob("*/*.md"):
+        old, _, new = path.stem.partition("..")
+        reports.append((release_date(releases.get(path.parent.name, {}).get(new, {})), path, old, new))
+    if not reports:
+        return []
+    rows = [[f"[{p.parent.name}]({p.relative_to(ROOT)})", f"`{old}` → `{new}`", d or "-"]
+            for d, p, old, new in sorted(reports, reverse=True)[:6]]
+    return ["## Latest diffs", "",
+            ("What changed between versions: UI text, CSS, class names and URLs for reCAPTCHA (its code is "
+            "re-obfuscated on every build), the de-minified code for Turnstile."), "",
+            *table(["provider", "versions", "released"], rows)]
+
+
 def survey_section(rows: list[dict]) -> list[str]:
     if not rows:
         return []
@@ -102,7 +117,7 @@ def main() -> int:
              ("Tracks CAPTCHA/anti-bot client releases (reCAPTCHA, Cloudflare Turnstile, the reCAPTCHA Android SDK) "
              "hourly and surveys which top sites use which provider daily. Every change is a commit; this page is "
              "generated from the data by `scripts/report.py`."), "",
-             *versions_section(state, releases), "", *cadence_section(releases), "", *survey_section(rows), "",
+             *versions_section(state, releases), "", *cadence_section(releases), "", *diffs_section(releases), "", *survey_section(rows), "",
              "## More", "",
              "- [SITES.md](SITES.md): every surveyed site with its providers, types, language and release",
              "- [CHANGELOG.md](CHANGELOG.md): versions as they were detected",
