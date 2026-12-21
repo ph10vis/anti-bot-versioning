@@ -1,4 +1,5 @@
 import argparse
+import contextlib
 import csv
 import datetime as dt
 import io
@@ -109,12 +110,18 @@ def capture(browser, ua: str, url: str) -> dict:
             if net["hit"] is None and idle_for >= quiet:
                 break  # page quiet and nothing seen
             page.wait_for_timeout(250)  # events are dispatched while waiting
+        # evaluate() and content() run on the page's main thread and have no timeout. A busy page (e.g. a
+        # Cloudflare challenge doing proof-of-work, gitlab.com from a datacenter IP) blocks them for minutes,
+        # so check that the page answers first; if not, take the HTML from the network instead of the DOM.
         try:
-            login = page.evaluate(LOGIN_JS)
+            page.wait_for_function("() => true", timeout=3000)
+            login, html = page.evaluate(LOGIN_JS), page.content()
         except PlaywrightError:
-            login = None
+            login, html = None, ""
+            with contextlib.suppress(PlaywrightError):
+                html = resp.text() if resp else ""
         return {"url": url, "final_url": page.url, "http_status": resp.status if resp else 0,
-                "login_link": login, "html": page.content(), "requests": requests}
+                "login_link": login, "html": html, "requests": requests}
     finally:
         ctx.close()
 
