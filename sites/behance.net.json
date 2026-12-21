@@ -32,17 +32,23 @@
       "url": "https://www.behance.net/login?tracking_source=footer_static_search_projects",
       "final_url": "https://www.behance.net/login?tracking_source=footer_static_search_projects",
       "http_status": 403,
-      "login_link": null,
-      "providers": [],
-      "recaptcha_types": [],
+      "login_link": "https://www.behance.net/pro?tracking_source=footer_pro_marketing_page_login",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "key-only"
+      ],
       "loader_domains": [],
       "hl": [],
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en"
+        "en-us"
       ],
-      "sitekeys": [],
+      "sitekeys": [
+        "6LdyJ7gUAAAAAB4rgh5YT2HT_bjt4hKnL-kzhY4J"
+      ],
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
@@ -59,7 +65,6 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en",
     "en-us"
   ],
   "sitekeys": [

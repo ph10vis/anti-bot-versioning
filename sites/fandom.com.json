@@ -6,11 +6,10 @@
     {
       "url": "https://fandom.com/",
       "final_url": "https://www.fandom.com/",
-      "http_status": 403,
-      "login_link": null,
+      "http_status": 200,
+      "login_link": "https://auth.fandom.com/signin?source=mw&redirect=https%3A%2F%2Fwww.fandom.com&metadata=header-signin-button",
       "providers": [
-        "cloudflare-challenge",
-        "turnstile"
+        "cloudflare-botmgmt"
       ],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -18,30 +17,87 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en-us"
+        "en"
       ],
       "sitekeys": [],
-      "turnstile_sitekeys": [
-        "0x4AAAAAAADnPIDROrmt1Wwj"
-      ],
+      "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
+    },
+    {
+      "url": "https://auth.fandom.com/signin?source=mw&redirect=https%3A%2F%2Fwww.fandom.com&metadata=header-signin-button",
+      "final_url": "https://auth.fandom.com/signin?flow=2f98358a-a806-4e46-9349-279d7b8e8e9b",
+      "http_status": 200,
+      "login_link": "https://auth.fandom.com/auth/redirect?redirect=https%253A%252F%252Fwww.fandom.com%252F&metadata=header-signin-button&redirected_from=signin&source=mw&backButton=true",
+      "providers": [
+        "cloudflare-botmgmt",
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "v3"
+      ],
+      "loader_domains": [
+        "recaptcha.net"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LfPq7sUAAAAALgZMkfBFY83XLkvBudvgzfRperP"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "recaptcha.net",
+          "kind": "api",
+          "render": "6LfPq7sUAAAAALgZMkfBFY83XLkvBudvgzfRperP",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "api2",
+          "sitekey": "6LfPq7sUAAAAALgZMkfBFY83XLkvBudvgzfRperP",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
     }
   ],
   "providers": [
-    "cloudflare-challenge",
-    "turnstile"
+    "cloudflare-botmgmt",
+    "recaptcha"
   ],
-  "recaptcha_types": [],
-  "loader_domains": [],
-  "hl": [],
-  "bundle_langs": [],
-  "releases": [],
+  "recaptcha_types": [
+    "v3"
+  ],
+  "loader_domains": [
+    "recaptcha.net"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
   "page_lang": [
-    "en-us"
+    "en"
   ],
-  "sitekeys": [],
-  "turnstile_sitekeys": [
-    "0x4AAAAAAADnPIDROrmt1Wwj"
-  ]
+  "sitekeys": [
+    "6LfPq7sUAAAAALgZMkfBFY83XLkvBudvgzfRperP"
+  ],
+  "turnstile_sitekeys": []
 }

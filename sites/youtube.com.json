@@ -22,7 +22,8 @@
         "en"
       ],
       "sitekeys": [
-        "6LedoOcUAAAAAHA4CFG9zRpaCNjYj33SYjzQ9cTy"
+        "6LedoOcUAAAAAHA4CFG9zRpaCNjYj33SYjzQ9cTy",
+        "6LlEzCj6z6oInTOyIl41AK5FsoPR8wxDhhIKK05y"
       ],
       "turnstile_sitekeys": [],
       "loaders": [],
@@ -43,7 +44,8 @@
     "en"
   ],
   "sitekeys": [
-    "6LedoOcUAAAAAHA4CFG9zRpaCNjYj33SYjzQ9cTy"
+    "6LedoOcUAAAAAHA4CFG9zRpaCNjYj33SYjzQ9cTy",
+    "6LlEzCj6z6oInTOyIl41AK5FsoPR8wxDhhIKK05y"
   ],
   "turnstile_sitekeys": []
 }

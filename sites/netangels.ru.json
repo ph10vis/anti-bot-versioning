@@ -60,7 +60,7 @@
         "recaptcha"
       ],
       "recaptcha_types": [
-        "v2-invisible"
+        "v2-unknown"
       ],
       "loader_domains": [
         "google.com"
@@ -89,22 +89,15 @@
           "hl": "ru"
         }
       ],
-      "anchors": [
-        {
-          "api": "api2",
-          "sitekey": "6LcEZSIeAAAAAEYuROuee_habCSUXASIYmL6hvDw",
-          "hl": "ru",
-          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
-          "size": "invisible"
-        }
-      ]
+      "anchors": []
     }
   ],
   "providers": [
     "recaptcha"
   ],
   "recaptcha_types": [
-    "v2-invisible"
+    "v2-invisible",
+    "v2-unknown"
   ],
   "loader_domains": [
     "google.com"

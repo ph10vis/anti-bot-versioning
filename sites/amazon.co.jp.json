@@ -24,7 +24,7 @@
     },
     {
       "url": "https://www.amazon.co.jp/-/en/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.co.jp%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=jpflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
-      "final_url": "https://www.amazon.co.jp/ax/claim?arb=cd793cf0-3f4a-4f1b-af04-ccd443abc030",
+      "final_url": "https://www.amazon.co.jp/ax/claim?arb=e575c066-fa95-44a8-b054-b9c169a3d602",
       "http_status": 200,
       "login_link": "https://www.amazon.co.jp/-/en/gp/help/customer/display.html/ref=ap_signin_notification_condition_of_use?ie=UTF8&nodeId=643006",
       "providers": [],

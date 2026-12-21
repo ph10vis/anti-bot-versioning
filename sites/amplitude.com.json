@@ -7,7 +7,7 @@
       "url": "https://amplitude.com/",
       "final_url": "https://amplitude.com/",
       "http_status": 200,
-      "login_link": "https://app.amplitude.com/login?siteLocation=nav&deviceId=d1072cda-8364-4360-bdd8-d00ab44fda1d",
+      "login_link": "https://app.amplitude.com/login?siteLocation=nav&deviceId=8db28f7e-5ac8-4e17-82bb-3d8a2fb6899d",
       "providers": [],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -23,10 +23,10 @@
       "anchors": []
     },
     {
-      "url": "https://app.amplitude.com/login?siteLocation=nav&deviceId=d1072cda-8364-4360-bdd8-d00ab44fda1d",
-      "final_url": "https://app.amplitude.com/login?siteLocation=nav&deviceId=d1072cda-8364-4360-bdd8-d00ab44fda1d",
+      "url": "https://app.amplitude.com/login?siteLocation=nav&deviceId=8db28f7e-5ac8-4e17-82bb-3d8a2fb6899d",
+      "final_url": "https://app.amplitude.com/login?siteLocation=nav&deviceId=8db28f7e-5ac8-4e17-82bb-3d8a2fb6899d",
       "http_status": 200,
-      "login_link": "https://app.amplitude.com/organization-login?siteLocation=nav&deviceId=d1072cda-8364-4360-bdd8-d00ab44fda1d",
+      "login_link": "https://app.amplitude.com/organization-login?siteLocation=nav&deviceId=8db28f7e-5ac8-4e17-82bb-3d8a2fb6899d",
       "providers": [
         "recaptcha"
       ],

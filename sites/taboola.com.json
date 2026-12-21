@@ -55,7 +55,7 @@
       "url": "https://authentication.taboola.com/authentication/login?",
       "final_url": "https://authentication.taboola.com/authentication/login?",
       "http_status": 200,
-      "login_link": "https://accounts.google.com/o/oauth2/v2/auth?scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&response_type=code&redirect_uri=https%3A%2F%2Fauthentication.taboola.com%2Fauthentication%2Fgoogle-sign-in&client_id=537348096083-gglpmqj6d0qdbseflp1pcr6uns0fr1rh.apps.googleusercontent.com&state=prompt%3Dlogin%26key%3D18e123ed-842b-4f2e-9b83-d642396f51b1",
+      "login_link": "https://accounts.google.com/o/oauth2/v2/auth?scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&response_type=code&redirect_uri=https%3A%2F%2Fauthentication.taboola.com%2Fauthentication%2Fgoogle-sign-in&client_id=537348096083-gglpmqj6d0qdbseflp1pcr6uns0fr1rh.apps.googleusercontent.com&state=prompt%3Dlogin%26key%3D82104831-d5ae-41a5-8b0e-963891bc88fd",
       "providers": [
         "recaptcha"
       ],

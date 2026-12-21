@@ -41,29 +41,29 @@ Latest reCAPTCHA releases:
 
 ## Who uses what
 
-Survey of 104 sites on 2026-12-20 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **93** show a provider, **27** use more than one.
+Survey of 104 sites on 2026-12-21 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **94** show a provider, **21** use more than one.
 
 | provider | sites | share |
 |---|---|---|
-| recaptcha | 49 | 47% |
-| turnstile | 31 | 30% |
-| cloudflare-challenge | 20 | 19% |
-| cloudflare-botmgmt | 16 | 15% |
-| hcaptcha | 3 | 3% |
-| aws-waf-captcha | 2 | 2% |
+| recaptcha | 52 | 50% |
+| turnstile | 27 | 26% |
+| cloudflare-botmgmt | 17 | 16% |
+| cloudflare-challenge | 13 | 12% |
+| aws-waf-captcha | 5 | 5% |
+| hcaptcha | 4 | 4% |
 
 reCAPTCHA integration:
 
 | type | sites |
 |---|---|
 | enterprise-score | 18 |
-| key-only | 11 |
-| v3 | 8 |
-| v2-invisible | 5 |
-| v2-configured | 4 |
+| key-only | 12 |
+| v3 | 9 |
+| v2-invisible | 6 |
+| v2-unknown | 4 |
 | v2-checkbox | 3 |
-| v3-configured | 3 |
-| v2-unknown | 2 |
+| v2-configured | 3 |
+| v3-configured | 2 |
 | enterprise-configured | 2 |
 | enterprise-invisible | 1 |
 | enterprise-unknown | 1 |

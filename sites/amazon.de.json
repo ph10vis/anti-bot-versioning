@@ -24,7 +24,7 @@
     },
     {
       "url": "https://www.amazon.de/-/en/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.de%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=deflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
-      "final_url": "https://www.amazon.de/ax/claim?arb=2feae888-c431-49f3-894d-72d83f2ab809",
+      "final_url": "https://www.amazon.de/ax/claim?arb=c6d3f028-0505-49fa-9359-ead0a4f6052f",
       "http_status": 200,
       "login_link": "https://www.amazon.de/-/en/gp/help/customer/display.html/ref=ap_signin_notification_condition_of_use?ie=UTF8&nodeId=505048",
       "providers": [],

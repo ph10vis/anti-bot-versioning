@@ -7,7 +7,7 @@
       "url": "https://stackoverflow.com/",
       "final_url": "https://stackoverflow.com/questions",
       "http_status": 403,
-      "login_link": "https://stackoverflow.com/users/login?returnurl=https%3A%2F%2Fstackoverflow.com%2Fquestions",
+      "login_link": null,
       "providers": [
         "cloudflare-challenge"
       ],
@@ -17,26 +17,7 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en"
-      ],
-      "sitekeys": [],
-      "turnstile_sitekeys": [],
-      "loaders": [],
-      "anchors": []
-    },
-    {
-      "url": "https://stackoverflow.com/users/login?returnurl=https%3A%2F%2Fstackoverflow.com%2Fquestions",
-      "final_url": "https://stackoverflow.com/users/login?returnurl=https%3A%2F%2Fstackoverflow.com%2Fquestions",
-      "http_status": 200,
-      "login_link": "https://stackoverflow.com/users/login?returnurl=https%3A%2F%2Fstackoverflow.com%2Fusers%2Flogin%3Freturnurl%3Dhttps%253A%252F%252Fstackoverflow.com%252Fquestions",
-      "providers": [],
-      "recaptcha_types": [],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
-      "page_lang": [
-        "en"
+        "en-us"
       ],
       "sitekeys": [],
       "turnstile_sitekeys": [],
@@ -53,7 +34,7 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en"
+    "en-us"
   ],
   "sitekeys": [],
   "turnstile_sitekeys": []
