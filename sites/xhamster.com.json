@@ -7,7 +7,7 @@
       "url": "https://xhamster.com/",
       "final_url": "https://xhamster.com/",
       "http_status": 200,
-      "login_link": "https://xhamster.com/signup?source=menuSignup",
+      "login_link": "https://xhamster.com/login",
       "providers": [
         "recaptcha"
       ],
@@ -31,10 +31,10 @@
       "anchors": []
     },
     {
-      "url": "https://xhamster.com/signup?source=menuSignup",
-      "final_url": "https://xhamster.com/signup?source=menuSignup",
+      "url": "https://xhamster.com/login",
+      "final_url": "https://xhamster.com/login",
       "http_status": 200,
-      "login_link": "https://xhamster.com/signup?source=menuSignup",
+      "login_link": "https://xhamster.com/login-twitter?ref=https%3A%2F%2Fxhamster.com%2F&source=twitter",
       "providers": [
         "recaptcha"
       ],

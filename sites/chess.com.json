@@ -27,10 +27,9 @@
     {
       "url": "https://www.chess.com/register?returnUrl=https://www.chess.com/",
       "final_url": "https://www.chess.com/register?returnUrl=https://www.chess.com/",
-      "http_status": 403,
-      "login_link": null,
+      "http_status": 200,
+      "login_link": "https://www.chess.com/login",
       "providers": [
-        "cloudflare-challenge",
         "turnstile"
       ],
       "recaptcha_types": [],
@@ -42,15 +41,12 @@
         "en-us"
       ],
       "sitekeys": [],
-      "turnstile_sitekeys": [
-        "0x4AAAAAAADnPIDROrmt1Wwj"
-      ],
+      "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-challenge",
     "turnstile"
   ],
   "recaptcha_types": [],
@@ -62,7 +58,5 @@
     "en-us"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": [
-    "0x4AAAAAAADnPIDROrmt1Wwj"
-  ]
+  "turnstile_sitekeys": []
 }

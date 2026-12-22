@@ -9,8 +9,7 @@
       "http_status": 403,
       "login_link": null,
       "providers": [
-        "cloudflare-challenge",
-        "turnstile"
+        "cloudflare-botmgmt"
       ],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -18,19 +17,16 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en-us"
+        "en"
       ],
       "sitekeys": [],
-      "turnstile_sitekeys": [
-        "0x4AAAAAAAAjq6WYeRDKmebM"
-      ],
+      "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-challenge",
-    "turnstile"
+    "cloudflare-botmgmt"
   ],
   "recaptcha_types": [],
   "loader_domains": [],
@@ -38,10 +34,8 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en-us"
+    "en"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": [
-    "0x4AAAAAAAAjq6WYeRDKmebM"
-  ]
+  "turnstile_sitekeys": []
 }
