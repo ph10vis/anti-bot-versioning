@@ -7,6 +7,27 @@
       "url": "https://researchgate.net/",
       "final_url": "https://www.researchgate.net/",
       "http_status": 403,
+      "login_link": "https://www.researchgate.net/login",
+      "providers": [
+        "cloudflare-botmgmt"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.researchgate.net/login",
+      "final_url": "https://www.researchgate.net/login",
+      "http_status": 403,
       "login_link": null,
       "providers": [
         "cloudflare-challenge",
@@ -29,6 +50,7 @@
     }
   ],
   "providers": [
+    "cloudflare-botmgmt",
     "cloudflare-challenge",
     "turnstile"
   ],
@@ -38,6 +60,7 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
+    "en",
     "en-us"
   ],
   "sitekeys": [],

@@ -5,16 +5,37 @@
   "pages": [
     {
       "url": "https://ieee.org/",
-      "error": "Page.goto: net::ERR_CONNECTION_REFUSED at https://ieee.org/"
+      "final_url": "https://www.ieee.org/",
+      "http_status": 202,
+      "login_link": null,
+      "providers": [
+        "aws-waf-captcha"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
     }
   ],
-  "providers": [],
+  "providers": [
+    "aws-waf-captcha"
+  ],
   "recaptcha_types": [],
   "loader_domains": [],
   "hl": [],
   "bundle_langs": [],
   "releases": [],
-  "page_lang": [],
+  "page_lang": [
+    "en"
+  ],
   "sitekeys": [],
   "turnstile_sitekeys": []
 }

@@ -6,6 +6,31 @@
     {
       "url": "https://merriam-webster.com/",
       "final_url": "https://www.merriam-webster.com/",
+      "http_status": 200,
+      "login_link": "https://www.merriam-webster.com/login",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "key-only"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LcGMtwaAAAAAHN3cdd6fD2juHRsw8kc23oaMs2M"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.merriam-webster.com/login",
+      "final_url": "https://www.merriam-webster.com/login",
       "http_status": 403,
       "login_link": null,
       "providers": [
@@ -30,17 +55,23 @@
   ],
   "providers": [
     "cloudflare-challenge",
+    "recaptcha",
     "turnstile"
   ],
-  "recaptcha_types": [],
+  "recaptcha_types": [
+    "key-only"
+  ],
   "loader_domains": [],
   "hl": [],
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
+    "en",
     "en-us"
   ],
-  "sitekeys": [],
+  "sitekeys": [
+    "6LcGMtwaAAAAAHN3cdd6fD2juHRsw8kc23oaMs2M"
+  ],
   "turnstile_sitekeys": [
     "0x4AAAAAAADnPIDROrmt1Wwj"
   ]

@@ -28,11 +28,11 @@
     {
       "url": "https://claude.ai/login",
       "final_url": "https://claude.ai/login",
-      "http_status": 200,
-      "login_link": "https://platform.claude.com/",
+      "http_status": 403,
+      "login_link": null,
       "providers": [
-        "cloudflare-botmgmt",
-        "hcaptcha"
+        "cloudflare-challenge",
+        "turnstile"
       ],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -43,14 +43,18 @@
         "en-us"
       ],
       "sitekeys": [],
-      "turnstile_sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAADnPIDROrmt1Wwj"
+      ],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
     "cloudflare-botmgmt",
-    "hcaptcha"
+    "cloudflare-challenge",
+    "hcaptcha",
+    "turnstile"
   ],
   "recaptcha_types": [],
   "loader_domains": [],
@@ -61,5 +65,7 @@
     "en-us"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": []
+  "turnstile_sitekeys": [
+    "0x4AAAAAAADnPIDROrmt1Wwj"
+  ]
 }

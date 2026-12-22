@@ -6,42 +6,72 @@
     {
       "url": "https://substack.com/",
       "final_url": "https://substack.com/",
-      "http_status": 403,
-      "login_link": null,
+      "http_status": 200,
+      "login_link": "https://substack.com/onboarding?flow=creator_signup",
       "providers": [
-        "cloudflare-challenge",
-        "turnstile"
+        "cloudflare-botmgmt",
+        "recaptcha"
       ],
-      "recaptcha_types": [],
+      "recaptcha_types": [
+        "key-only"
+      ],
       "loader_domains": [],
       "hl": [],
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en-us"
+        "en"
       ],
-      "sitekeys": [],
-      "turnstile_sitekeys": [
-        "0x4AAAAAAADnOjc0PNeA8qVm"
+      "sitekeys": [
+        "6LeI15YsAAAAAPXyDcvuVqipba_jEFQCjz1PFQoz"
       ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://substack.com/onboarding?flow=creator_signup",
+      "final_url": "https://substack.com/onboarding?flow=creator_signup",
+      "http_status": 200,
+      "login_link": "https://substack.com/account/login",
+      "providers": [
+        "cloudflare-botmgmt",
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "key-only"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LeI15YsAAAAAPXyDcvuVqipba_jEFQCjz1PFQoz"
+      ],
+      "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-challenge",
-    "turnstile"
+    "cloudflare-botmgmt",
+    "recaptcha"
   ],
-  "recaptcha_types": [],
+  "recaptcha_types": [
+    "key-only"
+  ],
   "loader_domains": [],
   "hl": [],
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en-us"
+    "en"
   ],
-  "sitekeys": [],
-  "turnstile_sitekeys": [
-    "0x4AAAAAAADnOjc0PNeA8qVm"
-  ]
+  "sitekeys": [
+    "6LeI15YsAAAAAPXyDcvuVqipba_jEFQCjz1PFQoz"
+  ],
+  "turnstile_sitekeys": []
 }

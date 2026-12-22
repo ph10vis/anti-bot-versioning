@@ -7,7 +7,7 @@
       "url": "https://amazon.in/",
       "final_url": "https://www.amazon.in/",
       "http_status": 200,
-      "login_link": null,
+      "login_link": "https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
       "providers": [],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -15,7 +15,26 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en-us"
+        "en-in"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
+      "final_url": "https://www.amazon.in/ax/claim?arb=aa2ff06d-fee0-4d0a-9e45-9adbc011f9de",
+      "http_status": 200,
+      "login_link": "https://www.amazon.in/gp/help/customer/display.html/ref=ap_signin_notification_condition_of_use?ie=UTF8&nodeId=200545940",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-in"
       ],
       "sitekeys": [],
       "turnstile_sitekeys": [],
@@ -30,7 +49,7 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en-us"
+    "en-in"
   ],
   "sitekeys": [],
   "turnstile_sitekeys": []

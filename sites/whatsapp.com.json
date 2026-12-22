@@ -24,7 +24,7 @@
     },
     {
       "url": "https://web.whatsapp.com/",
-      "final_url": "https://web.whatsapp.com/login/",
+      "final_url": "https://web.whatsapp.com/",
       "http_status": 200,
       "login_link": null,
       "providers": [],

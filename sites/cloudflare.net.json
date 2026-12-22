@@ -5,10 +5,11 @@
   "pages": [
     {
       "url": "https://cloudflare.net/",
-      "final_url": "https://cloudflare.net/",
-      "http_status": 403,
+      "final_url": "https://cloudflare.net/home/default.aspx",
+      "http_status": 200,
       "login_link": null,
       "providers": [
+        "cloudflare-botmgmt",
         "cloudflare-challenge",
         "turnstile"
       ],
@@ -29,6 +30,7 @@
     }
   ],
   "providers": [
+    "cloudflare-botmgmt",
     "cloudflare-challenge",
     "turnstile"
   ],
