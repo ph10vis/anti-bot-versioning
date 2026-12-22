@@ -26,7 +26,7 @@
     },
     {
       "url": "https://auth.fandom.com/signin?source=mw&redirect=https%3A%2F%2Fwww.fandom.com&metadata=header-signin-button",
-      "final_url": "https://auth.fandom.com/signin?flow=e7b4096a-e442-4f61-9a3c-3a806f5dc4c2",
+      "final_url": "https://auth.fandom.com/signin?flow=b6a29f63-6f06-4132-be70-8d600ca8eadd",
       "http_status": 200,
       "login_link": "https://auth.fandom.com/auth/redirect?redirect=https%253A%252F%252Fwww.fandom.com%252F&metadata=header-signin-button&redirected_from=signin&source=mw&backButton=true",
       "providers": [

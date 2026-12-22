@@ -53,7 +53,7 @@
     },
     {
       "url": "https://app.docker.com/login",
-      "final_url": "https://login.docker.com/u/login/identifier?state=hKFo2SBZU0l3NmJzcy15UTc2YzVaZ3ladU1iOFBBMnlOa0NLYqFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIDlMTlF1TDVhSDNtUThjczJVMUJMYUFyMGZJUzV6WGFko2NpZNkgRmkyQ0VleDZtMzhkS1lxdnZaWVljSms5SUN0cGc3ZzQ",
+      "final_url": "https://login.docker.com/u/login/identifier?state=hKFo2SB2bmZKTVF6VUZfaXNiS1ZHRWN2Q1p4YWZvWnFsSGtyX6Fur3VuaXZlcnNhbC1sb2dpbqN0aWTZIFc3S3VKbDlEd0U3THlNOXlnYmlyeS16eUFlM05YR0plo2NpZNkgRmkyQ0VleDZtMzhkS1lxdnZaWVljSms5SUN0cGc3ZzQ",
       "http_status": 200,
       "login_link": "https://app.docker.com/sso/login",
       "providers": [],

@@ -7,6 +7,28 @@
       "url": "https://claude.ai/",
       "final_url": "https://claude.ai/login",
       "http_status": 200,
+      "login_link": "https://claude.ai/login",
+      "providers": [
+        "cloudflare-botmgmt",
+        "hcaptcha"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://claude.ai/login",
+      "final_url": "https://claude.ai/login",
+      "http_status": 200,
       "login_link": "https://platform.claude.com/",
       "providers": [
         "cloudflare-botmgmt",
