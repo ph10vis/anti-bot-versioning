@@ -1,5 +1,8 @@
 name: Track CAPTCHA releases and usage
 
+# Lives on the `data` branch (the default branch, so the schedule runs). Each run checks out the code from
+# `main` into ./code, writes results into this checkout (DATA_DIR) and commits only to `data`.
+
 on:
   schedule:
     - cron: "7 * * * *"    # hourly: release poll (cheap; heavy downloads only on a new version)
@@ -18,26 +21,37 @@ concurrency:
   group: track
   cancel-in-progress: false
 
+env:
+  DATA_DIR: ${{ github.workspace }}
+
 jobs:
   track:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout data
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
+
+      - name: Checkout code (main)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: code   # ignored by the data branch's .gitignore
 
       - uses: astral-sh/setup-uv@v6
         with:
           enable-cache: true
+          cache-dependency-glob: code/uv.lock
 
-      - run: uv sync --frozen
+      - run: uv sync --frozen --project code
 
       - id: fetch
-        run: uv run scripts/fetch.py
+        run: uv run --project code code/scripts/fetch.py
 
       - name: Install Chromium
         if: github.event.schedule == '17 6 * * *' || github.event_name == 'workflow_dispatch'
-        run: uv run playwright install --with-deps chromium
+        run: uv run --project code playwright install --with-deps chromium
 
       - name: Site survey (rebuilds the top list when missing, on the 1st, or on request)
         if: github.event.schedule == '17 6 * * *' || github.event_name == 'workflow_dispatch'
@@ -47,13 +61,13 @@ jobs:
           REFRESH: ${{ inputs.refresh_toplist }}
         run: |
           if [ ! -f toplist.json ] || [ "$(date -u +%d)" = "01" ] || [ "$REFRESH" = "true" ]; then
-            uv run scripts/sites.py --refresh-toplist
+            uv run --project code code/scripts/sites.py --refresh-toplist
           else
-            uv run scripts/sites.py
+            uv run --project code code/scripts/sites.py
           fi
 
       - name: README from the data
-        run: uv run scripts/report.py
+        run: uv run --project code code/scripts/report.py
 
       - name: Commit
         id: commit
@@ -75,8 +89,8 @@ jobs:
             msg="snapshot: $(date -u +%F)"
           fi
           git commit -q -m "$msg" -m "$SUMMARY"
-          git pull -q --rebase origin main   # main may have moved while this run was working
-          git push
+          git pull -q --rebase origin "$GITHUB_REF_NAME"   # e.g. a manual workflow edit landed meanwhile
+          git push origin "HEAD:$GITHUB_REF_NAME"
           echo "committed=true" >> "$GITHUB_OUTPUT"
 
       - name: Tag + GitHub release

@@ -86,4 +86,4 @@ Seen from a GitHub Actions runner (datacenter IP): Cloudflare challenges and Tur
 - [SITES.md](SITES.md): every surveyed site with its providers, types, language and release
 - [CHANGELOG.md](CHANGELOG.md): versions as they were detected
 - [releases.json](releases.json): every version ever seen, with dates (history from the Wayback Machine)
-- [docs/how-it-works.md](docs/how-it-works.md): what is fetched, how, and where it is stored
+- [How it works](https://github.com/ph10vis/anti-bot-versioning/blob/main/docs/how-it-works.md): what is fetched, how, and where it is stored; the code is on the [`main` branch](https://github.com/ph10vis/anti-bot-versioning/blob/main)
