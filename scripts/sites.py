@@ -22,8 +22,10 @@ import tldextract
 from playwright.sync_api import Error as PlaywrightError
 from playwright.sync_api import sync_playwright
 
-ROOT = Path(__file__).resolve().parent.parent
-CONFIG = json.loads((ROOT / "config.json").read_text())
+CODE = Path(__file__).resolve().parent.parent
+# Results are read and written here: the checkout of the `data` branch in CI, ./out locally by default.
+ROOT = Path(os.environ.get("DATA_DIR") or CODE / "out")
+CONFIG = json.loads((CODE / "config.json").read_text())
 
 LOADER_RE = re.compile(r"^https://(?:www\.)?(google\.com|recaptcha\.net)/recaptcha/(api|enterprise)\.js")
 ANCHOR_RE = re.compile(r"/recaptcha/(api2|enterprise)/anchor\?")

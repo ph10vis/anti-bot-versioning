@@ -15,8 +15,10 @@ import cssbeautifier
 import diffreport
 import jsbeautifier
 
-ROOT = Path(__file__).resolve().parent.parent
-CONFIG = json.loads((ROOT / "config.json").read_text())
+CODE = Path(__file__).resolve().parent.parent
+# Results are read and written here: the checkout of the `data` branch in CI, ./out locally by default.
+ROOT = Path(os.environ.get("DATA_DIR") or CODE / "out")
+CONFIG = json.loads((CODE / "config.json").read_text())
 # urllib raises URLError/HTTPError/TimeoutError (all OSError), http.client errors on
 # truncated reads, ValueError on malformed URLs/responses.
 NET_ERRORS = (OSError, http.client.HTTPException, ValueError)

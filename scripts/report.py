@@ -2,13 +2,18 @@ import csv
 import datetime as dt
 import itertools
 import json
+import os
 import statistics
 import sys
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+CODE = Path(__file__).resolve().parent.parent
+# Results are read and written here: the checkout of the `data` branch in CI, ./out locally by default.
+ROOT = Path(os.environ.get("DATA_DIR") or CODE / "out")
 TREND_MIN_DAYS = 7  # compare the latest survey with one at least this many days older
+# README lives on the `data` branch; the docs and code on `main`.
+CODE_URL = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'ph10vis/anti-bot-versioning')}/blob/main"
 
 
 def table(header: list[str], rows: list[list]) -> list[str]:
@@ -122,7 +127,8 @@ def main() -> int:
              "- [SITES.md](SITES.md): every surveyed site with its providers, types, language and release",
              "- [CHANGELOG.md](CHANGELOG.md): versions as they were detected",
              "- [releases.json](releases.json): every version ever seen, with dates (history from the Wayback Machine)",
-             "- [docs/how-it-works.md](docs/how-it-works.md): what is fetched, how, and where it is stored"]
+             (f"- [How it works]({CODE_URL}/docs/how-it-works.md): what is fetched, how, and where it is stored; "
+             f"the code is on the [`main` branch]({CODE_URL})")]
     (ROOT / "README.md").write_text("\n".join(lines) + "\n")
     return 0
 
