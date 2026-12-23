@@ -26,45 +26,78 @@
     },
     {
       "url": "https://auth.fandom.com/signin?source=mw&redirect=https%3A%2F%2Fwww.fandom.com&metadata=header-signin-button",
-      "final_url": "https://auth.fandom.com/signin?source=mw&redirect=https%3A%2F%2Fwww.fandom.com&metadata=header-signin-button",
-      "http_status": 403,
-      "login_link": null,
+      "final_url": "https://auth.fandom.com/signin?flow=7e728dc1-ffd1-4c03-9f0e-951027565c07",
+      "http_status": 200,
+      "login_link": "https://auth.fandom.com/auth/redirect?redirect=https%253A%252F%252Fwww.fandom.com%252F&metadata=header-signin-button&redirected_from=signin&source=mw&backButton=true",
       "providers": [
-        "cloudflare-challenge",
-        "turnstile"
+        "cloudflare-botmgmt",
+        "recaptcha"
       ],
-      "recaptcha_types": [],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
+      "recaptcha_types": [
+        "v3"
+      ],
+      "loader_domains": [
+        "recaptcha.net"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
       "page_lang": [
-        "en-us"
+        "en"
       ],
-      "sitekeys": [],
-      "turnstile_sitekeys": [
-        "0x4AAAAAAADnPIDROrmt1Wwj"
+      "sitekeys": [
+        "6LfPq7sUAAAAALgZMkfBFY83XLkvBudvgzfRperP"
       ],
-      "loaders": [],
-      "anchors": []
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "recaptcha.net",
+          "kind": "api",
+          "render": "6LfPq7sUAAAAALgZMkfBFY83XLkvBudvgzfRperP",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "api2",
+          "sitekey": "6LfPq7sUAAAAALgZMkfBFY83XLkvBudvgzfRperP",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
     }
   ],
   "providers": [
     "cloudflare-botmgmt",
-    "cloudflare-challenge",
-    "turnstile"
+    "recaptcha"
   ],
-  "recaptcha_types": [],
-  "loader_domains": [],
-  "hl": [],
-  "bundle_langs": [],
-  "releases": [],
+  "recaptcha_types": [
+    "v3"
+  ],
+  "loader_domains": [
+    "recaptcha.net"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
   "page_lang": [
-    "en",
-    "en-us"
+    "en"
   ],
-  "sitekeys": [],
-  "turnstile_sitekeys": [
-    "0x4AAAAAAADnPIDROrmt1Wwj"
-  ]
+  "sitekeys": [
+    "6LfPq7sUAAAAALgZMkfBFY83XLkvBudvgzfRperP"
+  ],
+  "turnstile_sitekeys": []
 }

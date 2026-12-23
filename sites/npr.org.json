@@ -7,25 +7,17 @@
       "url": "https://npr.org/",
       "final_url": "https://www.npr.org/",
       "http_status": 200,
-      "login_link": "https://www.npr.org/account/login",
+      "login_link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
       "providers": [
         "recaptcha"
       ],
       "recaptcha_types": [
-        "v3"
+        "v3-configured"
       ],
-      "loader_domains": [
-        "recaptcha.net"
-      ],
-      "hl": [
-        "en"
-      ],
-      "bundle_langs": [
-        "en"
-      ],
-      "releases": [
-        "HzvUlBBhftrPtgXS-eyBM8Au"
-      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
       "page_lang": [
         "en"
       ],
@@ -33,39 +25,31 @@
         "6LdK8DouAAAAAL0QwqCy71MSBY-mstysku838Opk"
       ],
       "turnstile_sitekeys": [],
-      "loaders": [
-        {
-          "domain": "recaptcha.net",
-          "kind": "api",
-          "render": "6LdK8DouAAAAAL0QwqCy71MSBY-mstysku838Opk",
-          "hl": null
-        }
-      ],
-      "anchors": [
-        {
-          "api": "api2",
-          "sitekey": "6LdK8DouAAAAAL0QwqCy71MSBY-mstysku838Opk",
-          "hl": "en",
-          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
-          "size": "invisible"
-        }
-      ]
+      "loaders": [],
+      "anchors": []
     },
     {
-      "url": "https://www.npr.org/account/login",
-      "final_url": "https://login.publicmediasignin.org/f29e2df8-7cf0-4741-939b-dc9e9555f527/auth-ui/v2/login?__aic_csrf=wUiD6UzctSBfGIn5&client_id=00ac4575-e809-4694-bb71-93b9d9ebb2f3&code_challenge=rrZZtx2xbpv1YDHxKoq5XSZVcbG42XiJL-BzBM4Bqrw&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fauthorization.api.npr.org%2Fv2%2Flogin%2Fsuccess&response_type=code&scope=openid+email+profile&state=1462538381%3A350467601",
+      "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+      "final_url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
       "http_status": 200,
-      "login_link": "https://login.publicmediasignin.org/f29e2df8-7cf0-4741-939b-dc9e9555f527/auth-ui/v2/login?__aic_csrf=wUiD6UzctSBfGIn5&client_id=00ac4575-e809-4694-bb71-93b9d9ebb2f3&code_challenge=rrZZtx2xbpv1YDHxKoq5XSZVcbG42XiJL-BzBM4Bqrw&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fauthorization.api.npr.org%2Fv2%2Flogin%2Fsuccess&response_type=code&scope=openid+email+profile&state=1462538381%3A350467601#",
-      "providers": [],
-      "recaptcha_types": [],
+      "login_link": "https://www.npr.org/newsletter/try-again?utm_source=digitalstory",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "v3-configured"
+      ],
       "loader_domains": [],
       "hl": [],
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en-us"
+        "en"
       ],
-      "sitekeys": [],
+      "sitekeys": [
+        "6LDK8DOUAAAAAL0QWQCY71MSBY-MSTYSKU838OPK",
+        "6LdK8DouAAAAAL0QwqCy71MSBY-mstysku838Opk"
+      ],
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
@@ -75,25 +59,17 @@
     "recaptcha"
   ],
   "recaptcha_types": [
-    "v3"
+    "v3-configured"
   ],
-  "loader_domains": [
-    "recaptcha.net"
-  ],
-  "hl": [
-    "en"
-  ],
-  "bundle_langs": [
-    "en"
-  ],
-  "releases": [
-    "HzvUlBBhftrPtgXS-eyBM8Au"
-  ],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
   "page_lang": [
-    "en",
-    "en-us"
+    "en"
   ],
   "sitekeys": [
+    "6LDK8DOUAAAAAL0QWQCY71MSBY-MSTYSKU838OPK",
     "6LdK8DouAAAAAL0QwqCy71MSBY-mstysku838Opk"
   ],
   "turnstile_sitekeys": []

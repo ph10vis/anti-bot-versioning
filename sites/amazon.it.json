@@ -7,7 +7,7 @@
       "url": "https://amazon.it/",
       "final_url": "https://www.amazon.it/",
       "http_status": 200,
-      "login_link": "https://www.amazon.it/-/en/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.it%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=itflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
+      "login_link": null,
       "providers": [],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -15,26 +15,7 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en-gb"
-      ],
-      "sitekeys": [],
-      "turnstile_sitekeys": [],
-      "loaders": [],
-      "anchors": []
-    },
-    {
-      "url": "https://www.amazon.it/-/en/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.it%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=itflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
-      "final_url": "https://www.amazon.it/ax/claim?arb=c0c1db46-2d5e-4fd4-9586-5ee0db0996f0",
-      "http_status": 200,
-      "login_link": "https://www.amazon.it/-/en/gp/help/customer/display.html/ref=ap_signin_notification_condition_of_use?ie=UTF8&nodeId=200545940",
-      "providers": [],
-      "recaptcha_types": [],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
-      "page_lang": [
-        "en-gb"
+        "it"
       ],
       "sitekeys": [],
       "turnstile_sitekeys": [],
@@ -49,7 +30,7 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en-gb"
+    "it"
   ],
   "sitekeys": [],
   "turnstile_sitekeys": []

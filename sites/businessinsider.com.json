@@ -7,7 +7,7 @@
       "url": "https://businessinsider.com/",
       "final_url": "https://www.businessinsider.com/",
       "http_status": 200,
-      "login_link": "https://www.businessinsider.com/vc-insider-openai-secondary-shares-skydive-anthropic-ipo",
+      "login_link": "https://www.businessinsider.com/subscription/newsletter/davos-diary",
       "providers": [
         "cloudflare-botmgmt",
         "recaptcha"
@@ -31,12 +31,11 @@
       "anchors": []
     },
     {
-      "url": "https://www.businessinsider.com/vc-insider-openai-secondary-shares-skydive-anthropic-ipo",
-      "final_url": "https://www.businessinsider.com/vc-insider-openai-secondary-shares-skydive-anthropic-ipo",
+      "url": "https://www.businessinsider.com/subscription/newsletter/davos-diary",
+      "final_url": "https://www.businessinsider.com/subscription/newsletter/davos-diary",
       "http_status": 200,
-      "login_link": "https://www.businessinsider.com/vc-insider-openai-secondary-shares-skydive-anthropic-ipo",
+      "login_link": null,
       "providers": [
-        "cloudflare-botmgmt",
         "recaptcha"
       ],
       "recaptcha_types": [

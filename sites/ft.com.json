@@ -24,12 +24,11 @@
     },
     {
       "url": "https://www.ft.com/login?location=/",
-      "final_url": "https://www.ft.com/login?location=/",
-      "http_status": 403,
-      "login_link": null,
+      "final_url": "https://accounts.ft.com/login?location=https%3A%2F%2Fwww.ft.com",
+      "http_status": 200,
+      "login_link": "https://social-login.memb.ft.com/login/google?login_type=reg&location=https%3A%2F%2Faccounts.ft.com%2Faccount-details%3Flocation%3Dhttps%253A%252F%252Fwww.ft.com",
       "providers": [
-        "cloudflare-challenge",
-        "turnstile"
+        "hcaptcha"
       ],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -37,19 +36,16 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en-us"
+        "en-gb"
       ],
       "sitekeys": [],
-      "turnstile_sitekeys": [
-        "0x4AAAAAAADnPIDROrmt1Wwj"
-      ],
+      "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-challenge",
-    "turnstile"
+    "hcaptcha"
   ],
   "recaptcha_types": [],
   "loader_domains": [],
@@ -57,11 +53,8 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en-gb",
-    "en-us"
+    "en-gb"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": [
-    "0x4AAAAAAADnPIDROrmt1Wwj"
-  ]
+  "turnstile_sitekeys": []
 }

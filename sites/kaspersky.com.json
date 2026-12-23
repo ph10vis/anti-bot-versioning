@@ -5,7 +5,7 @@
   "pages": [
     {
       "url": "https://kaspersky.com/",
-      "final_url": "https://usa.kaspersky.com/",
+      "final_url": "https://www.kaspersky.com/",
       "http_status": 200,
       "login_link": "https://companyaccount.kaspersky.com/account/login",
       "providers": [

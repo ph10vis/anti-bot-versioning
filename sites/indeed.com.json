@@ -5,8 +5,8 @@
   "pages": [
     {
       "url": "https://indeed.com/",
-      "final_url": "https://www.indeed.com/account/login?branding=login-required&from=bot-detection-anonymous-0de3d61f&continue=https%3A%2F%2Findeed.com%2F&rayid=a6dfbff77cd80d87-PDX",
-      "http_status": 401,
+      "final_url": "https://indeed.com/",
+      "http_status": 403,
       "login_link": "https://secure.indeed.com/account/login?hl=en&continue=https%3A%2F%2Fwww.indeed.com",
       "providers": [
         "cloudflare-challenge",
@@ -22,7 +22,7 @@
       ],
       "sitekeys": [],
       "turnstile_sitekeys": [
-        "0x4AAAAAAAAjq6WYeRDKmebM"
+        "0x4AAAAAAADnPIDROrmt1Wwj"
       ],
       "loaders": [],
       "anchors": []
@@ -46,7 +46,7 @@
       ],
       "sitekeys": [],
       "turnstile_sitekeys": [
-        "0x4AAAAAAAAjq6WYeRDKmebM"
+        "0x4AAAAAAADnPIDROrmt1Wwj"
       ],
       "loaders": [],
       "anchors": []
@@ -66,6 +66,6 @@
   ],
   "sitekeys": [],
   "turnstile_sitekeys": [
-    "0x4AAAAAAAAjq6WYeRDKmebM"
+    "0x4AAAAAAADnPIDROrmt1Wwj"
   ]
 }

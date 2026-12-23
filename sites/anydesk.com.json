@@ -5,7 +5,7 @@
   "pages": [
     {
       "url": "https://anydesk.com/",
-      "final_url": "https://anydesk.com/",
+      "final_url": "https://anydesk.com/en",
       "http_status": 403,
       "login_link": null,
       "providers": [

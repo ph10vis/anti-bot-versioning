@@ -6,10 +6,9 @@
     {
       "url": "https://pixabay.com/",
       "final_url": "https://pixabay.com/",
-      "http_status": 403,
+      "http_status": 200,
       "login_link": null,
       "providers": [
-        "cloudflare-challenge",
         "turnstile"
       ],
       "recaptcha_types": [],
@@ -18,18 +17,17 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en-us"
+        "en"
       ],
       "sitekeys": [],
       "turnstile_sitekeys": [
-        "0x4AAAAAAADnPIDROrmt1Wwj"
+        "0x4AAAAAACApdjYWE-YIVjZv"
       ],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-challenge",
     "turnstile"
   ],
   "recaptcha_types": [],
@@ -38,10 +36,10 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en-us"
+    "en"
   ],
   "sitekeys": [],
   "turnstile_sitekeys": [
-    "0x4AAAAAAADnPIDROrmt1Wwj"
+    "0x4AAAAAACApdjYWE-YIVjZv"
   ]
 }

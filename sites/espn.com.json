@@ -6,123 +6,36 @@
     {
       "url": "https://espn.com/",
       "final_url": "https://www.espn.com/",
-      "http_status": 200,
-      "login_link": "https://www.espn.com/#",
+      "http_status": 202,
+      "login_link": null,
       "providers": [
-        "recaptcha"
+        "aws-waf-captcha"
       ],
-      "recaptcha_types": [
-        "enterprise-score"
-      ],
-      "loader_domains": [
-        "google.com"
-      ],
-      "hl": [
-        "en"
-      ],
-      "bundle_langs": [
-        "en"
-      ],
-      "releases": [
-        "HzvUlBBhftrPtgXS-eyBM8Au"
-      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
       "page_lang": [
         "en"
       ],
-      "sitekeys": [
-        "6LciB_gZAAAAAA_mwJ4G0XZ0BXWvLTt67V7YizXx"
-      ],
+      "sitekeys": [],
       "turnstile_sitekeys": [],
-      "loaders": [
-        {
-          "domain": "google.com",
-          "kind": "enterprise",
-          "render": "6LciB_gZAAAAAA_mwJ4G0XZ0BXWvLTt67V7YizXx",
-          "hl": "en"
-        }
-      ],
-      "anchors": [
-        {
-          "api": "enterprise",
-          "sitekey": "6LciB_gZAAAAAA_mwJ4G0XZ0BXWvLTt67V7YizXx",
-          "hl": "en",
-          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
-          "size": "invisible"
-        }
-      ]
-    },
-    {
-      "url": "https://www.espn.com/",
-      "final_url": "https://www.espn.com/",
-      "http_status": 200,
-      "login_link": "https://www.espn.com/#",
-      "providers": [
-        "recaptcha"
-      ],
-      "recaptcha_types": [
-        "enterprise-score"
-      ],
-      "loader_domains": [
-        "google.com"
-      ],
-      "hl": [
-        "en"
-      ],
-      "bundle_langs": [
-        "en"
-      ],
-      "releases": [
-        "HzvUlBBhftrPtgXS-eyBM8Au"
-      ],
-      "page_lang": [
-        "en"
-      ],
-      "sitekeys": [
-        "6LciB_gZAAAAAA_mwJ4G0XZ0BXWvLTt67V7YizXx"
-      ],
-      "turnstile_sitekeys": [],
-      "loaders": [
-        {
-          "domain": "google.com",
-          "kind": "enterprise",
-          "render": "6LciB_gZAAAAAA_mwJ4G0XZ0BXWvLTt67V7YizXx",
-          "hl": "en"
-        }
-      ],
-      "anchors": [
-        {
-          "api": "enterprise",
-          "sitekey": "6LciB_gZAAAAAA_mwJ4G0XZ0BXWvLTt67V7YizXx",
-          "hl": "en",
-          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
-          "size": "invisible"
-        }
-      ]
+      "loaders": [],
+      "anchors": []
     }
   ],
   "providers": [
-    "recaptcha"
+    "aws-waf-captcha"
   ],
-  "recaptcha_types": [
-    "enterprise-score"
-  ],
-  "loader_domains": [
-    "google.com"
-  ],
-  "hl": [
-    "en"
-  ],
-  "bundle_langs": [
-    "en"
-  ],
-  "releases": [
-    "HzvUlBBhftrPtgXS-eyBM8Au"
-  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
   "page_lang": [
     "en"
   ],
-  "sitekeys": [
-    "6LciB_gZAAAAAA_mwJ4G0XZ0BXWvLTt67V7YizXx"
-  ],
+  "sitekeys": [],
   "turnstile_sitekeys": []
 }
