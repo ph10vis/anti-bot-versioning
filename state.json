@@ -223,7 +223,7 @@
     "enterprise": {
       "integrity": "sha384-sIk1SCN2e/ul/3z3lxmf5JsciRZcVtAl4Vy4G5g+M9UWb+h1RV+Sb5RSGvp41Q42",
       "provider": "recaptcha",
-      "sha256": "81112acdd95e59691ac01e84b965ac4fe9f77b4fbdf4eb463967f2151c2af325",
+      "sha256": "c51b14dd17782401d002c521960ef8e1102c77e75c6cc768dddebbcf9f9da448",
       "url": "https://www.google.com/recaptcha/enterprise.js",
       "version": "HzvUlBBhftrPtgXS-eyBM8Au",
       "webworker_release": "HzvUlBBhftrPtgXS-eyBM8Au"
