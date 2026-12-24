@@ -24,9 +24,9 @@
     },
     {
       "url": "https://api.mein.t-online.de/auth/signup?return_to_url=https%3A%2F%2Fwww.t-online.de%2F%3Fmto_feature%3Dt-online%26mto_entry_point%3Dheader",
-      "final_url": "https://sso.mein.t-online.de/u/signup?state=hKFo2SBZcDVXNHQ2TnlOU1M0ZFlBeEJMTDhoMEZrd1RQS0hwbKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIGFwSGpWb2cwSmp2VVQ2Q3BtRHFfNFMtaFZxX0lyb1hvo2NpZNkgUmhzWVg1cjFtenNQWnJFeGVaeFVLSDVXdm9aUUg0YWE",
+      "final_url": "https://sso.mein.t-online.de/u/signup?state=hKFo2SBPTXNaRXFkaDNvMWRuVDRtTGNsS3ZKdk5QdnBYWEhCSaFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIE5TVXlVVkhiamNXLU4wX0J1SGRIdkhFbmdvQUQ4cHRoo2NpZNkgUmhzWVg1cjFtenNQWnJFeGVaeFVLSDVXdm9aUUg0YWE",
       "http_status": 200,
-      "login_link": "https://sso.mein.t-online.de/u/login?state=hKFo2SBZcDVXNHQ2TnlOU1M0ZFlBeEJMTDhoMEZrd1RQS0hwbKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIGFwSGpWb2cwSmp2VVQ2Q3BtRHFfNFMtaFZxX0lyb1hvo2NpZNkgUmhzWVg1cjFtenNQWnJFeGVaeFVLSDVXdm9aUUg0YWE",
+      "login_link": "https://sso.mein.t-online.de/u/login?state=hKFo2SBPTXNaRXFkaDNvMWRuVDRtTGNsS3ZKdk5QdnBYWEhCSaFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIE5TVXlVVkhiamNXLU4wX0J1SGRIdkhFbmdvQUQ4cHRoo2NpZNkgUmhzWVg1cjFtenNQWnJFeGVaeFVLSDVXdm9aUUg0YWE",
       "providers": [
         "recaptcha"
       ],

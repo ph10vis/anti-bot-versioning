@@ -7,7 +7,7 @@
       "url": "https://linkedin.com/",
       "final_url": "https://www.linkedin.com/",
       "http_status": 200,
-      "login_link": "https://www.linkedin.com/login?fromSignIn=true&trk=guest_homepage-basic_nav-header-signin",
+      "login_link": "https://www.linkedin.com/signup?trk=guest_homepage-basic_nav-header-join",
       "providers": [
         "recaptcha"
       ],
@@ -52,10 +52,10 @@
       ]
     },
     {
-      "url": "https://www.linkedin.com/login?fromSignIn=true&trk=guest_homepage-basic_nav-header-signin",
-      "final_url": "https://www.linkedin.com/login/?trk=guest_homepage-basic_nav-header-signin",
+      "url": "https://www.linkedin.com/signup?trk=guest_homepage-basic_nav-header-join",
+      "final_url": "https://www.linkedin.com/signup?trk=guest_homepage-basic_nav-header-join",
       "http_status": 200,
-      "login_link": "https://www.linkedin.com/signup/cold-join/?fromLogin=true",
+      "login_link": "https://www.linkedin.com/uas/login?fromSignIn=true&trk=cold_join_sign_in",
       "providers": [
         "recaptcha"
       ],

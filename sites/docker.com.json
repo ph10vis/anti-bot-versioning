@@ -7,7 +7,7 @@
       "url": "https://docker.com/",
       "final_url": "https://www.docker.com/",
       "http_status": 200,
-      "login_link": "https://app.docker.com/login?at_exp=DO116.A",
+      "login_link": "https://app.docker.com/login?at_exp=DO117.C",
       "providers": [
         "recaptcha"
       ],
@@ -52,8 +52,8 @@
       ]
     },
     {
-      "url": "https://app.docker.com/login?at_exp=DO116.A",
-      "final_url": "https://login.docker.com/u/login/identifier?state=hKFo2SAyZXNUbGV0MGJBc0VHWVVsUnJCekxtVDNNZWEwaG8yLaFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIEdNQ3EyMHM2X25XUzh5NVNyNURXaXhIU2pwMk9VQm5po2NpZNkgRmkyQ0VleDZtMzhkS1lxdnZaWVljSms5SUN0cGc3ZzQ",
+      "url": "https://app.docker.com/login?at_exp=DO117.C",
+      "final_url": "https://login.docker.com/u/login/identifier?state=hKFo2SBPeTFWSnIwMHNpTDZEN3VoNE5aUG5MRVJoVFZMSnc5S6Fur3VuaXZlcnNhbC1sb2dpbqN0aWTZIDROTVByYUdMdWtob0tkN1BobjNzWGNkR0c3TjVRV3F5o2NpZNkgRmkyQ0VleDZtMzhkS1lxdnZaWVljSms5SUN0cGc3ZzQ",
       "http_status": 200,
       "login_link": "https://app.docker.com/sso/login",
       "providers": [],

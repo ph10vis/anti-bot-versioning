@@ -8,9 +8,7 @@
       "final_url": "https://pixabay.com/",
       "http_status": 200,
       "login_link": null,
-      "providers": [
-        "turnstile"
-      ],
+      "providers": [],
       "recaptcha_types": [],
       "loader_domains": [],
       "hl": [],
@@ -20,16 +18,12 @@
         "en"
       ],
       "sitekeys": [],
-      "turnstile_sitekeys": [
-        "0x4AAAAAACApdjYWE-YIVjZv"
-      ],
+      "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
     }
   ],
-  "providers": [
-    "turnstile"
-  ],
+  "providers": [],
   "recaptcha_types": [],
   "loader_domains": [],
   "hl": [],
@@ -39,7 +33,5 @@
     "en"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": [
-    "0x4AAAAAACApdjYWE-YIVjZv"
-  ]
+  "turnstile_sitekeys": []
 }

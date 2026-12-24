@@ -6,42 +6,97 @@
     {
       "url": "https://apnews.com/",
       "final_url": "https://apnews.com/",
-      "http_status": 403,
-      "login_link": null,
+      "http_status": 200,
+      "login_link": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5",
       "providers": [
-        "cloudflare-challenge",
-        "turnstile"
+        "recaptcha"
       ],
-      "recaptcha_types": [],
-      "loader_domains": [],
+      "recaptcha_types": [
+        "v2-unknown"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
       "hl": [],
-      "bundle_langs": [],
-      "releases": [],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
       "page_lang": [
-        "en-us"
+        "en"
       ],
       "sitekeys": [],
-      "turnstile_sitekeys": [
-        "0x4AAAAAAADnPIDROrmt1Wwj"
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "api",
+          "render": null,
+          "hl": null
+        }
       ],
-      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5",
+      "final_url": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5",
+      "http_status": 200,
+      "login_link": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5",
+      "providers": [
+        "cloudflare-botmgmt",
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "v2-unknown"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "api",
+          "render": null,
+          "hl": null
+        }
+      ],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-challenge",
-    "turnstile"
+    "cloudflare-botmgmt",
+    "recaptcha"
   ],
-  "recaptcha_types": [],
-  "loader_domains": [],
+  "recaptcha_types": [
+    "v2-unknown"
+  ],
+  "loader_domains": [
+    "google.com"
+  ],
   "hl": [],
-  "bundle_langs": [],
-  "releases": [],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
   "page_lang": [
-    "en-us"
+    "en"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": [
-    "0x4AAAAAAADnPIDROrmt1Wwj"
-  ]
+  "turnstile_sitekeys": []
 }
