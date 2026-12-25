@@ -6,6 +6,27 @@
     {
       "url": "https://chess.com/",
       "final_url": "https://www.chess.com/",
+      "http_status": 200,
+      "login_link": "https://www.chess.com/register?returnUrl=https://www.chess.com/",
+      "providers": [
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.chess.com/register?returnUrl=https://www.chess.com/",
+      "final_url": "https://www.chess.com/register?returnUrl=https://www.chess.com/",
       "http_status": 403,
       "login_link": null,
       "providers": [

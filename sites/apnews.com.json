@@ -7,7 +7,7 @@
       "url": "https://apnews.com/",
       "final_url": "https://apnews.com/",
       "http_status": 200,
-      "login_link": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5",
+      "login_link": "https://apnews.com/login",
       "providers": [
         "recaptcha"
       ],
@@ -40,12 +40,11 @@
       "anchors": []
     },
     {
-      "url": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5",
-      "final_url": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5",
+      "url": "https://apnews.com/login",
+      "final_url": "https://apnews.com/login",
       "http_status": 200,
-      "login_link": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5",
+      "login_link": "https://apnews.com/login",
       "providers": [
-        "cloudflare-botmgmt",
         "recaptcha"
       ],
       "recaptcha_types": [
@@ -78,7 +77,6 @@
     }
   ],
   "providers": [
-    "cloudflare-botmgmt",
     "recaptcha"
   ],
   "recaptcha_types": [

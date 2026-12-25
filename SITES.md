@@ -1,6 +1,6 @@
 # Site survey
 
-_104 sites, 94 with a CAPTCHA/bot provider detected, last run 2026-12-24_
+_104 sites, 95 with a CAPTCHA/bot provider detected, last run 2026-12-25_
 
 | site | rank | providers | reCAPTCHA type | loader | language | release | sitekeys |
 |---|---|---|---|---|---|---|---|
@@ -26,15 +26,15 @@ _104 sites, 94 with a CAPTCHA/bot provider detected, last run 2026-12-24_
 | medium.com | 209 | recaptcha | enterprise-score | google.com | en | HzvUlBBhftrPtgXS-eyBM8Au | 3 |
 | kaspersky.com | 210 | recaptcha | key-only | - | - | - | 1 |
 | roku.com | 216 | cloudflare-challenge, turnstile | - | - | - | - | 1 |
-| bbc.com | 221 | aws-waf-captcha | - | - | - | - | 0 |
+| bbc.com | 221 | aws-waf-captcha, cloudflare-botmgmt | - | - | - | - | 0 |
 | sciencedirect.com | 222 | cloudflare-botmgmt | - | - | - | - | 0 |
 | nist.gov | 225 | cloudflare-botmgmt | - | - | - | - | 0 |
 | stripe.com | 228 | hcaptcha | - | - | - | - | 0 |
 | google.com | 242 | recaptcha | key-only | - | - | - | 2 |
 | amplitude.com | 244 | recaptcha | v2-invisible | google.com | en | HzvUlBBhftrPtgXS-eyBM8Au | 1 |
-| namecheap.com | 247 | cloudflare-challenge, turnstile | - | - | - | - | 1 |
+| namecheap.com | 247 | cloudflare-botmgmt, recaptcha | v2-unknown | google.com | en | HzvUlBBhftrPtgXS-eyBM8Au | 1 |
 | applovin.com | 249 | recaptcha | enterprise-invisible | recaptcha.net | en | HzvUlBBhftrPtgXS-eyBM8Au | 1 |
-| researchgate.net | 251 | cloudflare-challenge, turnstile | - | - | - | - | 1 |
+| researchgate.net | 251 | cloudflare-botmgmt | - | - | - | - | 0 |
 | appsflyer.com | 261 | recaptcha | key-only | - | - | - | 2 |
 | cpanel.net | 267 | cloudflare-botmgmt, turnstile | - | - | - | - | 1 |
 | canva.com | 271 | cloudflare-botmgmt, cloudflare-challenge, turnstile | - | - | - | - | 1 |
@@ -56,7 +56,7 @@ _104 sites, 94 with a CAPTCHA/bot provider detected, last run 2026-12-24_
 | trendmicro.com | 464 | recaptcha | enterprise-score | google.com | en | HzvUlBBhftrPtgXS-eyBM8Au | 1 |
 | cursor.com | 468 | turnstile | - | - | - | - | 0 |
 | speedtest.net | 476 | recaptcha | key-only, v2-unknown | recaptcha.net | en | HzvUlBBhftrPtgXS-eyBM8Au | 1 |
-| pixabay.com | 481 | - | - | - | - | - | 0 |
+| pixabay.com | 481 | turnstile | - | - | - | - | 1 |
 | ietf.org | 484 | cloudflare-botmgmt | - | - | - | - | 0 |
 | scribd.com | 493 | - | - | - | - | - | 0 |
 | businessinsider.com | 499 | cloudflare-botmgmt, recaptcha | v2-configured | - | - | - | 2 |
@@ -73,12 +73,12 @@ _104 sites, 94 with a CAPTCHA/bot provider detected, last run 2026-12-24_
 | wired.com | 576 | recaptcha | v3 | google.com | en | HzvUlBBhftrPtgXS-eyBM8Au | 1 |
 | stackoverflow.com | 587 | cloudflare-challenge | - | - | - | - | 0 |
 | noaa.gov | 590 | turnstile | - | - | - | - | 1 |
-| fandom.com | 593 | cloudflare-botmgmt, recaptcha | v3 | recaptcha.net | en | HzvUlBBhftrPtgXS-eyBM8Au | 1 |
+| fandom.com | 593 | cloudflare-challenge, turnstile | - | - | - | - | 1 |
 | ft.com | 595 | cloudflare-challenge, turnstile | - | - | - | - | 1 |
 | behance.net | 596 | recaptcha | key-only | - | - | - | 1 |
 | improvedigital.com | 598 | recaptcha | v2-configured | - | - | - | 1 |
 | slideshare.net | 601 | - | - | - | - | - | 0 |
-| ieee.org | 604 | aws-waf-captcha, recaptcha | v2-invisible | recaptcha.net | en | HzvUlBBhftrPtgXS-eyBM8Au | 1 |
+| ieee.org | 604 | aws-waf-captcha, recaptcha | v2-unknown | recaptcha.net | - | - | 1 |
 | techcrunch.com | 605 | cloudflare-botmgmt, recaptcha, turnstile | v3 | google.com | en | HzvUlBBhftrPtgXS-eyBM8Au | 2 |
 | iso.org | 609 | cloudflare-challenge, turnstile | - | - | - | - | 1 |
 | time.com | 612 | recaptcha | enterprise-score | google.com | en | HzvUlBBhftrPtgXS-eyBM8Au | 1 |
@@ -86,7 +86,7 @@ _104 sites, 94 with a CAPTCHA/bot provider detected, last run 2026-12-24_
 | onetrust.com | 621 | turnstile | - | - | - | - | 1 |
 | amazon.fr | 627 | - | - | - | - | - | 0 |
 | box.com | 632 | cloudflare-botmgmt, recaptcha | key-only | - | - | - | 1 |
-| apnews.com | 650 | cloudflare-botmgmt, recaptcha | v2-unknown | google.com | en | HzvUlBBhftrPtgXS-eyBM8Au | 0 |
+| apnews.com | 650 | recaptcha | v2-unknown | google.com | en | HzvUlBBhftrPtgXS-eyBM8Au | 0 |
 | merriam-webster.com | 656 | cloudflare-challenge, turnstile | - | - | - | - | 1 |
 | squarespace.com | 671 | recaptcha | enterprise-configured, enterprise-score | google.com | en | HzvUlBBhftrPtgXS-eyBM8Au | 3 |
 | cambridge.org | 682 | cloudflare-challenge, turnstile | - | - | - | - | 1 |
@@ -102,7 +102,7 @@ _104 sites, 94 with a CAPTCHA/bot provider detected, last run 2026-12-24_
 | cloudinary.com | 726 | cloudflare-botmgmt | - | - | - | - | 0 |
 | chess.com | 730 | cloudflare-challenge, turnstile | - | - | - | - | 1 |
 | viber.com | 734 | aws-waf-captcha | - | - | - | - | 0 |
-| anydesk.com | 735 | cloudflare-challenge, turnstile | - | - | - | - | 1 |
+| anydesk.com | 735 | cloudflare-botmgmt, turnstile | - | - | - | - | 1 |
 | amazon.it | 736 | - | - | - | - | - | 0 |
 | google-trends | - | recaptcha | enterprise-score | google.com | en | HzvUlBBhftrPtgXS-eyBM8Au | 1 |
 | recaptcha-demo-appspot | - | recaptcha | v2-checkbox, v2-invisible, v3 | google.com | en | HzvUlBBhftrPtgXS-eyBM8Au | 3 |
@@ -115,9 +115,9 @@ _104 sites, 94 with a CAPTCHA/bot provider detected, last run 2026-12-24_
 |---|---|
 | recaptcha | 50 |
 | turnstile | 30 |
-| cloudflare-challenge | 19 |
-| cloudflare-botmgmt | 18 |
-| (none) | 10 |
+| cloudflare-botmgmt | 20 |
+| cloudflare-challenge | 17 |
+| (none) | 9 |
 | aws-waf-captcha | 5 |
 | hcaptcha | 3 |
 
@@ -128,10 +128,10 @@ _104 sites, 94 with a CAPTCHA/bot provider detected, last run 2026-12-24_
 | (none) | 54 |
 | enterprise-score | 18 |
 | key-only | 10 |
-| v3 | 8 |
-| v2-invisible | 6 |
+| v3 | 7 |
+| v2-invisible | 5 |
+| v2-unknown | 5 |
 | v2-checkbox | 3 |
-| v2-unknown | 3 |
 | v2-configured | 3 |
 | v3-configured | 2 |
 | enterprise-configured | 2 |
@@ -142,21 +142,21 @@ _104 sites, 94 with a CAPTCHA/bot provider detected, last run 2026-12-24_
 
 | value | sites |
 |---|---|
-| (none) | 67 |
-| en | 37 |
+| (none) | 68 |
+| en | 36 |
 | ru | 1 |
 
 ## Releases in use
 
 | value | sites |
 |---|---|
-| (none) | 67 |
-| HzvUlBBhftrPtgXS-eyBM8Au | 37 |
+| (none) | 68 |
+| HzvUlBBhftrPtgXS-eyBM8Au | 36 |
 
 ## Loader domains
 
 | value | sites |
 |---|---|
 | (none) | 67 |
-| google.com | 30 |
-| recaptcha.net | 7 |
+| google.com | 31 |
+| recaptcha.net | 6 |

@@ -7,7 +7,7 @@
       "url": "https://npr.org/",
       "final_url": "https://www.npr.org/",
       "http_status": 200,
-      "login_link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+      "login_link": "https://www.npr.org/2026/12/23/nx-s1-6088927/obamaca-aca-marketplace-2027-enrollment-healthcare-costs-uninsured",
       "providers": [
         "recaptcha"
       ],
@@ -29,10 +29,10 @@
       "anchors": []
     },
     {
-      "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
-      "final_url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/obamaca-aca-marketplace-2027-enrollment-healthcare-costs-uninsured",
+      "final_url": "https://www.npr.org/2026/12/23/nx-s1-6088927/obamaca-aca-marketplace-2027-enrollment-healthcare-costs-uninsured",
       "http_status": 200,
-      "login_link": "https://www.npr.org/newsletter/try-again?utm_source=digitalstory",
+      "login_link": "https://acasignups.net/26/12/21/cms-radio-silent-my-best-estimate-2027-aca-open-enrollment-down-least-14-yy-updated",
       "providers": [
         "recaptcha"
       ],
