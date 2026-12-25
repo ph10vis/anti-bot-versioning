@@ -215,7 +215,7 @@
     "api": {
       "integrity": "sha384-sIk1SCN2e/ul/3z3lxmf5JsciRZcVtAl4Vy4G5g+M9UWb+h1RV+Sb5RSGvp41Q42",
       "provider": "recaptcha",
-      "sha256": "19228bccb0e542a49d9a4fc494c18234031a01db034a8aeb8ab95da7e6487786",
+      "sha256": "bc477f7103a40f169f960dcee90adfc5323060090d84ab3d1e35b7a9d14a2e9b",
       "url": "https://www.google.com/recaptcha/api.js",
       "version": "HzvUlBBhftrPtgXS-eyBM8Au",
       "webworker_release": "HzvUlBBhftrPtgXS-eyBM8Au"
@@ -245,7 +245,7 @@
     "recaptcha-net-enterprise": {
       "integrity": "sha384-sIk1SCN2e/ul/3z3lxmf5JsciRZcVtAl4Vy4G5g+M9UWb+h1RV+Sb5RSGvp41Q42",
       "provider": "recaptcha",
-      "sha256": "f0506938256f1bde357f5a87a752ccbc401904d2f70aaadbdb0ac382bdd3d65b",
+      "sha256": "b40d8d7a107f38753b93cecfb2cf020d9c024936e37b537b7c92d235a3cc9213",
       "url": "https://www.recaptcha.net/recaptcha/enterprise.js",
       "version": "HzvUlBBhftrPtgXS-eyBM8Au",
       "webworker_release": "HzvUlBBhftrPtgXS-eyBM8Au"
