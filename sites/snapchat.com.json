@@ -7,7 +7,7 @@
       "url": "https://snapchat.com/",
       "final_url": "https://www.snapchat.com/",
       "http_status": 200,
-      "login_link": "https://accounts.snapchat.com/v2/signup",
+      "login_link": null,
       "providers": [],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -21,79 +21,17 @@
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
-    },
-    {
-      "url": "https://accounts.snapchat.com/v2/signup",
-      "final_url": "https://accounts.snapchat.com/v2/signup",
-      "http_status": 200,
-      "login_link": "https://accounts.snapchat.com/accounts/login",
-      "providers": [
-        "recaptcha"
-      ],
-      "recaptcha_types": [
-        "enterprise-score"
-      ],
-      "loader_domains": [
-        "google.com"
-      ],
-      "hl": [
-        "en"
-      ],
-      "bundle_langs": [
-        "en"
-      ],
-      "releases": [
-        "HzvUlBBhftrPtgXS-eyBM8Au"
-      ],
-      "page_lang": [
-        "en-us"
-      ],
-      "sitekeys": [
-        "6Ledc1UrAAAAAE8Yp50HmP0h-ZLhvUVypL1dyA_V"
-      ],
-      "turnstile_sitekeys": [],
-      "loaders": [
-        {
-          "domain": "google.com",
-          "kind": "enterprise",
-          "render": "6Ledc1UrAAAAAE8Yp50HmP0h-ZLhvUVypL1dyA_V",
-          "hl": null
-        }
-      ],
-      "anchors": [
-        {
-          "api": "enterprise",
-          "sitekey": "6Ledc1UrAAAAAE8Yp50HmP0h-ZLhvUVypL1dyA_V",
-          "hl": "en",
-          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
-          "size": "invisible"
-        }
-      ]
     }
   ],
-  "providers": [
-    "recaptcha"
-  ],
-  "recaptcha_types": [
-    "enterprise-score"
-  ],
-  "loader_domains": [
-    "google.com"
-  ],
-  "hl": [
-    "en"
-  ],
-  "bundle_langs": [
-    "en"
-  ],
-  "releases": [
-    "HzvUlBBhftrPtgXS-eyBM8Au"
-  ],
+  "providers": [],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
   "page_lang": [
     "en-us"
   ],
-  "sitekeys": [
-    "6Ledc1UrAAAAAE8Yp50HmP0h-ZLhvUVypL1dyA_V"
-  ],
+  "sitekeys": [],
   "turnstile_sitekeys": []
 }

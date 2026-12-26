@@ -50,27 +50,27 @@ What changed between versions: UI text, CSS, class names and URLs for reCAPTCHA 
 
 ## Who uses what
 
-Survey of 104 sites on 2026-12-25 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **95** show a provider, **26** use more than one.
+Survey of 104 sites on 2026-12-26 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **94** show a provider, **27** use more than one.
 
 | provider | sites | share |
 |---|---|---|
-| recaptcha | 50 | 48% |
+| recaptcha | 49 | 47% |
 | turnstile | 30 | 29% |
 | cloudflare-botmgmt | 20 | 19% |
 | cloudflare-challenge | 17 | 16% |
 | aws-waf-captcha | 5 | 5% |
-| hcaptcha | 3 | 3% |
+| hcaptcha | 4 | 4% |
 
 reCAPTCHA integration:
 
 | type | sites |
 |---|---|
-| enterprise-score | 18 |
-| key-only | 10 |
-| v3 | 7 |
-| v2-invisible | 5 |
-| v2-unknown | 5 |
+| enterprise-score | 16 |
+| key-only | 11 |
+| v3 | 8 |
+| v2-invisible | 6 |
 | v2-checkbox | 3 |
+| v2-unknown | 3 |
 | v2-configured | 3 |
 | v3-configured | 2 |
 | enterprise-configured | 2 |

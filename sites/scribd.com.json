@@ -7,6 +7,25 @@
       "url": "https://scribd.com/",
       "final_url": "https://www.scribd.com/",
       "http_status": 200,
+      "login_link": "https://www.scribd.com/oauth/signup",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.scribd.com/oauth/signup",
+      "final_url": "https://www.scribd.com/oauth/signup",
+      "http_status": 200,
       "login_link": null,
       "providers": [],
       "recaptcha_types": [],
@@ -30,7 +49,8 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en"
+    "en",
+    "en-us"
   ],
   "sitekeys": [],
   "turnstile_sitekeys": []
