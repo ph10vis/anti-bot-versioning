@@ -27,11 +27,10 @@
     {
       "url": "https://www.canva.com/signup/",
       "final_url": "https://www.canva.com/signup/",
-      "http_status": 403,
+      "http_status": 200,
       "login_link": null,
       "providers": [
-        "cloudflare-challenge",
-        "turnstile"
+        "cloudflare-botmgmt"
       ],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -39,20 +38,16 @@
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en-us"
+        "en"
       ],
       "sitekeys": [],
-      "turnstile_sitekeys": [
-        "0x4AAAAAAADnPIDROrmt1Wwj"
-      ],
+      "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-botmgmt",
-    "cloudflare-challenge",
-    "turnstile"
+    "cloudflare-botmgmt"
   ],
   "recaptcha_types": [],
   "loader_domains": [],
@@ -60,11 +55,8 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en",
-    "en-us"
+    "en"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": [
-    "0x4AAAAAAADnPIDROrmt1Wwj"
-  ]
+  "turnstile_sitekeys": []
 }

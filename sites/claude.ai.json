@@ -7,7 +7,7 @@
       "url": "https://claude.ai/",
       "final_url": "https://claude.ai/login",
       "http_status": 200,
-      "login_link": "https://claude.ai/login",
+      "login_link": "https://platform.claude.com/",
       "providers": [
         "cloudflare-botmgmt",
         "hcaptcha"
@@ -24,37 +24,11 @@
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
-    },
-    {
-      "url": "https://claude.ai/login",
-      "final_url": "https://claude.ai/login",
-      "http_status": 403,
-      "login_link": null,
-      "providers": [
-        "cloudflare-challenge",
-        "turnstile"
-      ],
-      "recaptcha_types": [],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
-      "page_lang": [
-        "en-us"
-      ],
-      "sitekeys": [],
-      "turnstile_sitekeys": [
-        "0x4AAAAAAADnPIDROrmt1Wwj"
-      ],
-      "loaders": [],
-      "anchors": []
     }
   ],
   "providers": [
     "cloudflare-botmgmt",
-    "cloudflare-challenge",
-    "hcaptcha",
-    "turnstile"
+    "hcaptcha"
   ],
   "recaptcha_types": [],
   "loader_domains": [],
@@ -65,7 +39,5 @@
     "en-us"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": [
-    "0x4AAAAAAADnPIDROrmt1Wwj"
-  ]
+  "turnstile_sitekeys": []
 }
