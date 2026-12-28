@@ -7,17 +7,25 @@
       "url": "https://npr.org/",
       "final_url": "https://www.npr.org/",
       "http_status": 200,
-      "login_link": "https://www.npr.org/2026/12/26/g-s1-160748/giving-up-alcohol-for-dry-january-reach-your-goal-with-our-newsletter",
+      "login_link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
       "providers": [
         "recaptcha"
       ],
       "recaptcha_types": [
-        "v3-configured"
+        "v3"
       ],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
+      "loader_domains": [
+        "recaptcha.net"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
       "page_lang": [
         "en"
       ],
@@ -25,14 +33,29 @@
         "6LdK8DouAAAAAL0QwqCy71MSBY-mstysku838Opk"
       ],
       "turnstile_sitekeys": [],
-      "loaders": [],
-      "anchors": []
+      "loaders": [
+        {
+          "domain": "recaptcha.net",
+          "kind": "api",
+          "render": "6LdK8DouAAAAAL0QwqCy71MSBY-mstysku838Opk",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "api2",
+          "sitekey": "6LdK8DouAAAAAL0QwqCy71MSBY-mstysku838Opk",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
     },
     {
-      "url": "https://www.npr.org/2026/12/26/g-s1-160748/giving-up-alcohol-for-dry-january-reach-your-goal-with-our-newsletter",
-      "final_url": "https://www.npr.org/2026/12/26/g-s1-160748/giving-up-alcohol-for-dry-january-reach-your-goal-with-our-newsletter",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+      "final_url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
       "http_status": 200,
-      "login_link": "https://www.npr.org/2026/12/26/g-s1-160748/giving-up-alcohol-for-dry-january-reach-your-goal-with-our-newsletter#",
+      "login_link": "https://www.npr.org/account/login",
       "providers": [
         "recaptcha"
       ],
@@ -82,8 +105,7 @@
     "recaptcha"
   ],
   "recaptcha_types": [
-    "v3",
-    "v3-configured"
+    "v3"
   ],
   "loader_domains": [
     "recaptcha.net"

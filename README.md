@@ -50,30 +50,30 @@ What changed between versions: UI text, CSS, class names and URLs for reCAPTCHA 
 
 ## Who uses what
 
-Survey of 104 sites on 2026-12-27 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **95** show a provider, **26** use more than one.
+Survey of 104 sites on 2026-12-28 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **94** show a provider, **21** use more than one.
 
 | provider | sites | share |
 |---|---|---|
-| recaptcha | 48 | 46% |
-| turnstile | 30 | 29% |
-| cloudflare-botmgmt | 18 | 17% |
-| cloudflare-challenge | 17 | 16% |
-| aws-waf-captcha | 5 | 5% |
+| recaptcha | 51 | 49% |
+| turnstile | 25 | 24% |
+| cloudflare-botmgmt | 21 | 20% |
+| cloudflare-challenge | 11 | 11% |
 | hcaptcha | 4 | 4% |
+| aws-waf-captcha | 4 | 4% |
 
 reCAPTCHA integration:
 
 | type | sites |
 |---|---|
 | enterprise-score | 18 |
-| key-only | 10 |
-| v3 | 8 |
-| v2-invisible | 6 |
+| key-only | 11 |
+| v3 | 9 |
+| v2-invisible | 5 |
+| v2-unknown | 5 |
 | v2-checkbox | 3 |
 | v2-configured | 3 |
-| v3-configured | 2 |
-| v2-unknown | 2 |
 | enterprise-configured | 2 |
+| v3-configured | 1 |
 | enterprise-invisible | 1 |
 | enterprise-unknown | 1 |
 
@@ -81,16 +81,16 @@ reCAPTCHA integration:
 
 Seen from a GitHub Actions runner (datacenter IP): Cloudflare challenges and Turnstile appear more often than for a home connection. Comparisons over time are like for like.
 
-### Change since 2026-12-20
+### Change since 2026-12-21
 
-| provider | 2026-12-20 | 2026-12-27 | change |
+| provider | 2026-12-21 | 2026-12-28 | change |
 |---|---|---|---|
-| recaptcha | 49 | 48 | -1 |
-| turnstile | 31 | 30 | -1 |
-| cloudflare-botmgmt | 16 | 18 | +2 |
-| cloudflare-challenge | 20 | 17 | -3 |
-| aws-waf-captcha | 2 | 5 | +3 |
-| hcaptcha | 3 | 4 | +1 |
+| recaptcha | 52 | 51 | -1 |
+| turnstile | 24 | 25 | +1 |
+| cloudflare-botmgmt | 19 | 21 | +2 |
+| cloudflare-challenge | 11 | 11 | +0 |
+| hcaptcha | 4 | 4 | +0 |
+| aws-waf-captcha | 9 | 4 | -5 |
 
 ## More
 

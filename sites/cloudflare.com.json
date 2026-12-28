@@ -25,10 +25,9 @@
     {
       "url": "https://dash.cloudflare.com/login",
       "final_url": "https://dash.cloudflare.com/login",
-      "http_status": 403,
-      "login_link": null,
+      "http_status": 200,
+      "login_link": "https://dash.cloudflare.com/sign-up",
       "providers": [
-        "cloudflare-challenge",
         "turnstile"
       ],
       "recaptcha_types": [],
@@ -41,14 +40,13 @@
       ],
       "sitekeys": [],
       "turnstile_sitekeys": [
-        "0x4AAAAAAADnPIDROrmt1Wwj"
+        "0x4AAAAAADlYAGQxVeGSor-h"
       ],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-challenge",
     "turnstile"
   ],
   "recaptcha_types": [],
@@ -62,6 +60,6 @@
   ],
   "sitekeys": [],
   "turnstile_sitekeys": [
-    "0x4AAAAAAADnPIDROrmt1Wwj"
+    "0x4AAAAAADlYAGQxVeGSor-h"
   ]
 }
