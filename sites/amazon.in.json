@@ -24,7 +24,7 @@
     },
     {
       "url": "https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
-      "final_url": "https://www.amazon.in/ax/claim?arb=7f0a9c56-0d56-4dd1-8530-9c7bde6939d3",
+      "final_url": "https://www.amazon.in/ax/claim?arb=829b960b-bf8d-499a-9eb3-e298f4a3230a",
       "http_status": 200,
       "login_link": "https://www.amazon.in/gp/help/customer/display.html/ref=ap_signin_notification_condition_of_use?ie=UTF8&nodeId=200545940",
       "providers": [],

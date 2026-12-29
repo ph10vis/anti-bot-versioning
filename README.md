@@ -50,30 +50,30 @@ What changed between versions: UI text, CSS, class names and URLs for reCAPTCHA 
 
 ## Who uses what
 
-Survey of 104 sites on 2026-12-28 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **94** show a provider, **21** use more than one.
+Survey of 104 sites on 2026-12-29 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **94** show a provider, **28** use more than one.
 
 | provider | sites | share |
 |---|---|---|
-| recaptcha | 51 | 49% |
-| turnstile | 25 | 24% |
-| cloudflare-botmgmt | 21 | 20% |
-| cloudflare-challenge | 11 | 11% |
-| hcaptcha | 4 | 4% |
-| aws-waf-captcha | 4 | 4% |
+| recaptcha | 49 | 47% |
+| turnstile | 33 | 32% |
+| cloudflare-challenge | 21 | 20% |
+| cloudflare-botmgmt | 18 | 17% |
+| hcaptcha | 3 | 3% |
+| aws-waf-captcha | 3 | 3% |
 
 reCAPTCHA integration:
 
 | type | sites |
 |---|---|
 | enterprise-score | 18 |
-| key-only | 11 |
-| v3 | 9 |
-| v2-invisible | 5 |
-| v2-unknown | 5 |
+| key-only | 10 |
+| v3 | 8 |
+| v2-invisible | 6 |
+| v2-configured | 4 |
 | v2-checkbox | 3 |
-| v2-configured | 3 |
+| v2-unknown | 3 |
+| v3-configured | 2 |
 | enterprise-configured | 2 |
-| v3-configured | 1 |
 | enterprise-invisible | 1 |
 | enterprise-unknown | 1 |
 
@@ -81,16 +81,16 @@ reCAPTCHA integration:
 
 Seen from a GitHub Actions runner (datacenter IP): Cloudflare challenges and Turnstile appear more often than for a home connection. Comparisons over time are like for like.
 
-### Change since 2026-12-21
+### Change since 2026-12-22
 
-| provider | 2026-12-21 | 2026-12-28 | change |
+| provider | 2026-12-22 | 2026-12-29 | change |
 |---|---|---|---|
-| recaptcha | 52 | 51 | -1 |
-| turnstile | 24 | 25 | +1 |
-| cloudflare-botmgmt | 19 | 21 | +2 |
-| cloudflare-challenge | 11 | 11 | +0 |
-| hcaptcha | 4 | 4 | +0 |
-| aws-waf-captcha | 9 | 4 | -5 |
+| recaptcha | 50 | 49 | -1 |
+| turnstile | 32 | 33 | +1 |
+| cloudflare-challenge | 21 | 21 | +0 |
+| cloudflare-botmgmt | 20 | 18 | -2 |
+| hcaptcha | 3 | 3 | +0 |
+| aws-waf-captcha | 3 | 3 | +0 |
 
 ## More
 

@@ -5,7 +5,7 @@
   "pages": [
     {
       "url": "https://datadoghq.com/",
-      "final_url": "https://www.datadoghq.com/home/",
+      "final_url": "https://www.datadoghq.com/",
       "http_status": 200,
       "login_link": "https://app.datadoghq.com/",
       "providers": [],

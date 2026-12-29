@@ -8,9 +8,7 @@
       "final_url": "https://www.bbc.com/",
       "http_status": 200,
       "login_link": "https://session.bbc.com/session?userOrigin=BBCS_BBC&ptrt=https%3A%2F%2Fwww.bbc.com%2F",
-      "providers": [
-        "cloudflare-botmgmt"
-      ],
+      "providers": [],
       "recaptcha_types": [],
       "loader_domains": [],
       "hl": [],
@@ -26,9 +24,9 @@
     },
     {
       "url": "https://session.bbc.com/session?userOrigin=BBCS_BBC&ptrt=https%3A%2F%2Fwww.bbc.com%2F",
-      "final_url": "https://account.bbc.com/auth/identifier/signin?realm=%2F&clientId=Account&ptrt=https%3A%2F%2Fwww.bbc.com%2F&userOrigin=BBCS_BBC&purpose=free&mvtUserId=c917d78d-1142-4f5e-bb3f-c4d75b1de7d1&isCasso=false&action=sign-in&redirectUri=https%3A%2F%2Fsession.bbc.com%2Fsession%2Fcallback%3Frealm%3D%2F&service=IdSignInService&nonce=yPGEjjxa-R8PZebtQ3-jS6YqgVqh3UEXn1xo",
+      "final_url": "https://account.bbc.com/auth/identifier/signin?realm=%2F&clientId=Account&ptrt=https%3A%2F%2Fwww.bbc.com%2F&userOrigin=BBCS_BBC&purpose=free&mvtUserId=bc5b0596-5584-497a-b4fa-877a5f351054&isCasso=false&action=sign-in&redirectUri=https%3A%2F%2Fsession.bbc.com%2Fsession%2Fcallback%3Frealm%3D%2F&service=IdSignInService&nonce=7xXDTqK5-ZvBoaf789UOaYAV0BOpfDslGAEg",
       "http_status": 200,
-      "login_link": "https://session.bbc.co.uk/session/social/consent?action=sign-in&clientId=Account&context=international&identityProvider=google&isCasso=false&journeyGroupType=sign-in&mvtUserId=c917d78d-1142-4f5e-bb3f-c4d75b1de7d1&nonce=yPGEjjxa-R8PZebtQ3-jS6YqgVqh3UEXn1xo&ptrt=https%3A%2F%2Fwww.bbc.com%2F&purpose=free&realm=%2F&redirectUri=https%3A%2F%2Fsession.bbc.com%2Fsession%2Fcallback%3Frealm%3D%2F&sequenceId=33ff25e2-d6c0-4eb3-9af9-16b1158f8598&service=IdSignInService&switchTld=1&userOrigin=BBCS_BBC",
+      "login_link": "https://session.bbc.co.uk/session/social/consent?action=sign-in&clientId=Account&context=international&identityProvider=google&isCasso=false&journeyGroupType=sign-in&mvtUserId=bc5b0596-5584-497a-b4fa-877a5f351054&nonce=7xXDTqK5-ZvBoaf789UOaYAV0BOpfDslGAEg&ptrt=https%3A%2F%2Fwww.bbc.com%2F&purpose=free&realm=%2F&redirectUri=https%3A%2F%2Fsession.bbc.com%2Fsession%2Fcallback%3Frealm%3D%2F&sequenceId=bdf86c93-1875-436d-bb16-7b6212a1af2e&service=IdSignInService&switchTld=1&userOrigin=BBCS_BBC",
       "providers": [
         "aws-waf-captcha"
       ],
@@ -47,8 +45,7 @@
     }
   ],
   "providers": [
-    "aws-waf-captcha",
-    "cloudflare-botmgmt"
+    "aws-waf-captcha"
   ],
   "recaptcha_types": [],
   "loader_domains": [],

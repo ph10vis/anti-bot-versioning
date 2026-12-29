@@ -55,7 +55,7 @@
       "url": "https://www.pinterest.com/login/",
       "final_url": "https://www.pinterest.com/login/",
       "http_status": 200,
-      "login_link": "https://www.pinterest.com/password/reset/?lookup=true",
+      "login_link": null,
       "providers": [
         "recaptcha"
       ],
