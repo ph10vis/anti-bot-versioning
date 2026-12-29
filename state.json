@@ -215,7 +215,7 @@
     "api": {
       "integrity": "sha384-sIk1SCN2e/ul/3z3lxmf5JsciRZcVtAl4Vy4G5g+M9UWb+h1RV+Sb5RSGvp41Q42",
       "provider": "recaptcha",
-      "sha256": "332210249d5a3fd380659681263d93e84a01c880707140e713469a5299f31c96",
+      "sha256": "19228bccb0e542a49d9a4fc494c18234031a01db034a8aeb8ab95da7e6487786",
       "url": "https://www.google.com/recaptcha/api.js",
       "version": "HzvUlBBhftrPtgXS-eyBM8Au",
       "webworker_release": "HzvUlBBhftrPtgXS-eyBM8Au"
