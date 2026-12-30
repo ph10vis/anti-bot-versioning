@@ -89,8 +89,8 @@ Seen from a GitHub Actions runner (datacenter IP): Cloudflare challenges and Tur
 | turnstile | 32 | 33 | +1 |
 | cloudflare-challenge | 21 | 21 | +0 |
 | cloudflare-botmgmt | 20 | 18 | -2 |
-| hcaptcha | 3 | 3 | +0 |
 | aws-waf-captcha | 3 | 3 | +0 |
+| hcaptcha | 3 | 3 | +0 |
 
 ## More
 
