@@ -7,6 +7,31 @@
       "url": "https://dailymotion.com/",
       "final_url": "https://www.dailymotion.com/us",
       "http_status": 200,
+      "login_link": "https://www.dailymotion.com/video/xc7xddi",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "key-only"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [
+        "6LfetSQUAAAAAD-VJkr8eOrQAiuePX81T9f-dF5k"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.dailymotion.com/video/xc7xddi",
+      "final_url": "https://www.dailymotion.com/video/xc7xddi",
+      "http_status": 200,
       "login_link": null,
       "providers": [
         "recaptcha"

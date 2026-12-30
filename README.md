@@ -50,28 +50,28 @@ What changed between versions: UI text, CSS, class names and URLs for reCAPTCHA 
 
 ## Who uses what
 
-Survey of 104 sites on 2026-12-29 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **94** show a provider, **28** use more than one.
+Survey of 104 sites on 2026-12-30 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **95** show a provider, **21** use more than one.
 
 | provider | sites | share |
 |---|---|---|
-| recaptcha | 49 | 47% |
-| turnstile | 33 | 32% |
-| cloudflare-challenge | 21 | 20% |
-| cloudflare-botmgmt | 18 | 17% |
-| hcaptcha | 3 | 3% |
-| aws-waf-captcha | 3 | 3% |
+| recaptcha | 52 | 50% |
+| turnstile | 26 | 25% |
+| cloudflare-botmgmt | 20 | 19% |
+| cloudflare-challenge | 12 | 12% |
+| aws-waf-captcha | 5 | 5% |
+| hcaptcha | 4 | 4% |
 
 reCAPTCHA integration:
 
 | type | sites |
 |---|---|
 | enterprise-score | 18 |
-| key-only | 10 |
-| v3 | 8 |
-| v2-invisible | 6 |
-| v2-configured | 4 |
+| key-only | 11 |
+| v3 | 9 |
+| v2-unknown | 6 |
+| v2-invisible | 5 |
 | v2-checkbox | 3 |
-| v2-unknown | 3 |
+| v2-configured | 3 |
 | v3-configured | 2 |
 | enterprise-configured | 2 |
 | enterprise-invisible | 1 |
@@ -81,16 +81,16 @@ reCAPTCHA integration:
 
 Seen from a GitHub Actions runner (datacenter IP): Cloudflare challenges and Turnstile appear more often than for a home connection. Comparisons over time are like for like.
 
-### Change since 2026-12-22
+### Change since 2026-12-23
 
-| provider | 2026-12-22 | 2026-12-29 | change |
+| provider | 2026-12-23 | 2026-12-30 | change |
 |---|---|---|---|
-| recaptcha | 50 | 49 | -1 |
-| turnstile | 32 | 33 | +1 |
-| cloudflare-challenge | 21 | 21 | +0 |
-| cloudflare-botmgmt | 20 | 18 | -2 |
-| aws-waf-captcha | 3 | 3 | +0 |
-| hcaptcha | 3 | 3 | +0 |
+| recaptcha | 50 | 52 | +2 |
+| turnstile | 28 | 26 | -2 |
+| cloudflare-botmgmt | 17 | 20 | +3 |
+| cloudflare-challenge | 15 | 12 | -3 |
+| aws-waf-captcha | 5 | 5 | +0 |
+| hcaptcha | 4 | 4 | +0 |
 
 ## More
 

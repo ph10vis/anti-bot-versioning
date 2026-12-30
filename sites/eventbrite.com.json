@@ -25,49 +25,36 @@
     {
       "url": "https://www.eventbrite.com/signin/signup?referrer=%2Fmytickets",
       "final_url": "https://www.eventbrite.com/signin/signup?referrer=%2Fmytickets",
-      "http_status": 200,
+      "http_status": 405,
       "login_link": null,
       "providers": [
-        "recaptcha"
+        "aws-waf-captcha"
       ],
-      "recaptcha_types": [
-        "v2-configured",
-        "v3-configured"
-      ],
+      "recaptcha_types": [],
       "loader_domains": [],
       "hl": [],
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en-us"
+        "en"
       ],
-      "sitekeys": [
-        "6LehRw8fAAAAAJ8S1_MRks59_3nK7buJgoXcp3QV",
-        "6LeiycQUAAAAAPuZ16-zS80TNACRMmXd8CAT_hs9"
-      ],
+      "sitekeys": [],
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "recaptcha"
+    "aws-waf-captcha"
   ],
-  "recaptcha_types": [
-    "v2-configured",
-    "v3-configured"
-  ],
+  "recaptcha_types": [],
   "loader_domains": [],
   "hl": [],
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en",
-    "en-us"
+    "en"
   ],
-  "sitekeys": [
-    "6LehRw8fAAAAAJ8S1_MRks59_3nK7buJgoXcp3QV",
-    "6LeiycQUAAAAAPuZ16-zS80TNACRMmXd8CAT_hs9"
-  ],
+  "sitekeys": [],
   "turnstile_sitekeys": []
 }

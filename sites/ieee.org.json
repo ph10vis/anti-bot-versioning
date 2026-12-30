@@ -34,26 +34,18 @@
         "recaptcha"
       ],
       "recaptcha_types": [
-        "v2-invisible"
+        "v2-unknown"
       ],
       "loader_domains": [
         "recaptcha.net"
       ],
-      "hl": [
-        "en"
-      ],
-      "bundle_langs": [
-        "en"
-      ],
-      "releases": [
-        "HzvUlBBhftrPtgXS-eyBM8Au"
-      ],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
       "page_lang": [
         "en"
       ],
-      "sitekeys": [
-        "6LeLYc8UAAAAAKawzPWUn4BiK6fwBZ9acJIE5dlC"
-      ],
+      "sitekeys": [],
       "turnstile_sitekeys": [],
       "loaders": [
         {
@@ -63,15 +55,7 @@
           "hl": null
         }
       ],
-      "anchors": [
-        {
-          "api": "api2",
-          "sitekey": "6LeLYc8UAAAAAKawzPWUn4BiK6fwBZ9acJIE5dlC",
-          "hl": "en",
-          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
-          "size": "invisible"
-        }
-      ]
+      "anchors": []
     }
   ],
   "providers": [
@@ -79,25 +63,17 @@
     "recaptcha"
   ],
   "recaptcha_types": [
-    "v2-invisible"
+    "v2-unknown"
   ],
   "loader_domains": [
     "recaptcha.net"
   ],
-  "hl": [
-    "en"
-  ],
-  "bundle_langs": [
-    "en"
-  ],
-  "releases": [
-    "HzvUlBBhftrPtgXS-eyBM8Au"
-  ],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
   "page_lang": [
     "en"
   ],
-  "sitekeys": [
-    "6LeLYc8UAAAAAKawzPWUn4BiK6fwBZ9acJIE5dlC"
-  ],
+  "sitekeys": [],
   "turnstile_sitekeys": []
 }

@@ -6,72 +6,42 @@
     {
       "url": "https://substack.com/",
       "final_url": "https://substack.com/",
-      "http_status": 200,
-      "login_link": "https://substack.com/onboarding?flow=creator_signup",
+      "http_status": 403,
+      "login_link": null,
       "providers": [
-        "cloudflare-botmgmt",
-        "recaptcha"
+        "cloudflare-challenge",
+        "turnstile"
       ],
-      "recaptcha_types": [
-        "key-only"
-      ],
+      "recaptcha_types": [],
       "loader_domains": [],
       "hl": [],
       "bundle_langs": [],
       "releases": [],
       "page_lang": [
-        "en"
+        "en-us"
       ],
-      "sitekeys": [
-        "6LeI15YsAAAAAPXyDcvuVqipba_jEFQCjz1PFQoz"
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAADnOjc0PNeA8qVm"
       ],
-      "turnstile_sitekeys": [],
-      "loaders": [],
-      "anchors": []
-    },
-    {
-      "url": "https://substack.com/onboarding?flow=creator_signup",
-      "final_url": "https://substack.com/onboarding?flow=creator_signup",
-      "http_status": 200,
-      "login_link": "https://substack.com/account/login",
-      "providers": [
-        "cloudflare-botmgmt",
-        "recaptcha"
-      ],
-      "recaptcha_types": [
-        "key-only"
-      ],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
-      "page_lang": [
-        "en"
-      ],
-      "sitekeys": [
-        "6LeI15YsAAAAAPXyDcvuVqipba_jEFQCjz1PFQoz"
-      ],
-      "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-botmgmt",
-    "recaptcha"
+    "cloudflare-challenge",
+    "turnstile"
   ],
-  "recaptcha_types": [
-    "key-only"
-  ],
+  "recaptcha_types": [],
   "loader_domains": [],
   "hl": [],
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en"
+    "en-us"
   ],
-  "sitekeys": [
-    "6LeI15YsAAAAAPXyDcvuVqipba_jEFQCjz1PFQoz"
-  ],
-  "turnstile_sitekeys": []
+  "sitekeys": [],
+  "turnstile_sitekeys": [
+    "0x4AAAAAAADnOjc0PNeA8qVm"
+  ]
 }
