@@ -7,9 +7,31 @@
       "url": "https://stackoverflow.com/",
       "final_url": "https://stackoverflow.com/questions",
       "http_status": 403,
-      "login_link": null,
+      "login_link": "https://stackoverflow.com/users/signup?ssrc=site_switcher&returnurl=https%3a%2f%2fstackoverflow.com%2fquestions",
       "providers": [
         "cloudflare-challenge"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://stackoverflow.com/users/signup?ssrc=site_switcher&returnurl=https%3a%2f%2fstackoverflow.com%2fquestions",
+      "final_url": "https://stackoverflow.com/users/signup?ssrc=site_switcher&returnurl=https%3a%2f%2fstackoverflow.com%2fquestions",
+      "http_status": 403,
+      "login_link": null,
+      "providers": [
+        "cloudflare-challenge",
+        "turnstile"
       ],
       "recaptcha_types": [],
       "loader_domains": [],
@@ -20,13 +42,16 @@
         "en-us"
       ],
       "sitekeys": [],
-      "turnstile_sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAADnPIDROrmt1Wwj"
+      ],
       "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-challenge"
+    "cloudflare-challenge",
+    "turnstile"
   ],
   "recaptcha_types": [],
   "loader_domains": [],
@@ -34,8 +59,11 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
+    "en",
     "en-us"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": []
+  "turnstile_sitekeys": [
+    "0x4AAAAAAADnPIDROrmt1Wwj"
+  ]
 }

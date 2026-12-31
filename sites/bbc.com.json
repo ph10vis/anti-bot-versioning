@@ -24,9 +24,9 @@
     },
     {
       "url": "https://session.bbc.com/session?userOrigin=BBCS_BBC&ptrt=https%3A%2F%2Fwww.bbc.com%2F",
-      "final_url": "https://account.bbc.com/auth/identifier/signin?realm=%2F&clientId=Account&ptrt=https%3A%2F%2Fwww.bbc.com%2F&userOrigin=BBCS_BBC&purpose=free&mvtUserId=8843b45c-b568-4b05-ad4f-2a143a5cefd6&isCasso=false&action=sign-in&redirectUri=https%3A%2F%2Fsession.bbc.com%2Fsession%2Fcallback%3Frealm%3D%2F&service=IdSignInService&nonce=2JnKZRgo-qwsHxjklLSihZs8FjCC0IZ2G18g",
+      "final_url": "https://account.bbc.com/auth/identifier/signin?realm=%2F&clientId=Account&ptrt=https%3A%2F%2Fwww.bbc.com%2F&userOrigin=BBCS_BBC&purpose=free&mvtUserId=aae3c072-5b6d-4fc6-b351-2eeb4b824e62&isCasso=false&action=sign-in&redirectUri=https%3A%2F%2Fsession.bbc.com%2Fsession%2Fcallback%3Frealm%3D%2F&service=IdSignInService&nonce=l3LvDu5C-hIwrwtIQ3qLT6951dNFj55tKA5E",
       "http_status": 200,
-      "login_link": "https://session.bbc.co.uk/session/social/consent?action=sign-in&clientId=Account&context=international&identityProvider=google&isCasso=false&journeyGroupType=sign-in&mvtUserId=8843b45c-b568-4b05-ad4f-2a143a5cefd6&nonce=2JnKZRgo-qwsHxjklLSihZs8FjCC0IZ2G18g&ptrt=https%3A%2F%2Fwww.bbc.com%2F&purpose=free&realm=%2F&redirectUri=https%3A%2F%2Fsession.bbc.com%2Fsession%2Fcallback%3Frealm%3D%2F&sequenceId=1c45a52d-7e13-483d-b443-14db4c00ede0&service=IdSignInService&switchTld=1&userOrigin=BBCS_BBC",
+      "login_link": "https://session.bbc.co.uk/session/social/consent?action=sign-in&clientId=Account&context=international&identityProvider=google&isCasso=false&journeyGroupType=sign-in&mvtUserId=aae3c072-5b6d-4fc6-b351-2eeb4b824e62&nonce=l3LvDu5C-hIwrwtIQ3qLT6951dNFj55tKA5E&ptrt=https%3A%2F%2Fwww.bbc.com%2F&purpose=free&realm=%2F&redirectUri=https%3A%2F%2Fsession.bbc.com%2Fsession%2Fcallback%3Frealm%3D%2F&sequenceId=0a932f7e-e0f9-44a0-a71c-338d80c590cb&service=IdSignInService&switchTld=1&userOrigin=BBCS_BBC",
       "providers": [
         "aws-waf-captcha"
       ],

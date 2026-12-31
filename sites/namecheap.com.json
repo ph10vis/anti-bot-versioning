@@ -25,63 +25,43 @@
     {
       "url": "https://www.namecheap.com/myaccount/signup/",
       "final_url": "https://www.namecheap.com/myaccount/signup/",
-      "http_status": 200,
-      "login_link": "https://www.namecheap.com/myaccount/signup/",
+      "http_status": 403,
+      "login_link": null,
       "providers": [
-        "cloudflare-botmgmt",
-        "recaptcha"
+        "cloudflare-challenge",
+        "turnstile"
       ],
-      "recaptcha_types": [
-        "v2-unknown"
-      ],
-      "loader_domains": [
-        "google.com"
-      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
       "hl": [],
-      "bundle_langs": [
-        "en"
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
       ],
-      "releases": [
-        "HzvUlBBhftrPtgXS-eyBM8Au"
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAADnPIDROrmt1Wwj"
       ],
-      "page_lang": [],
-      "sitekeys": [
-        "6LeEbv4nAAAAAMNSifziQbbbNk0aeFQ0_NFcVRXL"
-      ],
-      "turnstile_sitekeys": [],
-      "loaders": [
-        {
-          "domain": "google.com",
-          "kind": "api",
-          "render": "explicit",
-          "hl": null
-        }
-      ],
+      "loaders": [],
       "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-botmgmt",
-    "recaptcha"
+    "cloudflare-challenge",
+    "turnstile"
   ],
-  "recaptcha_types": [
-    "v2-unknown"
-  ],
-  "loader_domains": [
-    "google.com"
-  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
   "hl": [],
-  "bundle_langs": [
-    "en"
-  ],
-  "releases": [
-    "HzvUlBBhftrPtgXS-eyBM8Au"
-  ],
+  "bundle_langs": [],
+  "releases": [],
   "page_lang": [
-    "en"
+    "en",
+    "en-us"
   ],
-  "sitekeys": [
-    "6LeEbv4nAAAAAMNSifziQbbbNk0aeFQ0_NFcVRXL"
-  ],
-  "turnstile_sitekeys": []
+  "sitekeys": [],
+  "turnstile_sitekeys": [
+    "0x4AAAAAAADnPIDROrmt1Wwj"
+  ]
 }

@@ -60,7 +60,6 @@
       "http_status": 200,
       "login_link": "https://techcrunch.com/events/techcrunch-disrupt/#h-join-the-disrupt-2027-waitlist",
       "providers": [
-        "cloudflare-botmgmt",
         "recaptcha",
         "turnstile"
       ],
@@ -108,7 +107,6 @@
     }
   ],
   "providers": [
-    "cloudflare-botmgmt",
     "recaptcha",
     "turnstile"
   ],

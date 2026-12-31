@@ -50,16 +50,16 @@ What changed between versions: UI text, CSS, class names and URLs for reCAPTCHA 
 
 ## Who uses what
 
-Survey of 104 sites on 2026-12-30 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **95** show a provider, **21** use more than one.
+Survey of 104 sites on 2026-12-31 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **94** show a provider, **29** use more than one.
 
 | provider | sites | share |
 |---|---|---|
-| recaptcha | 52 | 50% |
-| turnstile | 26 | 25% |
-| cloudflare-botmgmt | 20 | 19% |
-| cloudflare-challenge | 12 | 12% |
-| aws-waf-captcha | 5 | 5% |
-| hcaptcha | 4 | 4% |
+| recaptcha | 50 | 48% |
+| turnstile | 34 | 33% |
+| cloudflare-challenge | 20 | 19% |
+| cloudflare-botmgmt | 19 | 18% |
+| hcaptcha | 3 | 3% |
+| aws-waf-captcha | 3 | 3% |
 
 reCAPTCHA integration:
 
@@ -67,12 +67,12 @@ reCAPTCHA integration:
 |---|---|
 | enterprise-score | 18 |
 | key-only | 11 |
-| v3 | 9 |
-| v2-unknown | 6 |
-| v2-invisible | 5 |
+| v3 | 8 |
+| v2-invisible | 6 |
+| v2-configured | 4 |
 | v2-checkbox | 3 |
-| v2-configured | 3 |
-| v3-configured | 2 |
+| v3-configured | 3 |
+| v2-unknown | 3 |
 | enterprise-configured | 2 |
 | enterprise-invisible | 1 |
 | enterprise-unknown | 1 |
@@ -81,16 +81,16 @@ reCAPTCHA integration:
 
 Seen from a GitHub Actions runner (datacenter IP): Cloudflare challenges and Turnstile appear more often than for a home connection. Comparisons over time are like for like.
 
-### Change since 2026-12-23
+### Change since 2026-12-24
 
-| provider | 2026-12-23 | 2026-12-30 | change |
+| provider | 2026-12-24 | 2026-12-31 | change |
 |---|---|---|---|
-| recaptcha | 50 | 52 | +2 |
-| turnstile | 28 | 26 | -2 |
-| cloudflare-botmgmt | 17 | 20 | +3 |
-| cloudflare-challenge | 15 | 12 | -3 |
-| aws-waf-captcha | 5 | 5 | +0 |
-| hcaptcha | 4 | 4 | +0 |
+| recaptcha | 50 | 50 | +0 |
+| turnstile | 30 | 34 | +4 |
+| cloudflare-challenge | 19 | 20 | +1 |
+| cloudflare-botmgmt | 18 | 19 | +1 |
+| aws-waf-captcha | 5 | 3 | -2 |
+| hcaptcha | 3 | 3 | +0 |
 
 ## More
 
