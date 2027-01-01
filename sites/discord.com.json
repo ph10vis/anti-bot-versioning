@@ -1,7 +1,7 @@
 {
   "name": "discord.com",
   "source": "toplist",
-  "rank": 173,
+  "rank": 176,
   "pages": [
     {
       "url": "https://discord.gg/",
@@ -23,27 +23,6 @@
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
-    },
-    {
-      "url": "https://discord.com/login",
-      "final_url": "https://discord.com/login",
-      "http_status": 200,
-      "login_link": null,
-      "providers": [
-        "cloudflare-botmgmt"
-      ],
-      "recaptcha_types": [],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
-      "page_lang": [
-        "en-us"
-      ],
-      "sitekeys": [],
-      "turnstile_sitekeys": [],
-      "loaders": [],
-      "anchors": []
     }
   ],
   "providers": [
@@ -55,8 +34,7 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en",
-    "en-us"
+    "en"
   ],
   "sitekeys": [],
   "turnstile_sitekeys": []

@@ -1,0 +1,68 @@
+{
+  "name": "samsung.com",
+  "source": "toplist",
+  "rank": 126,
+  "pages": [
+    {
+      "url": "https://samsung.com/",
+      "final_url": "https://www.samsung.com/us/",
+      "http_status": 200,
+      "login_link": "https://www.samsung.com/us/support/register-product/",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "recaptcha.net"
+      ],
+      "hl": [],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LfFeqMfAAAAAPTHzfiw74_7tDqsXa2Qq4UgZnQJ"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "recaptcha.net",
+          "kind": "enterprise",
+          "render": "6LfFeqMfAAAAAPTHzfiw74_7tDqsXa2Qq4UgZnQJ",
+          "hl": null
+        }
+      ],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "enterprise-score"
+  ],
+  "loader_domains": [
+    "recaptcha.net"
+  ],
+  "hl": [],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6LfFeqMfAAAAAPTHzfiw74_7tDqsXa2Qq4UgZnQJ"
+  ],
+  "turnstile_sitekeys": []
+}

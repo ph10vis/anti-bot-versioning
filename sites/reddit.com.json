@@ -1,0 +1,99 @@
+{
+  "name": "reddit.com",
+  "source": "toplist",
+  "rank": 117,
+  "pages": [
+    {
+      "url": "https://reddit.com/",
+      "final_url": "https://www.reddit.com/",
+      "http_status": 403,
+      "login_link": "https://www.reddit.com/login/",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.reddit.com/login/",
+      "final_url": "https://www.reddit.com/login/?rdt=46194",
+      "http_status": 200,
+      "login_link": null,
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [
+        "6LcTl-spAAAAABLFkrAsJbMsEorTVzujiRWrQGRZ",
+        "6LfirrMoAAAAAHZOipvza4kpp_VtTwLNuXVwURNQ"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "enterprise",
+          "render": "6LfirrMoAAAAAHZOipvza4kpp_VtTwLNuXVwURNQ",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6LfirrMoAAAAAHZOipvza4kpp_VtTwLNuXVwURNQ",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "enterprise-score"
+  ],
+  "loader_domains": [
+    "google.com"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en-us"
+  ],
+  "sitekeys": [
+    "6LcTl-spAAAAABLFkrAsJbMsEorTVzujiRWrQGRZ",
+    "6LfirrMoAAAAAHZOipvza4kpp_VtTwLNuXVwURNQ"
+  ],
+  "turnstile_sitekeys": []
+}

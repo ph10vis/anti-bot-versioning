@@ -1,13 +1,13 @@
 {
   "name": "claude.ai",
   "source": "toplist",
-  "rank": 367,
+  "rank": 292,
   "pages": [
     {
       "url": "https://claude.ai/",
       "final_url": "https://claude.ai/login",
       "http_status": 200,
-      "login_link": "https://platform.claude.com/",
+      "login_link": "https://claude.ai/login",
       "providers": [
         "cloudflare-botmgmt",
         "hcaptcha"

@@ -1,0 +1,76 @@
+{
+  "name": "archive.ph",
+  "source": "toplist",
+  "rank": 92,
+  "pages": [
+    {
+      "url": "https://archive.ph/",
+      "final_url": "https://archive.ph/",
+      "http_status": 200,
+      "login_link": null,
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "v2-checkbox"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [],
+      "sitekeys": [
+        "6LeQbtsSAAAAAHevV56qhVr_0JhQI7N-zTPoOoWJ"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "api",
+          "render": "explicit",
+          "hl": "en"
+        }
+      ],
+      "anchors": [
+        {
+          "api": "api2",
+          "sitekey": "6LeQbtsSAAAAAHevV56qhVr_0JhQI7N-zTPoOoWJ",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "normal"
+        }
+      ]
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "v2-checkbox"
+  ],
+  "loader_domains": [
+    "google.com"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [],
+  "sitekeys": [
+    "6LeQbtsSAAAAAHevV56qhVr_0JhQI7N-zTPoOoWJ"
+  ],
+  "turnstile_sitekeys": []
+}

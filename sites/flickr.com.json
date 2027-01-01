@@ -1,7 +1,7 @@
 {
   "name": "flickr.com",
   "source": "toplist",
-  "rank": 188,
+  "rank": 192,
   "pages": [
     {
       "url": "https://flickr.com/",
@@ -25,25 +25,6 @@
       ],
       "loaders": [],
       "anchors": []
-    },
-    {
-      "url": "https://identity.flickr.com/login?",
-      "final_url": "https://identity.flickr.com/login?",
-      "http_status": 200,
-      "login_link": "https://www.flickr.com/signup",
-      "providers": [],
-      "recaptcha_types": [],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
-      "page_lang": [
-        "en-us"
-      ],
-      "sitekeys": [],
-      "turnstile_sitekeys": [],
-      "loaders": [],
-      "anchors": []
     }
   ],
   "providers": [
@@ -55,8 +36,7 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en",
-    "en-us"
+    "en"
   ],
   "sitekeys": [],
   "turnstile_sitekeys": [

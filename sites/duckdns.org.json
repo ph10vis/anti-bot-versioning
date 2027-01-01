@@ -36,25 +36,6 @@
         }
       ],
       "anchors": []
-    },
-    {
-      "url": "https://www.duckdns.org/login?generateRequest=google",
-      "final_url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S607809182%3A1798728089262942&client_id=823755658075-ltk9rj8k8kl8nn6dcsfg69bn20h5jho9.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Fwww.duckdns.org%2Flogin-google&response_type=code&scope=email&service=lso&state=google%7C1798728089216%7C464236632b3ad62f0b72c06735d14bc399eb94a7c987ba55.75707f0a68f9665c7dc95b182227902316b474eeeb58956da0d796759373a281&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fv3%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOiDPndFIc5MocClQjG6dGPEYqG8rcyxT40qAydoREswci7N96YpuSkh859iM8JkWnTvZdF45qFxE9oRkzT8J9tigNcomNW3OptRyiKxYJ9mIb8JK5gUdEKzc32FZGrp8H1fa4mRAl8kECi8T8fab30TDdQOt5eS-zr0otuFb-5mx7iOKlM4Gz-26vRPsxPeSQFGU3tEcelp1wkaTJ0O0AkCl1c0l1NhipC_M9nQcpAmFrQTkhh6HQjUz5i5Rp8I569zNb3fz7TpWGobcaI-bMf5cTSt4J3UgaooYtwSGRixSXl-Cml_ANKmAoquWs8sSrsgFY8YB8FBvtkpbep2reAYEw4fU2eQ5CcyIpL_6J7jFpf6zyCTD71qhCXzgdOPSL-QSH8EmEcIp0tiQy6SSCk_8_AHXZuRWM_ctRo2wBymSpOsY2bjnU-jeTPNLCM0kcrGSss-lEfsug4upfLQApVpvEHgg%26flowName%3DGeneralOAuthFlow%26as%3DS607809182%253A1798728089262942%26client_id%3D823755658075-ltk9rj8k8kl8nn6dcsfg69bn20h5jho9.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fv3%252Fconsent%23&app_domain=https%3A%2F%2Fwww.duckdns.org&rart=ANgoxcelma0jiAGwF4OUsnhoecbVLaajNSARqmG0DchIf3klhFG6hbCM9e9duBeg42q8cOj3v0A_7HVWBWJg0KPHQFlQ9-2zH39-kWI758BIIENtbqYEPCY",
-      "http_status": 200,
-      "login_link": null,
-      "providers": [],
-      "recaptcha_types": [],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
-      "page_lang": [
-        "en-us"
-      ],
-      "sitekeys": [],
-      "turnstile_sitekeys": [],
-      "loaders": [],
-      "anchors": []
     }
   ],
   "providers": [
@@ -73,9 +54,7 @@
   "releases": [
     "HzvUlBBhftrPtgXS-eyBM8Au"
   ],
-  "page_lang": [
-    "en-us"
-  ],
+  "page_lang": [],
   "sitekeys": [],
   "turnstile_sitekeys": []
 }

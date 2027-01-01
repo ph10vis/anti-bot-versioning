@@ -1,7 +1,7 @@
 {
   "name": "cpanel.net",
   "source": "toplist",
-  "rank": 267,
+  "rank": 269,
   "pages": [
     {
       "url": "https://cpanel.net/",
@@ -23,34 +23,10 @@
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
-    },
-    {
-      "url": "https://store.cpanel.net/clientarea.php",
-      "final_url": "https://login.webpros.com/auth/login?flow=8ef6edb6-79cd-4daa-8bf2-13a002a87b13",
-      "http_status": 200,
-      "login_link": "https://login.webpros.com/self-service/registration/browser?return_to=https%3A%2F%2Flogin.webpros.com%2Fauth%2Fpost-login%3Flogin_challenge%3D53vCWeiKBj856UzKzzm6_hNtVxwRZTfGXE8vmRtvWJsJtX4TrLzs4Ell_lOlFpC_vpiRohODEWUJ4nVek95TEbqFSvtSoCDsy6fbMX4rzHkHNEGZXLikh6DD6sYjyvSr8kHe3cabJgs6zPawdWBWmPJpbiUo59R2CuZPsXSu1V45fsFoYrGbMQyiLYrHIwEJ3AzoWiLnBchdfYqBLrHyTxfRZeEjhos3SR6mfNPjXjdP5wegbDU0sMwtBf7m3-AgZRjCBAz2ptTysEph_vHI5F66mgRFJyKdFYhW6CSntibxZbE3I2_mpq0jVHrOilYxb33eTGDSJAgOETcG6pCWQQR_zPCbAq93JuxjT_pODAnUiHQ-WuuendTUMRvIkIuMO5HkS9FnauvZ14j4DdpYk9Hu4Y-TbQIoYcL9CDRkBZkP2nyK7YW06SMXgvma9bj0nXcTjK8CW5ouXbjb5rqQOnFCQNZKH9lJACyE9nOlzkpMrzN8UsH_qLBdWdKxOGxXhYbNcHUfg7UtFWrVb_kljj10lSmpWES0jqdoPbyIwfCom0V4IHneVyprR_OCzBjo7uQzPEwgoWSk_PW_cKNY_KDc2BIFo6buD8JCEXMzJqYtCuTtpf4lmwrkj3ghLFYtbp6BwRrIU7fBb_DVHlOkescg50Y_fXLEWmi0Nu_ZuSVa8kyph7MbIukA4bq5G1CJhlH3azNiMwY-3Gvrr94NZqIAqMhg-3nJqTNpZfzqN_BkkMSjw6-oO3GcrNq9Ia26Wptt3r8z79WftaKgUPgzYSgEq8Z97RuAhY9X6LiAoNTizG_yQ-oolzZxBMNyfZ5_VNI1u13LfBCuXxEuJgRYJb_gUlWBbNUI8Hj4XWB_J2Lo_ytbyf_2nDpHiezMp6Z1Oukvh8oHDBL9wAkpWHbYDo3O86nxk30VrJX_TUHjsLUM392ZFD8f-g6CBAg3QcaIsy34rZEGEn5KibfeZdV2LBSUhpi9kCx9mwndXY3WbDg6vGJKHrYCSrPAqjBB-fJcn0Ifp_Lu5cAnZ1AqVUKT0NgRR7qqCKV78F92Ioly6BFt42SNDZPD8ZPhszMDFvJSLmkKChDJaMJI3OTLXprDH1pZD78pRSQgkHH5ejcYIa0DErHSaq6v_SgOhKB_jHSLbvQqKiyZIzjPfTBpn9EUFCpJBRwFs2knzGoXqJEMuzeyVhJjowxLO5IB3_HI7CIpcWe1gaHjFU9DvHcTF5hntT2Nshd6x69AtQL1vlYlospd6KZflbdVUh9qRa16k1R4uFzK0CXdqAY-jugWCSOXMowABLuYP18S44U%253D%26client_id%3DcRlVBEHN2zAAbtfyVpKzVC1MdXTP2MKS%26branding%3Dcpanel%26redirect_uri%3Dhttps%253A%252F%252Fid.cpanel.net%252F%253Fopenidconnectcallback%253D1",
-      "providers": [
-        "turnstile"
-      ],
-      "recaptcha_types": [],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
-      "page_lang": [
-        "en"
-      ],
-      "sitekeys": [],
-      "turnstile_sitekeys": [
-        "0x4AAAAAAFiLiAohaauI3IXi"
-      ],
-      "loaders": [],
-      "anchors": []
     }
   ],
   "providers": [
-    "cloudflare-botmgmt",
-    "turnstile"
+    "cloudflare-botmgmt"
   ],
   "recaptcha_types": [],
   "loader_domains": [],
@@ -58,11 +34,8 @@
   "bundle_langs": [],
   "releases": [],
   "page_lang": [
-    "en",
     "en-us"
   ],
   "sitekeys": [],
-  "turnstile_sitekeys": [
-    "0x4AAAAAAFiLiAohaauI3IXi"
-  ]
+  "turnstile_sitekeys": []
 }

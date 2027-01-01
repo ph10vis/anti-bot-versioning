@@ -50,47 +50,49 @@ What changed between versions: UI text, CSS, class names and URLs for reCAPTCHA 
 
 ## Who uses what
 
-Survey of 104 sites on 2026-12-31 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **94** show a provider, **29** use more than one.
+Survey of 104 sites on 2027-01-01 (the top Tranco sites with a CAPTCHA/bot provider, plus a few hand-picked ones): **104** show a provider, **19** use more than one.
 
 | provider | sites | share |
 |---|---|---|
-| recaptcha | 50 | 48% |
-| turnstile | 34 | 33% |
-| cloudflare-challenge | 20 | 19% |
-| cloudflare-botmgmt | 19 | 18% |
-| hcaptcha | 3 | 3% |
-| aws-waf-captcha | 3 | 3% |
+| recaptcha | 58 | 56% |
+| cloudflare-botmgmt | 22 | 21% |
+| turnstile | 21 | 20% |
+| cloudflare-challenge | 10 | 10% |
+| hcaptcha | 5 | 5% |
+| aws-waf-captcha | 5 | 5% |
+| arkose | 1 | 1% |
+| geetest | 1 | 1% |
 
 reCAPTCHA integration:
 
 | type | sites |
 |---|---|
-| enterprise-score | 18 |
-| key-only | 11 |
-| v3 | 8 |
-| v2-invisible | 6 |
-| v2-configured | 4 |
-| v2-checkbox | 3 |
+| enterprise-score | 19 |
+| key-only | 12 |
+| v3 | 10 |
+| v2-unknown | 5 |
+| v2-invisible | 5 |
+| v2-checkbox | 4 |
 | v3-configured | 3 |
-| v2-unknown | 3 |
-| enterprise-configured | 2 |
 | enterprise-invisible | 1 |
-| enterprise-unknown | 1 |
+| v2-configured | 1 |
 
 `*-configured` / `key-only`: the key is in the page config but reCAPTCHA loads only on a later action (e.g. YouTube's `RECAPTCHA_V3_SITEKEY`).
 
 Seen from a GitHub Actions runner (datacenter IP): Cloudflare challenges and Turnstile appear more often than for a home connection. Comparisons over time are like for like.
 
-### Change since 2026-12-24
+### Change since 2026-12-25
 
-| provider | 2026-12-24 | 2026-12-31 | change |
+| provider | 2026-12-25 | 2027-01-01 | change |
 |---|---|---|---|
-| recaptcha | 50 | 50 | +0 |
-| turnstile | 30 | 34 | +4 |
-| cloudflare-challenge | 19 | 20 | +1 |
-| cloudflare-botmgmt | 18 | 19 | +1 |
-| hcaptcha | 3 | 3 | +0 |
-| aws-waf-captcha | 5 | 3 | -2 |
+| recaptcha | 50 | 58 | +8 |
+| cloudflare-botmgmt | 20 | 22 | +2 |
+| turnstile | 30 | 21 | -9 |
+| cloudflare-challenge | 17 | 10 | -7 |
+| hcaptcha | 3 | 5 | +2 |
+| aws-waf-captcha | 5 | 5 | +0 |
+| geetest | 0 | 1 | +1 |
+| arkose | 0 | 1 | +1 |
 
 ## More
 

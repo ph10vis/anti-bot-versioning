@@ -1,0 +1,97 @@
+{
+  "name": "pushy.me",
+  "source": "toplist",
+  "rank": 83,
+  "pages": [
+    {
+      "url": "https://pushy.io/",
+      "final_url": "https://pushy.me/",
+      "http_status": 200,
+      "login_link": "https://dashboard.pushy.me/register",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://dashboard.pushy.me/register",
+      "final_url": "https://dashboard.pushy.me/register",
+      "http_status": 200,
+      "login_link": "https://dashboard.pushy.me/login",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "v3"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [],
+      "sitekeys": [
+        "6Lc4XPsUAAAAADRxj0xI3aXoOgLmwfkT9FjG5JuM"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "api",
+          "render": "6Lc4XPsUAAAAADRxj0xI3aXoOgLmwfkT9FjG5JuM",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "api2",
+          "sitekey": "6Lc4XPsUAAAAADRxj0xI3aXoOgLmwfkT9FjG5JuM",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "v3"
+  ],
+  "loader_domains": [
+    "google.com"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6Lc4XPsUAAAAADRxj0xI3aXoOgLmwfkT9FjG5JuM"
+  ],
+  "turnstile_sitekeys": []
+}

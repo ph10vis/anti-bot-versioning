@@ -1,0 +1,41 @@
+{
+  "name": "imdb.com",
+  "source": "toplist",
+  "rank": 276,
+  "pages": [
+    {
+      "url": "https://imdb.com/",
+      "final_url": "https://www.imdb.com/",
+      "http_status": 202,
+      "login_link": null,
+      "providers": [
+        "aws-waf-captcha"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "aws-waf-captcha"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": []
+}

@@ -1,0 +1,68 @@
+{
+  "name": "intel.com",
+  "source": "toplist",
+  "rank": 460,
+  "pages": [
+    {
+      "url": "https://intel.com/",
+      "final_url": "https://www.intel.com/content/www/us/en/homepage.html",
+      "http_status": 200,
+      "login_link": "https://designintools.intel.com/",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://designintools.intel.com/",
+      "final_url": "https://designintools.intel.com/designinstore",
+      "http_status": 200,
+      "login_link": "https://designintools.intel.com/",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "key-only"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6Lfd-34iAAAAAO67of_PT9C-N07EJ9czwdXhM-cD"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "key-only"
+  ],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6Lfd-34iAAAAAO67of_PT9C-N07EJ9czwdXhM-cD"
+  ],
+  "turnstile_sitekeys": []
+}

@@ -1,7 +1,7 @@
 {
   "name": "google.com",
   "source": "toplist",
-  "rank": 242,
+  "rank": 260,
   "pages": [
     {
       "url": "https://adtrafficquality.google/",
@@ -25,25 +25,6 @@
         "6LcN-4saAAAAAGOz10SCh-KHThAjGiUum6B9HVft",
         "6LdZHQYTAAAAAFnofYfPjNlXpxWAqTwfLh9d0zL2"
       ],
-      "turnstile_sitekeys": [],
-      "loaders": [],
-      "anchors": []
-    },
-    {
-      "url": "https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=http://support.google.com/google-ads/answer/11182074&ec=GAZAdQ",
-      "final_url": "https://accounts.google.com/v3/signin/identifier?continue=http://support.google.com/google-ads/answer/11182074&ec=GAZAdQ&hl=en&passive=true&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S506875357:1798728147158071",
-      "http_status": 200,
-      "login_link": null,
-      "providers": [],
-      "recaptcha_types": [],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
-      "page_lang": [
-        "en"
-      ],
-      "sitekeys": [],
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []

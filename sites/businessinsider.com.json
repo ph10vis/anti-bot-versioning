@@ -1,7 +1,7 @@
 {
   "name": "businessinsider.com",
   "source": "toplist",
-  "rank": 499,
+  "rank": 497,
   "pages": [
     {
       "url": "https://businessinsider.com/",
@@ -10,32 +10,6 @@
       "login_link": "https://www.businessinsider.com/subscription/newsletter/davos-diary",
       "providers": [
         "cloudflare-botmgmt",
-        "recaptcha"
-      ],
-      "recaptcha_types": [
-        "v2-configured"
-      ],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
-      "page_lang": [
-        "en-us"
-      ],
-      "sitekeys": [
-        "6Lc5iUgsAAAAAPaIcXMjQlar-GK4WzJosBbXBYEg",
-        "6LdHl0gsAAAAAKXDSMH6DhMI8WvGWknEdYOiRmki"
-      ],
-      "turnstile_sitekeys": [],
-      "loaders": [],
-      "anchors": []
-    },
-    {
-      "url": "https://www.businessinsider.com/subscription/newsletter/davos-diary",
-      "final_url": "https://www.businessinsider.com/subscription/newsletter/davos-diary",
-      "http_status": 200,
-      "login_link": null,
-      "providers": [
         "recaptcha"
       ],
       "recaptcha_types": [

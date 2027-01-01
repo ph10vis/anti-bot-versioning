@@ -1,0 +1,41 @@
+{
+  "name": "checkpoint.com",
+  "source": "toplist",
+  "rank": 373,
+  "pages": [
+    {
+      "url": "https://checkpoint.com/",
+      "final_url": "https://www.checkpoint.com/",
+      "http_status": 200,
+      "login_link": "https://partner-signup.checkpoint.com/",
+      "providers": [
+        "aws-waf-captcha"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "aws-waf-captcha"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en-us"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": []
+}

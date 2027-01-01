@@ -1,13 +1,13 @@
 {
   "name": "zoom.com",
   "source": "toplist",
-  "rank": 57,
+  "rank": 64,
   "pages": [
     {
       "url": "https://zoom.us/",
       "final_url": "https://www.zoom.com/",
       "http_status": 200,
-      "login_link": "https://zoom.us/signin?ampDeviceId=d658ffcf-e929-438c-954c-46303d99d6cc&ampSessionId=1798728085180&ampDeviceId=d658ffcf-e929-438c-954c-46303d99d6cc&ampSessionId=1798728085180",
+      "login_link": "https://zoom.us/signin?ampDeviceId=e881ecc2-0457-41bf-b63a-07508255dcf7&ampSessionId=1798816022538&ampDeviceId=e881ecc2-0457-41bf-b63a-07508255dcf7&ampSessionId=1798816022538",
       "providers": [
         "cloudflare-botmgmt"
       ],

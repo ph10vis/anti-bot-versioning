@@ -1,0 +1,100 @@
+{
+  "name": "grammarly.com",
+  "source": "toplist",
+  "rank": 341,
+  "pages": [
+    {
+      "url": "https://grammarly.com/",
+      "final_url": "https://www.grammarly.com/",
+      "http_status": 200,
+      "login_link": "https://www.grammarly.com/signin",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.grammarly.com/signin",
+      "final_url": "https://www.grammarly.com/signin",
+      "http_status": 200,
+      "login_link": "https://www.grammarly.com/signup",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LdSYv0UAAAAAF5PhF0Z1rK7QiupkyRBy1ebiFc4"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "enterprise",
+          "render": "6LdSYv0UAAAAAF5PhF0Z1rK7QiupkyRBy1ebiFc4",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6LdSYv0UAAAAAF5PhF0Z1rK7QiupkyRBy1ebiFc4",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "enterprise-score"
+  ],
+  "loader_domains": [
+    "google.com"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en",
+    "en-us"
+  ],
+  "sitekeys": [
+    "6LdSYv0UAAAAAF5PhF0Z1rK7QiupkyRBy1ebiFc4"
+  ],
+  "turnstile_sitekeys": []
+}

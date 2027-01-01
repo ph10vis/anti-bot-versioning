@@ -1,0 +1,41 @@
+{
+  "name": "yahoo.com",
+  "source": "toplist",
+  "rank": 71,
+  "pages": [
+    {
+      "url": "https://yahoo.com/",
+      "final_url": "https://www.yahoo.com/",
+      "http_status": 200,
+      "login_link": "https://login.yahoo.com/?.lang=en-US&src=frontpage&done=https%3A%2F%2Fwww.yahoo.com%2F&intl=us",
+      "providers": [
+        "cloudflare-botmgmt"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "cloudflare-botmgmt"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en-us"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": []
+}

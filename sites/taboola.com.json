@@ -1,7 +1,7 @@
 {
   "name": "taboola.com",
   "source": "toplist",
-  "rank": 456,
+  "rank": 506,
   "pages": [
     {
       "url": "https://taboola.com/",
@@ -50,62 +50,13 @@
           "size": "invisible"
         }
       ]
-    },
-    {
-      "url": "https://authentication.taboola.com/authentication/login?",
-      "final_url": "https://authentication.taboola.com/authentication/login?",
-      "http_status": 200,
-      "login_link": "https://accounts.google.com/o/oauth2/v2/auth?scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&response_type=code&redirect_uri=https%3A%2F%2Fauthentication.taboola.com%2Fauthentication%2Fgoogle-sign-in&client_id=537348096083-gglpmqj6d0qdbseflp1pcr6uns0fr1rh.apps.googleusercontent.com&state=prompt%3Dlogin%26key%3D51eac15b-e4a9-4016-8091-7c89f031b5a7",
-      "providers": [
-        "recaptcha"
-      ],
-      "recaptcha_types": [
-        "v3"
-      ],
-      "loader_domains": [
-        "google.com"
-      ],
-      "hl": [
-        "en"
-      ],
-      "bundle_langs": [
-        "en"
-      ],
-      "releases": [
-        "HzvUlBBhftrPtgXS-eyBM8Au"
-      ],
-      "page_lang": [
-        "en"
-      ],
-      "sitekeys": [
-        "6Ldbz08uAAAAAL_8dnVyz0RWqussq0W0asmc-IFP"
-      ],
-      "turnstile_sitekeys": [],
-      "loaders": [
-        {
-          "domain": "google.com",
-          "kind": "api",
-          "render": "6Ldbz08uAAAAAL_8dnVyz0RWqussq0W0asmc-IFP",
-          "hl": null
-        }
-      ],
-      "anchors": [
-        {
-          "api": "api2",
-          "sitekey": "6Ldbz08uAAAAAL_8dnVyz0RWqussq0W0asmc-IFP",
-          "hl": "en",
-          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
-          "size": "invisible"
-        }
-      ]
     }
   ],
   "providers": [
     "recaptcha"
   ],
   "recaptcha_types": [
-    "enterprise-score",
-    "v3"
+    "enterprise-score"
   ],
   "loader_domains": [
     "google.com"
@@ -120,11 +71,9 @@
     "HzvUlBBhftrPtgXS-eyBM8Au"
   ],
   "page_lang": [
-    "en",
     "en-us"
   ],
   "sitekeys": [
-    "6Ldbz08uAAAAAL_8dnVyz0RWqussq0W0asmc-IFP",
     "6Lev-FIsAAAAAIoy4c3lJZgzE_ELU4rtD04ozPfr"
   ],
   "turnstile_sitekeys": []

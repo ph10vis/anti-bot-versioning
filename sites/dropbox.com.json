@@ -1,0 +1,89 @@
+{
+  "name": "dropbox.com",
+  "source": "toplist",
+  "rank": 140,
+  "pages": [
+    {
+      "url": "https://dropbox.com/",
+      "final_url": "https://www.dropbox.com/",
+      "http_status": 200,
+      "login_link": "https://www.dropbox.com/register",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.dropbox.com/register",
+      "final_url": "https://www.dropbox.com/register",
+      "http_status": 200,
+      "login_link": "https://app.reclaim.ai/signup?utm_medium=referral&utm_source=dbx-footer-referral&utm_campaign=dbx-footer-signup&utm_term=dbx-footer",
+      "providers": [
+        "arkose",
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "v2-unknown"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "api",
+          "render": "explicit",
+          "hl": "en"
+        }
+      ],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "arkose",
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "v2-unknown"
+  ],
+  "loader_domains": [
+    "google.com"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": []
+}

@@ -1,0 +1,47 @@
+{
+  "name": "sourceforge.net",
+  "source": "toplist",
+  "rank": 255,
+  "pages": [
+    {
+      "url": "https://sourceforge.net/",
+      "final_url": "https://sourceforge.net/",
+      "http_status": 403,
+      "login_link": null,
+      "providers": [
+        "cloudflare-challenge",
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en-us"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAAAAjq6WYeRDKmebM"
+      ],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "cloudflare-challenge",
+    "turnstile"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en-us"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": [
+    "0x4AAAAAAAAjq6WYeRDKmebM"
+  ]
+}

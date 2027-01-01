@@ -1,0 +1,49 @@
+{
+  "name": "nbcnews.com",
+  "source": "toplist",
+  "rank": 577,
+  "pages": [
+    {
+      "url": "https://nbcnews.com/",
+      "final_url": "https://www.nbcnews.com/",
+      "http_status": 200,
+      "login_link": "https://www.nbcnews.com/pop-culture/books/25-books-nbc-news-staffers-couldnt-stop-talking-year-rcna612819",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "v3-configured"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6Le4eEouAAAAAC6DsgGYC9kmHwYut2WDpHBA_P-q"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "v3-configured"
+  ],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6Le4eEouAAAAAC6DsgGYC9kmHwYut2WDpHBA_P-q"
+  ],
+  "turnstile_sitekeys": []
+}

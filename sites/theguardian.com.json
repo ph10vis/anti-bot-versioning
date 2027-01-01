@@ -1,7 +1,7 @@
 {
   "name": "theguardian.com",
   "source": "toplist",
-  "rank": 200,
+  "rank": 204,
   "pages": [
     {
       "url": "https://theguardian.com/",
@@ -27,80 +27,22 @@
       "turnstile_sitekeys": [],
       "loaders": [],
       "anchors": []
-    },
-    {
-      "url": "https://profile.theguardian.com/signin?INTCMP=DOTCOM_NEWHEADER_SIGNIN&ABCMP=ab-sign-in&componentEventParams=componentType%3Didentityauthentication%26componentId%3Dguardian_signin_header",
-      "final_url": "https://profile.theguardian.com/signin?INTCMP=DOTCOM_NEWHEADER_SIGNIN&ABCMP=ab-sign-in&componentEventParams=componentType%3Didentityauthentication%26componentId%3Dguardian_signin_header",
-      "http_status": 200,
-      "login_link": "https://profile.theguardian.com/signin/google?componentEventParams=componentType%3Didentityauthentication%26componentId%3Dguardian_signin_header&returnUrl=https%3A%2F%2Ftheguardian.com",
-      "providers": [
-        "recaptcha"
-      ],
-      "recaptcha_types": [
-        "v2-invisible"
-      ],
-      "loader_domains": [
-        "google.com"
-      ],
-      "hl": [
-        "en"
-      ],
-      "bundle_langs": [
-        "en"
-      ],
-      "releases": [
-        "HzvUlBBhftrPtgXS-eyBM8Au"
-      ],
-      "page_lang": [
-        "en"
-      ],
-      "sitekeys": [
-        "6LdWnfoUAAAAAKAE3PTWGLw8m_lV4PFqm2pft3DQ"
-      ],
-      "turnstile_sitekeys": [],
-      "loaders": [
-        {
-          "domain": "google.com",
-          "kind": "api",
-          "render": "explicit",
-          "hl": null
-        }
-      ],
-      "anchors": [
-        {
-          "api": "api2",
-          "sitekey": "6LdWnfoUAAAAAKAE3PTWGLw8m_lV4PFqm2pft3DQ",
-          "hl": "en",
-          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
-          "size": "invisible"
-        }
-      ]
     }
   ],
   "providers": [
     "recaptcha"
   ],
   "recaptcha_types": [
-    "key-only",
-    "v2-invisible"
+    "key-only"
   ],
-  "loader_domains": [
-    "google.com"
-  ],
-  "hl": [
-    "en"
-  ],
-  "bundle_langs": [
-    "en"
-  ],
-  "releases": [
-    "HzvUlBBhftrPtgXS-eyBM8Au"
-  ],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
   "page_lang": [
     "en"
   ],
   "sitekeys": [
-    "6LdWnfoUAAAAAKAE3PTWGLw8m_lV4PFqm2pft3DQ",
     "6Le7mFsrAAAAAD07aRCTHZe9u0EfvOiNe8Y0DMMV"
   ],
   "turnstile_sitekeys": []

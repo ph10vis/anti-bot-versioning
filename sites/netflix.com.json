@@ -1,7 +1,7 @@
 {
   "name": "netflix.com",
   "source": "toplist",
-  "rank": 39,
+  "rank": 35,
   "pages": [
     {
       "url": "https://netflix.com/",
@@ -50,54 +50,6 @@
           "size": "invisible"
         }
       ]
-    },
-    {
-      "url": "https://www.netflix.com/login",
-      "final_url": "https://www.netflix.com/login?serverState=BgiBxevcAxLgAQBjO4DWM5VFtH8FjEKXlhIerijOYNqwtPc8pZ2X03JO9kUhtJnQdC7IjU0OtGuqyUBZN66FJI3dKJvLlEQJzZc9AembL2pZv%2BD22cV%2Bo3Htvnf3DOvQKo5LtNZ5s9b0ogN2DXpc5R%2BXKg5JsjxAcnUEi05dmkEqoXr85SKuS9lpy7LzD3sqxgNROAwyKcz87FJ%2Ba36MJBLlHehLtrUoATzPDpu4%2BIBpA59pNpDvId2bhW%2BD4LUJcBiZefnvGLGOuycmVXcyshPkfjNLeM0rj9w%2BxLN6U7Db9zcGlcjrYCvNGAYiDgoMgp1OeXwTOtDk0NiF",
-      "http_status": 200,
-      "login_link": null,
-      "providers": [
-        "recaptcha"
-      ],
-      "recaptcha_types": [
-        "enterprise-score"
-      ],
-      "loader_domains": [
-        "google.com"
-      ],
-      "hl": [
-        "en"
-      ],
-      "bundle_langs": [
-        "en"
-      ],
-      "releases": [
-        "HzvUlBBhftrPtgXS-eyBM8Au"
-      ],
-      "page_lang": [
-        "en"
-      ],
-      "sitekeys": [
-        "6Lf8hrcUAAAAAIpQAFW2VFjtiYnThOjZOA5xvLyR"
-      ],
-      "turnstile_sitekeys": [],
-      "loaders": [
-        {
-          "domain": "google.com",
-          "kind": "enterprise",
-          "render": "6Lf8hrcUAAAAAIpQAFW2VFjtiYnThOjZOA5xvLyR",
-          "hl": null
-        }
-      ],
-      "anchors": [
-        {
-          "api": "enterprise",
-          "sitekey": "6Lf8hrcUAAAAAIpQAFW2VFjtiYnThOjZOA5xvLyR",
-          "hl": "en",
-          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
-          "size": "invisible"
-        }
-      ]
     }
   ],
   "providers": [
@@ -122,8 +74,7 @@
     "en"
   ],
   "sitekeys": [
-    "6LdqW_EqAAAAAO87Fb_kcZfNzs0IqJRcKiJDYpUv",
-    "6Lf8hrcUAAAAAIpQAFW2VFjtiYnThOjZOA5xvLyR"
+    "6LdqW_EqAAAAAO87Fb_kcZfNzs0IqJRcKiJDYpUv"
   ],
   "turnstile_sitekeys": []
 }

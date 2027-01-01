@@ -1,0 +1,51 @@
+{
+  "name": "shein.com",
+  "source": "toplist",
+  "rank": 604,
+  "pages": [
+    {
+      "url": "https://shein.com/",
+      "final_url": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us",
+      "http_status": 200,
+      "login_link": "https://us.shein.com/user/auth/login?direction=nav",
+      "providers": [
+        "cloudflare-botmgmt",
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "key-only"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6LcoBR4UAAAAAIi5xU3U_q37C3nFaSckeMaT-P5j"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "cloudflare-botmgmt",
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "key-only"
+  ],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6LcoBR4UAAAAAIi5xU3U_q37C3nFaSckeMaT-P5j"
+  ],
+  "turnstile_sitekeys": []
+}

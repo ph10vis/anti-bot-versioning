@@ -1,20 +1,49 @@
 {
   "name": "nic.ru",
   "source": "toplist",
-  "rank": 155,
+  "rank": 157,
   "pages": [
     {
       "url": "https://nic.ru/",
-      "error": "Page.goto: Timeout 45000ms exceeded."
+      "final_url": "https://www.nic.ru/",
+      "http_status": 200,
+      "login_link": "https://www.nic.ru/auth/login/",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "key-only"
+      ],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "ru"
+      ],
+      "sitekeys": [
+        "6Le1GrsUAAAAAMxyBfgVDylwHQifqAqkZ_UKLtnE"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
     }
   ],
-  "providers": [],
-  "recaptcha_types": [],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "key-only"
+  ],
   "loader_domains": [],
   "hl": [],
   "bundle_langs": [],
   "releases": [],
-  "page_lang": [],
-  "sitekeys": [],
+  "page_lang": [
+    "ru"
+  ],
+  "sitekeys": [
+    "6Le1GrsUAAAAAMxyBfgVDylwHQifqAqkZ_UKLtnE"
+  ],
   "turnstile_sitekeys": []
 }

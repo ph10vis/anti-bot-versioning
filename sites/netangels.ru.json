@@ -1,7 +1,7 @@
 {
   "name": "netangels.ru",
   "source": "toplist",
-  "rank": 542,
+  "rank": 538,
   "pages": [
     {
       "url": "https://netangels.ru/",
@@ -50,65 +50,22 @@
           "size": "invisible"
         }
       ]
-    },
-    {
-      "url": "https://www.netangels.ru/register/",
-      "final_url": "https://www.netangels.ru/register/",
-      "http_status": 200,
-      "login_link": null,
-      "providers": [
-        "recaptcha"
-      ],
-      "recaptcha_types": [
-        "v2-unknown"
-      ],
-      "loader_domains": [
-        "google.com"
-      ],
-      "hl": [
-        "ru"
-      ],
-      "bundle_langs": [
-        "ru"
-      ],
-      "releases": [
-        "HzvUlBBhftrPtgXS-eyBM8Au"
-      ],
-      "page_lang": [
-        "ru"
-      ],
-      "sitekeys": [
-        "6LcEZSIeAAAAAEYuROuee_habCSUXASIYmL6hvDw"
-      ],
-      "turnstile_sitekeys": [],
-      "loaders": [
-        {
-          "domain": "google.com",
-          "kind": "api",
-          "render": null,
-          "hl": "ru"
-        }
-      ],
-      "anchors": []
     }
   ],
   "providers": [
     "recaptcha"
   ],
   "recaptcha_types": [
-    "v2-invisible",
-    "v2-unknown"
+    "v2-invisible"
   ],
   "loader_domains": [
     "google.com"
   ],
   "hl": [
-    "en",
-    "ru"
+    "en"
   ],
   "bundle_langs": [
-    "en",
-    "ru"
+    "en"
   ],
   "releases": [
     "HzvUlBBhftrPtgXS-eyBM8Au"

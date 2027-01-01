@@ -1,0 +1,99 @@
+{
+  "name": "dynatrace.com",
+  "source": "toplist",
+  "rank": 348,
+  "pages": [
+    {
+      "url": "https://dynatrace.com/",
+      "final_url": "https://www.dynatrace.com/",
+      "http_status": 200,
+      "login_link": "https://www.dynatrace.com/signup/",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.dynatrace.com/signup/",
+      "final_url": "https://www.dynatrace.com/signup/",
+      "http_status": 200,
+      "login_link": "https://www.dynatrace.com/signup/playground/",
+      "providers": [
+        "recaptcha"
+      ],
+      "recaptcha_types": [
+        "enterprise-score"
+      ],
+      "loader_domains": [
+        "google.com"
+      ],
+      "hl": [
+        "en"
+      ],
+      "bundle_langs": [
+        "en"
+      ],
+      "releases": [
+        "HzvUlBBhftrPtgXS-eyBM8Au"
+      ],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [
+        "6Le3y4oUAAAAABdW9FESoOszQlApEDiyyOOqfZGA"
+      ],
+      "turnstile_sitekeys": [],
+      "loaders": [
+        {
+          "domain": "google.com",
+          "kind": "enterprise",
+          "render": "6Le3y4oUAAAAABdW9FESoOszQlApEDiyyOOqfZGA",
+          "hl": null
+        }
+      ],
+      "anchors": [
+        {
+          "api": "enterprise",
+          "sitekey": "6Le3y4oUAAAAABdW9FESoOszQlApEDiyyOOqfZGA",
+          "hl": "en",
+          "release": "HzvUlBBhftrPtgXS-eyBM8Au",
+          "size": "invisible"
+        }
+      ]
+    }
+  ],
+  "providers": [
+    "recaptcha"
+  ],
+  "recaptcha_types": [
+    "enterprise-score"
+  ],
+  "loader_domains": [
+    "google.com"
+  ],
+  "hl": [
+    "en"
+  ],
+  "bundle_langs": [
+    "en"
+  ],
+  "releases": [
+    "HzvUlBBhftrPtgXS-eyBM8Au"
+  ],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [
+    "6Le3y4oUAAAAABdW9FESoOszQlApEDiyyOOqfZGA"
+  ],
+  "turnstile_sitekeys": []
+}

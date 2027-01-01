@@ -1,7 +1,7 @@
 {
   "name": "hugedomains.com",
   "source": "toplist",
-  "rank": 691,
+  "rank": 507,
   "pages": [
     {
       "url": "https://hugedomains.com/",
@@ -51,37 +51,11 @@
           "size": "invisible"
         }
       ]
-    },
-    {
-      "url": "https://www.hugedomains.com/payment-plan-login.cfm",
-      "final_url": "https://www.hugedomains.com/payment-plan-login.cfm",
-      "http_status": 403,
-      "login_link": null,
-      "providers": [
-        "cloudflare-challenge",
-        "turnstile"
-      ],
-      "recaptcha_types": [],
-      "loader_domains": [],
-      "hl": [],
-      "bundle_langs": [],
-      "releases": [],
-      "page_lang": [
-        "en-us"
-      ],
-      "sitekeys": [],
-      "turnstile_sitekeys": [
-        "0x4AAAAAAADnPIDROrmt1Wwj"
-      ],
-      "loaders": [],
-      "anchors": []
     }
   ],
   "providers": [
     "cloudflare-botmgmt",
-    "cloudflare-challenge",
-    "recaptcha",
-    "turnstile"
+    "recaptcha"
   ],
   "recaptcha_types": [
     "enterprise-score"
@@ -99,13 +73,10 @@
     "HzvUlBBhftrPtgXS-eyBM8Au"
   ],
   "page_lang": [
-    "en",
-    "en-us"
+    "en"
   ],
   "sitekeys": [
     "6LdRB9UiAAAAABaf3jRLyU_gwaGIp-3OvR51myRx"
   ],
-  "turnstile_sitekeys": [
-    "0x4AAAAAAADnPIDROrmt1Wwj"
-  ]
+  "turnstile_sitekeys": []
 }

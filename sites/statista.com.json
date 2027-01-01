@@ -1,0 +1,64 @@
+{
+  "name": "statista.com",
+  "source": "toplist",
+  "rank": 532,
+  "pages": [
+    {
+      "url": "https://statista.com/",
+      "final_url": "https://www.statista.com/",
+      "http_status": 200,
+      "login_link": "https://www.statista.com/login",
+      "providers": [],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    },
+    {
+      "url": "https://www.statista.com/login",
+      "final_url": "https://login.statista.com/u/login/identifier?state=hKFo2SBNbmJXYlZaVVBoZDdmcFRKaDI1OGRaelFQNS1xODY2YqFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIGplazBxMEthdkp2RVhraDA0Rno4WWxYMWxPTy10ZThDo2NpZNkgeGpWRjBGRldGUE9jRzdYSk84QzBYbGVlUlBsbFVGZkk&ui_locales=en",
+      "http_status": 200,
+      "login_link": "https://www.statista.com/login/password/",
+      "providers": [
+        "turnstile"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "en"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [
+        "0x4AAAAAACwSuI5jPtwnNwc5"
+      ],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "turnstile"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "en"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": [
+    "0x4AAAAAACwSuI5jPtwnNwc5"
+  ]
+}

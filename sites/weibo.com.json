@@ -1,0 +1,41 @@
+{
+  "name": "weibo.com",
+  "source": "toplist",
+  "rank": 321,
+  "pages": [
+    {
+      "url": "https://weibo.com/",
+      "final_url": "https://weibo.com/newlogin?tabtype=weibo&gid=102803&openLoginLayer=0&url=https://weibo.com/",
+      "http_status": 200,
+      "login_link": "https://weibo.com/newlogin?tabtype=weibo&gid=1028039999&openLoginLayer=0&url=https://weibo.com/",
+      "providers": [
+        "geetest"
+      ],
+      "recaptcha_types": [],
+      "loader_domains": [],
+      "hl": [],
+      "bundle_langs": [],
+      "releases": [],
+      "page_lang": [
+        "zh-cn"
+      ],
+      "sitekeys": [],
+      "turnstile_sitekeys": [],
+      "loaders": [],
+      "anchors": []
+    }
+  ],
+  "providers": [
+    "geetest"
+  ],
+  "recaptcha_types": [],
+  "loader_domains": [],
+  "hl": [],
+  "bundle_langs": [],
+  "releases": [],
+  "page_lang": [
+    "zh-cn"
+  ],
+  "sitekeys": [],
+  "turnstile_sitekeys": []
+}
