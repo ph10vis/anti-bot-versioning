@@ -91,8 +91,8 @@ Seen from a GitHub Actions runner (datacenter IP): Cloudflare challenges and Tur
 | cloudflare-challenge | 17 | 10 | -7 |
 | hcaptcha | 3 | 5 | +2 |
 | aws-waf-captcha | 5 | 5 | +0 |
-| geetest | 0 | 1 | +1 |
 | arkose | 0 | 1 | +1 |
+| geetest | 0 | 1 | +1 |
 
 ## More
 
